@@ -1,0 +1,707 @@
+[
+    {
+        "name": "王俊晧",
+        "score": "230",
+        "total": "240",
+        "metric": {
+            "UC1": {
+                "UC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC2": {
+                "UC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC3": {
+                "UC3.1": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.2": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC4": {
+                "UC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC5": {
+                "UC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC5.2": {
+                    "score": 0,
+                    "comment": "extend方向错误"
+                },
+                "UC5.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.6": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC5.7": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC6": {
+                "UC6.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.4": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC7": {
+                "UC7.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    },
+    {
+        "name": "唐亮婕",
+        "score": "228",
+        "total": "240",
+        "metric": {
+            "UC1": {
+                "UC1.1": {
+                    "score": 6,
+                    "comment": "gps定位系统，支付系统等没有体现"
+                },
+                "UC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC2": {
+                "UC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.3": {
+                    "score": 9,
+                    "comment": "少部分用例未严格遵循“动词+名词”的命名规范"
+                },
+                "UC2.4": {
+                    "score": 8,
+                    "comment": "充电与返航是过细用例"
+                },
+                "UC2.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC3": {
+                "UC3.1": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.2": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC4": {
+                "UC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC5": {
+                "UC5.1": {
+                    "score": 7,
+                    "comment": "图中缺少include或extend关系"
+                },
+                "UC5.2": {
+                    "score": 8,
+                    "comment": "include/extend箭头方向或语义使用存在偏差"
+                },
+                "UC5.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.6": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC5.7": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC6": {
+                "UC6.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.4": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC7": {
+                "UC7.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    },
+    {
+        "name": "黄韬喆",
+        "score": "224",
+        "total": "240",
+        "metric": {
+            "UC1": {
+                "UC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.5": {
+                    "score": 6,
+                    "comment": "调度中心与调度人员本质相同"
+                }
+            },
+            "UC2": {
+                "UC2.1": {
+                    "score": 8,
+                    "comment": "车辆缺充电等用例"
+                },
+                "UC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.4": {
+                    "score": 9,
+                    "comment": "行驶状态过于细化"
+                },
+                "UC2.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC3": {
+                "UC3.1": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.2": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC4": {
+                "UC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC5": {
+                "UC5.1": {
+                    "score": 5,
+                    "comment": "存在明确关系，但未标明关系类型"
+                },
+                "UC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC5.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.6": {
+                    "score": 8,
+                    "comment": "明显的include查看行驶状态等关系未标识，作相应扣分"
+                },
+                "UC5.7": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC6": {
+                "UC6.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.4": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC7": {
+                "UC7.1": {
+                    "score": 8,
+                    "comment": "用例与参与者连线为执行而非箭头"
+                }
+            }
+        }
+    },
+    {
+        "name": "朱子鸣",
+        "score": "203",
+        "total": "240",
+        "metric": {
+            "UC1": {
+                "UC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC2": {
+                "UC2.1": {
+                    "score": 8,
+                    "comment": "缺少支付用例"
+                },
+                "UC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.4": {
+                    "score": 7,
+                    "comment": "匹配车辆与路线应分为两个用例"
+                },
+                "UC2.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC3": {
+                "UC3.1": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.2": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC4": {
+                "UC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.2": {
+                    "score": 8,
+                    "comment": "系统自动结算不应与车辆相连"
+                },
+                "UC4.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC5": {
+                "UC5.1": {
+                    "score": 0,
+                    "comment": "图中没有任何关系"
+                },
+                "UC5.2": {
+                    "score": 0,
+                    "comment": "图中没有任何关系"
+                },
+                "UC5.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.6": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC5.7": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC6": {
+                "UC6.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.2": {
+                    "score": 0,
+                    "comment": "参与者放在了系统边界里面"
+                },
+                "UC6.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.4": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC7": {
+                "UC7.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    },
+    {
+        "name": "代宇扬",
+        "score": "221",
+        "total": "240",
+        "metric": {
+            "UC1": {
+                "UC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC2": {
+                "UC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC2.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC3": {
+                "UC3.1": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.2": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC3.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC4": {
+                "UC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC4.2": {
+                    "score": 6,
+                    "comment": "“师生用户”直接连接了后台纯自动化处理逻辑“自动费用结算”，属于业务连线错位。"
+                },
+                "UC4.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC5": {
+                "UC5.1": {
+                    "score": 5,
+                    "comment": "用例间关系的语义不合理。"
+                },
+                "UC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC5.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "UC5.6": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC5.7": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC6": {
+                "UC6.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "UC6.3": {
+                    "score": 0,
+                    "comment": "缺系统名称"
+                },
+                "UC6.4": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "UC7": {
+                "UC7.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    }
+]

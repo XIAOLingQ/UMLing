@@ -1,0 +1,617 @@
+[
+    {
+        "name": "黄汪洋",
+        "score": "224",
+        "total": "240",
+        "metric": {
+            "CC1": {
+                "CC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC2": {
+                "CC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC2.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC3": {
+                "CC3.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC4": {
+                "CC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.2": {
+                    "score": 4,
+                    "comment": "泛化箭头未指向父类；关联连线未区分聚合与组合；图中有断线。"
+                },
+                "CC4.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.4": {
+                    "score": 0,
+                    "comment": "全图连线完全缺失 1, * 等多重性标注。"
+                },
+                "CC4.5": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC5": {
+                "CC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC6": {
+                "CC6.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    },
+    {
+        "name": "刘玉玲",
+        "score": "240",
+        "total": "240",
+        "metric": {
+            "CC1": {
+                "CC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC2": {
+                "CC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC2.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC3": {
+                "CC3.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC4": {
+                "CC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.5": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC5": {
+                "CC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC6": {
+                "CC6.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    },
+    {
+        "name": "史永康",
+        "score": "232",
+        "total": "240",
+        "metric": {
+            "CC1": {
+                "CC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC2": {
+                "CC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.2": {
+                    "score": 7,
+                    "comment": "DispatchCenter 类中的 pendingOrders 属性类型错误地写成了其类名自身（DispatchCenter），应为订单列表类型。"
+                },
+                "CC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC2.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC3": {
+                "CC3.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC4": {
+                "CC4.1": {
+                    "score": 8,
+                    "comment": "车辆类应依赖调度中心"
+                },
+                "CC4.2": {
+                    "score": 7,
+                    "comment": "关系没有标注汉字"
+                },
+                "CC4.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.5": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC5": {
+                "CC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC6": {
+                "CC6.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    },
+    {
+        "name": "李昕妍",
+        "score": "238",
+        "total": "240",
+        "metric": {
+            "CC1": {
+                "CC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC2": {
+                "CC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC2.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC3": {
+                "CC3.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC4": {
+                "CC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.2": {
+                    "score": 8,
+                    "comment": "继承关系（学生、教职工指向用户）的空心三角箭头未直接指向父类"
+                },
+                "CC4.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.5": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC5": {
+                "CC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC6": {
+                "CC6.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    },
+    {
+        "name": "卫欣",
+        "score": "235",
+        "total": "240",
+        "metric": {
+            "CC1": {
+                "CC1.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC1.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC2": {
+                "CC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC2.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC3": {
+                "CC3.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC4": {
+                "CC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.4": {
+                    "score": 5,
+                    "comment": "多重性数字标注不规范，多处出现了孤立的单数字 0（标准通常为 1、* 或 0..* 范围表达）。"
+                },
+                "CC4.5": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC5": {
+                "CC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC6": {
+                "CC6.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    }
+]
