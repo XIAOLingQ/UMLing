@@ -1,0 +1,1330 @@
+{
+	"_type": "Project",
+	"_id": "AAAAAAFF+h6SjaM2Hec=",
+	"name": "Untitled",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "AAAAAAFF+qBWK6M3Z8Y=",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "Model",
+			"ownedElements": [
+				{
+					"_type": "UMLClassDiagram",
+					"_id": "AAAAAAFF+qBtyKM79qY=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Main",
+					"defaultDiagram": true
+				}
+			]
+		},
+		{
+			"_type": "FCFlowchart",
+			"_id": "AAAAAAGiQCp/g3QgErY=",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "Flowchart1",
+			"ownedElements": [
+				{
+					"_type": "FCFlowchartDiagram",
+					"_id": "AAAAAAGiQCp/g3QhNsA=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "FlowchartDiagram1",
+					"ownedViews": [
+						{
+							"_type": "FCProcessView",
+							"_id": "AAAAAAGiQCraZHQnjw0=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQCraZHQonK4=",
+									"_parent": {
+										"$ref": "AAAAAAGiQCraZHQnjw0="
+									},
+									"font": "Arial;13;0",
+									"left": 514,
+									"top": 210,
+									"width": 88.86083984375,
+									"height": 13,
+									"text": "Mult-Agent辩论",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 504,
+							"top": 200,
+							"width": 108.86083984375,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQCraZHQonK4="
+							}
+						},
+						{
+							"_type": "FCTerminatorView",
+							"_id": "AAAAAAGiQCr7ZXQyiD4=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQCr7ZXQw3/U="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQCr7ZXQzOeE=",
+									"_parent": {
+										"$ref": "AAAAAAGiQCr7ZXQyiD4="
+									},
+									"font": "Arial;13;0",
+									"left": 434,
+									"top": 74,
+									"width": 68.63720703125,
+									"height": 13,
+									"text": "模型",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 424,
+							"top": 64,
+							"width": 88.63720703125,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQCr7ZXQzOeE="
+							}
+						},
+						{
+							"_type": "FCProcessView",
+							"_id": "AAAAAAGiQCsjlHRM0oQ=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQCsjlHRKmh8="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQCsjlHRNAWk=",
+									"_parent": {
+										"$ref": "AAAAAAGiQCsjlHRM0oQ="
+									},
+									"font": "Arial;13;0",
+									"left": 394,
+									"top": 378,
+									"width": 61.38818359375,
+									"height": 13,
+									"text": "语义距离D",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 384,
+							"top": 368,
+							"width": 81.38818359375,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQCsjlHRNAWk="
+							}
+						},
+						{
+							"_type": "FCProcessView",
+							"_id": "AAAAAAGiQCzZbHRjpuo=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQCzZbHRhkxs="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQCzZbHRkXds=",
+									"_parent": {
+										"$ref": "AAAAAAGiQCzZbHRjpuo="
+									},
+									"font": "Arial;13;0",
+									"left": 394,
+									"top": 298,
+									"width": 65,
+									"height": 13,
+									"text": "语义相似度",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 384,
+							"top": 288,
+							"width": 85,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQCzZbHRkXds="
+							}
+						},
+						{
+							"_type": "FCProcessView",
+							"_id": "AAAAAAGiQC1U83Rz/rA=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC1U83Rx77Q="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQC1U83R0974=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC1U83Rz/rA="
+									},
+									"font": "Arial;13;0",
+									"left": 682,
+									"top": 338,
+									"width": 54.18994140625,
+									"height": 13,
+									"text": "置信度M",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 672,
+							"top": 328,
+							"width": 74.18994140625,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC1U83R0974="
+							}
+						},
+						{
+							"_type": "FCDecisionView",
+							"_id": "AAAAAAGiQC2TGnSGA4U=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC2TGnSESCE="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQC2TGnSHCRU=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC2TGnSGA4U="
+									},
+									"font": "Arial;13;0",
+									"left": 551,
+									"top": 436.25,
+									"width": 78,
+									"height": 24.5,
+									"text": "是否小于阈值",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 512,
+							"top": 424,
+							"width": 156,
+							"height": 49,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC2TGnSHCRU="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQC3Tk3ScpJQ=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC3Tk3SanbI="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQC3Tk3Sd3KI=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC3Tk3ScpJQ="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQC3Tk3SanbI="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 487,
+									"top": 273,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQC3Tk3ScpJQ="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQCzZbHRjpuo="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQCraZHQnjw0="
+							},
+							"lineStyle": 2,
+							"points": "552:232;552:264;424:264;424:288",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC3Tk3Sd3KI="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQC3Xf3SlXv8=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC3XfnSjzuc="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQC3Xf3SmBhA=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC3Xf3SlXv8="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQC3XfnSjzuc="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 632,
+									"top": 243,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQC3Xf3SlXv8="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQC1U83Rz/rA="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQCraZHQnjw0="
+							},
+							"lineStyle": 2,
+							"points": "560:232;560:264;704:264;704:328",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC3Xf3SmBhA="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQC3acnSuFJE=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC3acnSsLn4="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQC3acnSvDTs=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC3acnSuFJE="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQC3acnSsLn4="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 647,
+									"top": 393,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQC3acnSuFJE="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQC2TGnSGA4U="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQC1U83Rz/rA="
+							},
+							"lineStyle": 2,
+							"points": "704:360;704:384;592:384;592:424",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC3acnSvDTs="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQC3d9nS39uA=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC3d9nS1OBE="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQC3d9nS48yI=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC3d9nS39uA="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQC3d9nS1OBE="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 606,
+									"top": 377,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQC3d9nS39uA="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQC2TGnSGA4U="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQCsjlHRM0oQ="
+							},
+							"lineStyle": 2,
+							"points": "464:384;592:384;592:424",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC3d9nS48yI="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQC3nFXTACt8=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC3nFXS+CCs="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQC3nFXTBPrk=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC3nFXTACt8="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQC3nFXS+CCs="
+									},
+									"font": "Arial;13;0",
+									"left": 331,
+									"top": 321,
+									"width": 13,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQC3nFXTACt8="
+									},
+									"edgePosition": 1,
+									"text": "否"
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQCraZHQnjw0="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQC2TGnSGA4U="
+							},
+							"lineStyle": 2,
+							"points": "512:448;352:448;352:208;504:208",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC3nFXTBPrk="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQC5Wv3TZ96E=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC5Wv3TXSVk="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQC5Wv3Tafhg=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC5Wv3TZ96E="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQC5Wv3TXSVk="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 440,
+									"top": 337,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQC5Wv3TZ96E="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQCsjlHRM0oQ="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQCzZbHRjpuo="
+							},
+							"lineStyle": 2,
+							"points": "426:320;426:368",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC5Wv3Tafhg="
+							}
+						},
+						{
+							"_type": "FCProcessView",
+							"_id": "AAAAAAGiQC8u1XT3kdw=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC8u1XT1+VE="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQC8u1XT4hBQ=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC8u1XT3kdw="
+									},
+									"font": "Arial;13;0",
+									"left": 546,
+									"top": 514,
+									"width": 91,
+									"height": 13,
+									"text": "多模板输出重构",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 536,
+							"top": 504,
+							"width": 111,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC8u1XT4hBQ="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQC+KTXUdbXE=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQC+KTXUbzK8="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQC+KTXUePQw=",
+									"_parent": {
+										"$ref": "AAAAAAGiQC+KTXUdbXE="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQC+KTXUbzK8="
+									},
+									"font": "Arial;13;0",
+									"left": 597,
+									"top": 481,
+									"width": 13,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQC+KTXUdbXE="
+									},
+									"edgePosition": 1,
+									"text": "是"
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQC8u1XT3kdw="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQC2TGnSGA4U="
+							},
+							"lineStyle": 2,
+							"points": "589:472;589:504",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQC+KTXUePQw="
+							}
+						},
+						{
+							"_type": "FCProcessView",
+							"_id": "AAAAAAGiQDCNNXUoOyw=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDCNNXUmtHc="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQDCNNXUp17I=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDCNNXUoOyw="
+									},
+									"font": "Arial;13;0",
+									"left": 546,
+									"top": 578,
+									"width": 85.97265625,
+									"height": 13,
+									"text": "法官Agent打分",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 536,
+							"top": 568,
+							"width": 105.97265625,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDCNNXUp17I="
+							}
+						},
+						{
+							"_type": "FCTerminatorView",
+							"_id": "AAAAAAGiQDDTT3Ux2ig=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDDTT3UvbWU="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQDDTT3UytGc=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDDTT3Ux2ig="
+									},
+									"font": "Arial;13;0",
+									"left": 554,
+									"top": 650,
+									"width": 69,
+									"height": 13,
+									"text": "取最优输出",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 544,
+							"top": 640,
+							"width": 89,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDDTT3UytGc="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQDEFhnU+yBU=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDEFhnU8eC4="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQDEFhnU/Nos=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDEFhnU+yBU="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQDEFhnU8eC4="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 604,
+									"top": 545,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQDEFhnU+yBU="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQDCNNXUoOyw="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQC8u1XT3kdw="
+							},
+							"lineStyle": 2,
+							"points": "590:536;590:568",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDEFhnU/Nos="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQDEI7HVH4wM=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDEI63VFzpQ="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQDEI7HVIMeQ=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDEI7HVH4wM="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQDEI63VFzpQ="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 602,
+									"top": 613,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQDEI7HVH4wM="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQDDTT3Ux2ig="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQDCNNXUoOyw="
+							},
+							"lineStyle": 2,
+							"points": "588:600;588:640",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDEI7HVIMeQ="
+							}
+						},
+						{
+							"_type": "FCTerminatorView",
+							"_id": "AAAAAAGiQDHo1XViW1c=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDHo1XVgRek="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQDHo1XVjW5U=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDHo1XViW1c="
+									},
+									"font": "Arial;13;0",
+									"left": 642,
+									"top": 74,
+									"width": 68.63720703125,
+									"height": 13,
+									"text": "需求",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 632,
+							"top": 64,
+							"width": 88.63720703125,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDHo1XVjW5U="
+							}
+						},
+						{
+							"_type": "FCProcessView",
+							"_id": "AAAAAAGiQDIXg3V0BVo=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDIXg3VygyQ="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQDIXg3V1hUY=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDIXg3V0BVo="
+									},
+									"font": "Arial;13;0",
+									"left": 442,
+									"top": 130,
+									"width": 54.18994140625,
+									"height": 13,
+									"text": "关系抽取",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 432,
+							"top": 120,
+							"width": 74.18994140625,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDIXg3V1hUY="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQDJIDnWA+dk=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDJIDnV+SLY="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQDJIDnWBLhU=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDJIDnWA+dk="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQDJIDnV+SLY="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 481,
+									"top": 101,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQDJIDnWA+dk="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQDIXg3V0BVo="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQCr7ZXQyiD4="
+							},
+							"lineStyle": 2,
+							"points": "467:96;467:120",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDJIDnWBLhU="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQDJKanWJyvo=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDJKanWHje8="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQDJKa3WKKt4=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDJKanWJyvo="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQDJKanWHje8="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 574,
+									"top": 129,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQDJKanWJyvo="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQCraZHQnjw0="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQDIXg3V0BVo="
+							},
+							"lineStyle": 2,
+							"points": "505:136;560:136;560:200",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDJKa3WKKt4="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQDJN8XWSv78=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDJN8XWQ9us="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQDJN8XWT4ro=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDJN8XWSv78="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQDJN8XWQ9us="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 615,
+									"top": 145,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQDJN8XWSv78="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQCraZHQnjw0="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQDHo1XViW1c="
+							},
+							"lineStyle": 2,
+							"points": "672:96;672:136;560:136;560:200",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDJN8XWT4ro="
+							}
+						},
+						{
+							"_type": "FCTerminatorView",
+							"_id": "AAAAAAGiQDKKj3WfoYY=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDKKj3WdMXI="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiQDKKj3WgTxY=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDKKj3WfoYY="
+									},
+									"font": "Arial;13;0",
+									"left": 762,
+									"top": 210,
+									"width": 68.63720703125,
+									"height": 13,
+									"text": "评分标准",
+									"wordWrap": true
+								}
+							],
+							"font": "Arial;13;0",
+							"left": 752,
+							"top": 200,
+							"width": 88.63720703125,
+							"height": 33,
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDKKj3WgTxY="
+							}
+						},
+						{
+							"_type": "FCFlowView",
+							"_id": "AAAAAAGiQDKw6HWoDkw=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCp/g3QhNsA="
+							},
+							"model": {
+								"$ref": "AAAAAAGiQDKw53WmmMg="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiQDKw6HWpyws=",
+									"_parent": {
+										"$ref": "AAAAAAGiQDKw6HWoDkw="
+									},
+									"model": {
+										"$ref": "AAAAAAGiQDKw53WmmMg="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"left": 681,
+									"top": 225,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiQDKw6HWoDkw="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"head": {
+								"$ref": "AAAAAAGiQCraZHQnjw0="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiQDKKj3WfoYY="
+							},
+							"lineStyle": 2,
+							"points": "752:216;612:216",
+							"nameLabel": {
+								"$ref": "AAAAAAGiQDKw6HWpyws="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCProcess",
+					"_id": "AAAAAAGiQCraZHQlBy8=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "Mult-Agent辩论",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQC3Tk3SanbI=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQCzZbHRhkxs="
+							}
+						},
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQC3XfnSjzuc=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQC1U83Rx77Q="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCTerminator",
+					"_id": "AAAAAAGiQCr7ZXQw3/U=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "模型",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQDJIDnV+SLY=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCr7ZXQw3/U="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQCr7ZXQw3/U="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQDIXg3VygyQ="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCProcess",
+					"_id": "AAAAAAGiQCsjlHRKmh8=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "语义距离D",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQC3d9nS1OBE=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCsjlHRKmh8="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQCsjlHRKmh8="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQC2TGnSESCE="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCProcess",
+					"_id": "AAAAAAGiQCzZbHRhkxs=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "语义相似度",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQC5Wv3TXSVk=",
+							"_parent": {
+								"$ref": "AAAAAAGiQCzZbHRhkxs="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQCzZbHRhkxs="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQCsjlHRKmh8="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCProcess",
+					"_id": "AAAAAAGiQC1U83Rx77Q=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "置信度M",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQC3acnSsLn4=",
+							"_parent": {
+								"$ref": "AAAAAAGiQC1U83Rx77Q="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQC1U83Rx77Q="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQC2TGnSESCE="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCDecision",
+					"_id": "AAAAAAGiQC2TGnSESCE=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "是否小于阈值",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQC3nFXS+CCs=",
+							"_parent": {
+								"$ref": "AAAAAAGiQC2TGnSESCE="
+							},
+							"name": "否",
+							"source": {
+								"$ref": "AAAAAAGiQC2TGnSESCE="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							}
+						},
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQC+KTXUbzK8=",
+							"_parent": {
+								"$ref": "AAAAAAGiQC2TGnSESCE="
+							},
+							"name": "是",
+							"source": {
+								"$ref": "AAAAAAGiQC2TGnSESCE="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQC8u1XT1+VE="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCProcess",
+					"_id": "AAAAAAGiQC8u1XT1+VE=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "多模板输出重构",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQDEFhnU8eC4=",
+							"_parent": {
+								"$ref": "AAAAAAGiQC8u1XT1+VE="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQC8u1XT1+VE="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQDCNNXUmtHc="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCProcess",
+					"_id": "AAAAAAGiQDCNNXUmtHc=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "法官Agent打分",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQDEI63VFzpQ=",
+							"_parent": {
+								"$ref": "AAAAAAGiQDCNNXUmtHc="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQDCNNXUmtHc="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQDDTT3UvbWU="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCTerminator",
+					"_id": "AAAAAAGiQDDTT3UvbWU=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "取最优输出"
+				},
+				{
+					"_type": "FCTerminator",
+					"_id": "AAAAAAGiQDHo1XVgRek=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "需求",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQDJN8XWQ9us=",
+							"_parent": {
+								"$ref": "AAAAAAGiQDHo1XVgRek="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQDHo1XVgRek="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCProcess",
+					"_id": "AAAAAAGiQDIXg3VygyQ=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "关系抽取",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQDJKanWHje8=",
+							"_parent": {
+								"$ref": "AAAAAAGiQDIXg3VygyQ="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQDIXg3VygyQ="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							}
+						}
+					]
+				},
+				{
+					"_type": "FCTerminator",
+					"_id": "AAAAAAGiQDKKj3WdMXI=",
+					"_parent": {
+						"$ref": "AAAAAAGiQCp/g3QgErY="
+					},
+					"name": "评分标准",
+					"ownedElements": [
+						{
+							"_type": "FCFlow",
+							"_id": "AAAAAAGiQDKw53WmmMg=",
+							"_parent": {
+								"$ref": "AAAAAAGiQDKKj3WdMXI="
+							},
+							"source": {
+								"$ref": "AAAAAAGiQDKKj3WdMXI="
+							},
+							"target": {
+								"$ref": "AAAAAAGiQCraZHQlBy8="
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

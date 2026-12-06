@@ -1,0 +1,182 @@
+{
+  "diagram_type": "use_case",
+  "diagram_name": "UseCaseDiagram1",
+  "elements": [
+    {
+      "id": "C1",
+      "type": "system_boundary",
+      "name": "萝卜快跑校园服务"
+    },
+    {
+      "id": "C2",
+      "type": "use_case",
+      "name": "评分反馈",
+      "in": "C1"
+    },
+    {
+      "id": "C3",
+      "type": "use_case",
+      "name": "用户认证",
+      "in": "C1"
+    },
+    {
+      "id": "C4",
+      "type": "use_case",
+      "name": "自动结算",
+      "in": "C1"
+    },
+    {
+      "id": "C5",
+      "type": "use_case",
+      "name": "实时查看行程",
+      "in": "C1"
+    },
+    {
+      "id": "C6",
+      "type": "use_case",
+      "name": "预约车辆",
+      "in": "C1"
+    },
+    {
+      "id": "C7",
+      "type": "use_case",
+      "name": "车辆调度",
+      "in": "C1"
+    },
+    {
+      "id": "C8",
+      "type": "use_case",
+      "name": "处理异常",
+      "in": "C1"
+    },
+    {
+      "id": "C9",
+      "type": "use_case",
+      "name": "监控状态",
+      "in": "C1"
+    },
+    {
+      "id": "C10",
+      "type": "use_case",
+      "name": "状态上报",
+      "in": "C1"
+    },
+    {
+      "id": "C11",
+      "type": "use_case",
+      "name": "返航与充电",
+      "in": "C1"
+    },
+    {
+      "id": "C12",
+      "type": "use_case",
+      "name": "执行接送",
+      "in": "C1"
+    },
+    {
+      "id": "C13",
+      "type": "actor",
+      "name": "师生用户"
+    },
+    {
+      "id": "C14",
+      "type": "actor",
+      "name": "调度人员"
+    },
+    {
+      "id": "C15",
+      "type": "actor",
+      "name": "自动驾驶车辆"
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "type": "association",
+      "source": "C13",
+      "target": "C3",
+      "source_name": "师生用户",
+      "target_name": "用户认证"
+    },
+    {
+      "id": "R2",
+      "type": "association",
+      "source": "C13",
+      "target": "C2",
+      "source_name": "师生用户",
+      "target_name": "评分反馈"
+    },
+    {
+      "id": "R3",
+      "type": "association",
+      "source": "C13",
+      "target": "C4",
+      "source_name": "师生用户",
+      "target_name": "自动结算"
+    },
+    {
+      "id": "R4",
+      "type": "association",
+      "source": "C13",
+      "target": "C5",
+      "source_name": "师生用户",
+      "target_name": "实时查看行程"
+    },
+    {
+      "id": "R5",
+      "type": "association",
+      "source": "C13",
+      "target": "C6",
+      "source_name": "师生用户",
+      "target_name": "预约车辆"
+    },
+    {
+      "id": "R6",
+      "type": "association",
+      "source": "C14",
+      "target": "C7",
+      "source_name": "调度人员",
+      "target_name": "车辆调度"
+    },
+    {
+      "id": "R7",
+      "type": "association",
+      "source": "C14",
+      "target": "C8",
+      "source_name": "调度人员",
+      "target_name": "处理异常"
+    },
+    {
+      "id": "R8",
+      "type": "association",
+      "source": "C14",
+      "target": "C9",
+      "source_name": "调度人员",
+      "target_name": "监控状态"
+    },
+    {
+      "id": "R9",
+      "type": "association",
+      "source": "C15",
+      "target": "C10",
+      "source_name": "自动驾驶车辆",
+      "target_name": "状态上报"
+    },
+    {
+      "id": "R10",
+      "type": "association",
+      "source": "C15",
+      "target": "C11",
+      "source_name": "自动驾驶车辆",
+      "target_name": "返航与充电"
+    },
+    {
+      "id": "R11",
+      "type": "association",
+      "source": "C15",
+      "target": "C12",
+      "source_name": "自动驾驶车辆",
+      "target_name": "执行接送"
+    }
+  ]
+}

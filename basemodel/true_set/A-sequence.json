@@ -1,0 +1,113 @@
+[
+    {
+        "name": "黄彬菊",
+        "score": "172",
+        "total": "180",
+        "metric": {
+            "SC1": {
+                "SC1.1":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "SC1.2":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "SC1.3":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "SC1.4":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "SC1.5":{
+                    "sorce": 8,
+                    "comment": "多画一条lifeline2"
+                },
+                "SC1.6":{
+                    "sorce": 10,
+                    "comment": null
+                }
+            },
+            "SC2":{
+                "SC2.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC2.5": {
+                    "score": null,
+                    "comment": null
+                }
+            },
+            "SC3": {
+                "SC3.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC3.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC3.3": {
+                    "score": 6,
+                    "comment": "向调度端确认后无法闭合"
+                },
+                "SC3.4": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "SC4": {
+                "SC4.1": {
+                    "score": null,
+                    "comment": null
+                },
+                "SC4.2": {
+                    "score": null,
+                    "comment": null
+                },
+                "SC4.3": {
+                    "score": null,
+                    "comment": null
+                },
+                "SC4.4": {
+                    "score": null,
+                    "comment": null
+                }
+            },
+            "SC5": {
+                "SC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "SC5.3": {
+                    "score": null,
+                    "comment": null
+                }
+            },
+            "SC6": {
+                "SC6.1": {
+                    "score": 8,
+                    "comment": "消息激活条重叠"
+                }
+            }
+        }
+    }
+]

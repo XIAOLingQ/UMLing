@@ -1,0 +1,125 @@
+[
+    {
+        "name": "黄彬菊",
+        "score": "237",
+        "total": "240",
+        "metric": {
+            "CC1": {
+                "CC1.1":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "CC1.2":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "CC1.3":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "CC1.4":{
+                    "sorce": 10,
+                    "comment": null
+                },
+                "CC1.5":{
+                    "sorce": 10,
+                    "comment": null
+                }
+            },
+            "CC2":{
+                "CC2.1": {
+                    "score": 7,
+                    "comment": "订单类缺少订单id，时间，车辆id等信息"
+                },
+                "CC2.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC2.5": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC2.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC3": {
+                "CC3.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC3.4": {
+                    "score": null,
+                    "comment": null
+                },
+                "CC3.5": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC4": {
+                "CC4.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.3": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.4": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.5": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC4.6": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC5": {
+                "CC5.1": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.2": {
+                    "score": 10,
+                    "comment": null
+                },
+                "CC5.3": {
+                    "score": 10,
+                    "comment": null
+                }
+            },
+            "CC6": {
+                "UC6.1": {
+                    "score": 10,
+                    "comment": null
+                }
+            }
+        }
+    }
+]

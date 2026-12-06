@@ -1,0 +1,71 @@
+[
+  {
+    "diagram_type": "use_case",
+    "diagram_name": "UseCaseDiagram1",
+    "elements": [
+      { "id": "C1", "type": "system_boundary", "name": "萝卜快跑校园服务" },
+      { "id": "C2", "type": "use_case", "name": "用户认证", "in": "C1" },
+      { "id": "C3", "type": "actor", "name": "师生用户" }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "association",
+        "source": "C3",
+        "target": "C2",
+        "source_name": "师生用户",
+        "target_name": "用户认证"
+      }
+    ]
+  },
+  {
+    "diagram_type": "class",
+    "diagram_name": "ClassDiagram1",
+    "elements": [
+      {
+        "id": "C1",
+        "type": "class",
+        "name": "Vehicle",
+        "attributes": [
+          "vehicleID: String",
+          "status: String",
+          "location: String",
+          "batteryLevel: int"
+        ],
+        "operations": ["updateStatus()", "reportLocation()", "charge()"]
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "association",
+        "source": "C1",
+        "target": "C2",
+        "source_name": "Vehicle",
+        "target_name": "TripOrder",
+        "multiplicity_source": "1",
+        "multiplicity_target": "0..*"
+      }
+    ]
+  },
+  {
+    "diagram_type": "sequence",
+    "diagram_name": "SequenceDiagram1",
+    "elements": [
+      { "id": "L1", "type": "lifeline", "name": "师生用户" },
+      { "id": "L2", "type": "lifeline", "name": "用户端APP" }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "message_sync",
+        "source": "L1",
+        "target": "L2",
+        "source_name": "师生用户",
+        "target_name": "用户端APP",
+        "label": "提交预约",
+        "sequence": 1
+      }
+    ]
+  }
+]
