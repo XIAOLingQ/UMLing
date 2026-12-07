@@ -1,707 +1,712 @@
 [
-    {
-        "name": "刘思雨",
-        "score": "193",
-        "total": "240",
-        "metric": {
-            "UC1": {
-                "UC1.1": {
-                    "score": 9,
-                    "comment": "遗漏车辆运维、管理员类可选角色"
-                },
-                "UC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC2": {
-                "UC2.1": {
-                    "score": 8,
-                    "comment": "缺少支付等必要流程"
-                },
-                "UC2.2": {
-                    "score": 9,
-                    "comment": "自动驾驶车辆的执行接送、返航、充电等，是系统内部行为，不是外部参与者业务目标"
-                },
-                "UC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.4": {
-                    "score": 7,
-                    "comment": "车辆底层运维用例拆分过细，\n和用户业务用例粒度不统一"
-                },
-                "UC2.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC3": {
-                "UC3.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC4": {
-                "UC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC4.2": {
-                    "score": 6,
-                    "comment": "自动驾驶车辆绑定内部专属用例，属于\nActor本身定义错误带来的连锁关联错误"
-                },
-                "UC4.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC5": {
-                "UC5.1": {
-                    "score": 7,
-                    "comment": "include使用场景正确，但箭头方向完全颠倒"
-                },
-                "UC5.2": {
-                    "score": 7,
-                    "comment": "被包含用例指向主用例，和UML\n标准箭头依赖方向完全相反"
-                },
-                "UC5.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.6": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC5.7": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC6": {
-                "UC6.1": {
-                    "score": 0,
-                    "comment": "完全没有绘制系统边界框，未界定系统范围"
-                },
-                "UC6.2": {
-                    "score": 0,
-                    "comment": "完全没有绘制系统边界框，未界定系统范围"
-                },
-                "UC6.3": {
-                    "score": 0,
-                    "comment": "无边界，无系统名称标注"
-                },
-                "UC6.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC7": {
-                "UC7.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+  {
+    "name": "刘思雨",
+    "score": "193",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 9,
+          "comment": "遗漏车辆运维、管理员类可选角色"
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 8,
+          "comment": "缺少支付等必要流程"
+        },
+        "UC2.2": {
+          "score": 9,
+          "comment": "自动驾驶车辆的执行接送、返航、充电等，是系统内部行为，不是外部参与者业务目标"
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 7,
+          "comment": "车辆底层运维用例拆分过细，\n和用户业务用例粒度不统一"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 6,
+          "comment": "自动驾驶车辆绑定内部专属用例，属于\nActor本身定义错误带来的连锁关联错误"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 7,
+          "comment": "include使用场景正确，但箭头方向完全颠倒"
+        },
+        "UC5.2": {
+          "score": 7,
+          "comment": "被包含用例指向主用例，和UML\n标准箭头依赖方向完全相反"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 0,
+          "comment": "完全没有绘制系统边界框，未界定系统范围"
+        },
+        "UC6.2": {
+          "score": 0,
+          "comment": "完全没有绘制系统边界框，未界定系统范围"
+        },
+        "UC6.3": {
+          "score": 0,
+          "comment": "无边界，无系统名称标注"
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "袁瑛凯",
-        "score": "234",
-        "total": "240",
-        "metric": {
-            "UC1": {
-                "UC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC2": {
-                "UC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.2": {
-                    "score": 9,
-                    "comment": "车辆充电、返航、上报状态等底层技\n术动作，不属于外部用户的业务目标"
-                },
-                "UC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.4": {
-                    "score": 9,
-                    "comment": "小瑕疵：车辆底层运维类用例可以做精简\n优化"
-                },
-                "UC2.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC3": {
-                "UC3.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC4": {
-                "UC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC4.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC4.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC5": {
-                "UC5.1": {
-                    "score": 8,
-                    "comment": "评分反馈包含匹配路线逻辑不合理；\n上报状态多层include嵌套冗余"
-                },
-                "UC5.2": {
-                    "score": 8,
-                    "comment": "多处箭头方向颠倒，违反UML标准："
-                },
-                "UC5.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.6": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC5.7": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC6": {
-                "UC6.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC7": {
-                "UC7.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/usecase/刘思雨.mdj"
+  },
+  {
+    "name": "袁瑛凯",
+    "score": "234",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 9,
+          "comment": "车辆充电、返航、上报状态等底层技\n术动作，不属于外部用户的业务目标"
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 9,
+          "comment": "小瑕疵：车辆底层运维类用例可以做精简\n优化"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 8,
+          "comment": "评分反馈包含匹配路线逻辑不合理；\n上报状态多层include嵌套冗余"
+        },
+        "UC5.2": {
+          "score": 8,
+          "comment": "多处箭头方向颠倒，违反UML标准："
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "熊宇辉",
-        "score": "232",
-        "total": "240",
-        "metric": {
-            "UC1": {
-                "UC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC2": {
-                "UC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC3": {
-                "UC3.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.4": {
-                    "score": 8,
-                    "comment": "仅存在参与者泛化"
-                },
-                "UC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC4": {
-                "UC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC4.2": {
-                    "score": 8,
-                    "comment": "系统自动结算不应与车辆相连"
-                },
-                "UC4.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC5": {
-                "UC5.1": {
-                    "score": 8,
-                    "comment": "评分反馈包含匹配路线逻辑不合理；"
-                },
-                "UC5.2": {
-                    "score": 8,
-                    "comment": "多处箭头方向颠倒"
-                },
-                "UC5.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.6": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC5.7": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC6": {
-                "UC6.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC7": {
-                "UC7.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/usecase/袁瑛凯.mdj"
+  },
+  {
+    "name": "熊宇辉",
+    "score": "232",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 8,
+          "comment": "仅存在参与者泛化"
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "系统自动结算不应与车辆相连"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 8,
+          "comment": "评分反馈包含匹配路线逻辑不合理；"
+        },
+        "UC5.2": {
+          "score": 8,
+          "comment": "多处箭头方向颠倒"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "冯梦雅",
-        "score": "228",
-        "total": "240",
-        "metric": {
-            "UC1": {
-                "UC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC2": {
-                "UC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC3": {
-                "UC3.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC4": {
-                "UC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC4.2": {
-                    "score": 6,
-                    "comment": "自动驾驶车辆错连大量内部用例"
-                },
-                "UC4.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC5": {
-                "UC5.1": {
-                    "score": 6,
-                    "comment": "场景误用、标记多余"
-                },
-                "UC5.2": {
-                    "score": 6,
-                    "comment": "多处箭头完全反向，语法硬伤"
-                },
-                "UC5.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.6": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC5.7": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC6": {
-                "UC6.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC7": {
-                "UC7.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/usecase/熊宇辉.mdj"
+  },
+  {
+    "name": "冯梦雅",
+    "score": "228",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 6,
+          "comment": "自动驾驶车辆错连大量内部用例"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 6,
+          "comment": "场景误用、标记多余"
+        },
+        "UC5.2": {
+          "score": 6,
+          "comment": "多处箭头完全反向，语法硬伤"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "谭艺丰",
-        "score": "226",
-        "total": "240",
-        "metric": {
-            "UC1": {
-                "UC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC2": {
-                "UC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC2.4": {
-                    "score": 8,
-                    "comment": "派单相关用例可以小幅精简"
-                },
-                "UC2.5": {
-                    "score": 8,
-                    "comment": "少量车辆底层自控逻辑略超出出行服务业务边界"
-                }
-            },
-            "UC3": {
-                "UC3.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC3.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC4": {
-                "UC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC4.2": {
-                    "score": 8,
-                    "comment": "自动驾驶车辆错误绑定大量内部专属用例"
-                },
-                "UC4.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC5": {
-                "UC5.1": {
-                    "score": 6,
-                    "comment": "两处include箭头逻辑场景、依赖关系设计不合理"
-                },
-                "UC5.2": {
-                    "score": 6,
-                    "comment": "UML语法硬伤，箭头方向颠倒"
-                },
-                "UC5.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "UC5.6": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC5.7": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC6": {
-                "UC6.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "UC6.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "UC7": {
-                "UC7.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/usecase/冯梦雅.mdj"
+  },
+  {
+    "name": "谭艺丰",
+    "score": "226",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
         }
-    }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 8,
+          "comment": "派单相关用例可以小幅精简"
+        },
+        "UC2.5": {
+          "score": 8,
+          "comment": "少量车辆底层自控逻辑略超出出行服务业务边界"
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "自动驾驶车辆错误绑定大量内部专属用例"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 6,
+          "comment": "两处include箭头逻辑场景、依赖关系设计不合理"
+        },
+        "UC5.2": {
+          "score": 6,
+          "comment": "UML语法硬伤，箭头方向颠倒"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/C/usecase/谭艺丰.mdj"
+  }
 ]

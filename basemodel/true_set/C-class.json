@@ -1,617 +1,622 @@
 [
-    {
-        "name": "刘思雨",
-        "score": "233",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 9,
-                    "comment": "少量可拓展业务属性缺失（如用户手机号、订单时间）"
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 7,
-                    "comment": "DispatchCenter→Vehicle 虚线箭头语义模糊，本应为普通关联，误用依赖；\nOrder与DispatchCenter的泛化关系错误"
-                },
-                "CC4.3": {
-                    "score": 7,
-                    "comment": "部分虚线箭头导航方向不符合业务实际"
-                },
-                "CC4.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+  {
+    "name": "刘思雨",
+    "score": "233",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 9,
+          "comment": "少量可拓展业务属性缺失（如用户手机号、订单时间）"
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 7,
+          "comment": "DispatchCenter→Vehicle 虚线箭头语义模糊，本应为普通关联，误用依赖；\nOrder与DispatchCenter的泛化关系错误"
+        },
+        "CC4.3": {
+          "score": 7,
+          "comment": "部分虚线箭头导航方向不符合业务实际"
+        },
+        "CC4.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "袁瑛凯",
-        "score": "227",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 8,
-                    "comment": "List、自定义类型标注不够严谨"
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 7,
-                    "comment": "大量依赖虚线误用，本应为实线双向关联\n 角色关联、执行关系的类型区分不严谨"
-                },
-                "CC4.3": {
-                    "score": 8,
-                    "comment": "虚线箭头导航方向混乱，部分不符合业务实际\n流向"
-                },
-                "CC4.4": {
-                    "score": 4,
-                    "comment": "几乎未标注1、*等多重度，无法体现数量对应关系"
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/class/刘思雨.mdj"
+  },
+  {
+    "name": "袁瑛凯",
+    "score": "227",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 8,
+          "comment": "List、自定义类型标注不够严谨"
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 7,
+          "comment": "大量依赖虚线误用，本应为实线双向关联\n 角色关联、执行关系的类型区分不严谨"
+        },
+        "CC4.3": {
+          "score": 8,
+          "comment": "虚线箭头导航方向混乱，部分不符合业务实际\n流向"
+        },
+        "CC4.4": {
+          "score": 4,
+          "comment": "几乎未标注1、*等多重度，无法体现数量对应关系"
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "熊宇辉",
-        "score": "228",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 6,
-                    "comment": "部分实线关联、虚线依赖混用不够严谨，\n部分业务关联误用依赖"
-                },
-                "CC4.3": {
-                    "score": 7,
-                    "comment": "部分依赖箭头方向不符合实际业务交互流向"
-                },
-                "CC4.4": {
-                    "score": 5,
-                    "comment": "几乎未标注1对多、多对多等多重度，数量\n对应关系缺失"
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/class/袁瑛凯.mdj"
+  },
+  {
+    "name": "熊宇辉",
+    "score": "228",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 6,
+          "comment": "部分实线关联、虚线依赖混用不够严谨，\n部分业务关联误用依赖"
+        },
+        "CC4.3": {
+          "score": 7,
+          "comment": "部分依赖箭头方向不符合实际业务交互流向"
+        },
+        "CC4.4": {
+          "score": 5,
+          "comment": "几乎未标注1对多、多对多等多重度，数量\n对应关系缺失"
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "冯梦雅",
-        "score": "224",
-        "total": "230",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 7,
-                    "comment": "少量依赖/关联区分不够严谨"
-                },
-                "CC4.3": {
-                    "score": 9,
-                    "comment": "部分双向导航未体现"
-                },
-                "CC4.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 8,
-                    "comment": "依赖合理，耦合度低"
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/class/熊宇辉.mdj"
+  },
+  {
+    "name": "冯梦雅",
+    "score": "224",
+    "total": "230",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 7,
+          "comment": "少量依赖/关联区分不够严谨"
+        },
+        "CC4.3": {
+          "score": 9,
+          "comment": "部分双向导航未体现"
+        },
+        "CC4.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 8,
+          "comment": "依赖合理，耦合度低"
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "谭艺丰",
-        "score": "234",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 8,
-                    "comment": "少量关系类型可进一步严谨区分"
-                },
-                "CC4.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.4": {
-                    "score": 8,
-                    "comment": "少数关联可补充完整多重度标注"
-                },
-                "CC4.5": {
-                    "score": 8,
-                    "comment": "部分关系两端未补充角色名称，语义辨识度不足"
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/class/冯梦雅.mdj"
+  },
+  {
+    "name": "谭艺丰",
+    "score": "234",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
-    }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 8,
+          "comment": "少量关系类型可进一步严谨区分"
+        },
+        "CC4.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.4": {
+          "score": 8,
+          "comment": "少数关联可补充完整多重度标注"
+        },
+        "CC4.5": {
+          "score": 8,
+          "comment": "部分关系两端未补充角色名称，语义辨识度不足"
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/C/class/谭艺丰.mdj"
+  }
 ]

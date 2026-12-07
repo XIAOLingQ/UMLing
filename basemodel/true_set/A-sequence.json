@@ -1,557 +1,562 @@
 [
-    {
-        "name": "黄彬菊",
-        "score": "172",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 8,
-                    "comment": "多画一条lifeline2"
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 6,
-                    "comment": "向调度端确认后无法闭合"
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 8,
-                    "comment": "消息激活条重叠"
-                }
-            }
+  {
+    "name": "黄彬菊",
+    "score": "172",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 8,
+          "comment": "多画一条lifeline2"
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 6,
+          "comment": "向调度端确认后无法闭合"
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 8,
+          "comment": "消息激活条重叠"
+        }
+      }
     },
-    {
-        "name": "江羽萱",
-        "score": "164",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 8,
-                    "comment": "缺少支付对象"
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 4,
-                    "comment": "师生用户上车不应该激活自动驾驶车辆，支付类不应该在app端"
-                },
-                "SC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 6,
-                    "comment": "发送接客指令后就直接到达了，用户直接上车了，场景不完整"
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 6,
-                    "comment": "用户的激活条未激活，各对象的激活时常时间不对"
-                }
-            }
+    "path": "./uml/A/sequence/黄彬菊.mdj"
+  },
+  {
+    "name": "江羽萱",
+    "score": "164",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 8,
+          "comment": "缺少支付对象"
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 4,
+          "comment": "师生用户上车不应该激活自动驾驶车辆，支付类不应该在app端"
+        },
+        "SC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 6,
+          "comment": "发送接客指令后就直接到达了，用户直接上车了，场景不完整"
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 6,
+          "comment": "用户的激活条未激活，各对象的激活时常时间不对"
+        }
+      }
     },
-    {
-        "name": "唐雨恬",
-        "score": "164",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 8,
-                    "comment": "缺少支付对象"
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 6,
-                    "comment": "费用的相关消息应在支付对象的生命线中"
-                },
-                "SC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 4,
-                    "comment": "上车时的消息无法闭合"
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 6,
-                    "comment": "用户的激活条没有，且有重叠"
-                }
-            }
+    "path": "./uml/A/sequence/江羽萱.mdj"
+  },
+  {
+    "name": "唐雨恬",
+    "score": "164",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 8,
+          "comment": "缺少支付对象"
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 6,
+          "comment": "费用的相关消息应在支付对象的生命线中"
+        },
+        "SC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 4,
+          "comment": "上车时的消息无法闭合"
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 6,
+          "comment": "用户的激活条没有，且有重叠"
+        }
+      }
     },
-    {
-        "name": "王天力",
-        "score": "144",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 0,
-                    "comment": "命名不合理"
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 0,
-                    "comment": "将调度中心拆分过度"
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 4,
-                    "comment": "上报行程到终点不应由订单类接收"
-                },
-                "SC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 0,
-                    "comment": "几乎所有消息激活条都缺失"
-                }
-            }
+    "path": "./uml/A/sequence/唐雨恬.mdj"
+  },
+  {
+    "name": "王天力",
+    "score": "144",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 0,
+          "comment": "命名不合理"
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 0,
+          "comment": "将调度中心拆分过度"
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 4,
+          "comment": "上报行程到终点不应由订单类接收"
+        },
+        "SC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 0,
+          "comment": "几乎所有消息激活条都缺失"
+        }
+      }
     },
-    {
-        "name": "郑伟",
-        "score": "169",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 5,
-                    "comment": "缺少评价功能"
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 7,
-                    "comment": "返回金额后支付过程未闭合"
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 7,
-                    "comment": "无法查看车辆的实时行驶状态"
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/A/sequence/王天力.mdj"
+  },
+  {
+    "name": "郑伟",
+    "score": "169",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
-    }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 5,
+          "comment": "缺少评价功能"
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 7,
+          "comment": "返回金额后支付过程未闭合"
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 7,
+          "comment": "无法查看车辆的实时行驶状态"
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/A/sequence/郑伟.mdj"
+  }
 ]

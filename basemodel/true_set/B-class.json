@@ -1,617 +1,622 @@
 [
-    {
-        "name": "王俊晧",
-        "score": "223",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 7,
-                    "comment": "关系没有标注汉字"
-                },
-                "CC4.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.4": {
-                    "score": 0,
-                    "comment": "图中没有任何的多重度"
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 6,
-                    "comment": "用户类与调度中心类并无关系，车辆类与调度中心类缺少关系"
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+  {
+    "name": "王俊晧",
+    "score": "223",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 7,
+          "comment": "关系没有标注汉字"
+        },
+        "CC4.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.4": {
+          "score": 0,
+          "comment": "图中没有任何的多重度"
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 6,
+          "comment": "用户类与调度中心类并无关系，车辆类与调度中心类缺少关系"
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "唐亮婕",
-        "score": "226",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 8,
-                    "comment": "缺少核心属性"
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 2,
-                    "comment": "遗漏了属性类型"
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 8,
-                    "comment": "缺少核心方法"
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.4": {
-                    "score": 8,
-                    "comment": "类之间的关联多重度不准确"
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/B/class/王俊晧.mdj"
+  },
+  {
+    "name": "唐亮婕",
+    "score": "226",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 8,
+          "comment": "缺少核心属性"
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 2,
+          "comment": "遗漏了属性类型"
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 8,
+          "comment": "缺少核心方法"
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.4": {
+          "score": 8,
+          "comment": "类之间的关联多重度不准确"
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "黄韬喆",
-        "score": "198",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 8,
-                    "comment": "调度任务类多余"
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 0,
-                    "comment": "属性缺失严重"
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 5,
-                    "comment": "存在明确关系，但未标明关系类型"
-                },
-                "CC4.2": {
-                    "score": 0,
-                    "comment": "未区分"
-                },
-                "CC4.3": {
-                    "score": 2,
-                    "comment": "关系不合理，如师生用户创建车辆"
-                },
-                "CC4.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 8,
-                    "comment": "存在无意义的，如创建"
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 5,
-                    "comment": "缺关系画法"
-                }
-            }
+    "path": "./uml/B/class/唐亮婕.mdj"
+  },
+  {
+    "name": "黄韬喆",
+    "score": "198",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 8,
+          "comment": "调度任务类多余"
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 0,
+          "comment": "属性缺失严重"
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 5,
+          "comment": "存在明确关系，但未标明关系类型"
+        },
+        "CC4.2": {
+          "score": 0,
+          "comment": "未区分"
+        },
+        "CC4.3": {
+          "score": 2,
+          "comment": "关系不合理，如师生用户创建车辆"
+        },
+        "CC4.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 8,
+          "comment": "存在无意义的，如创建"
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 5,
+          "comment": "缺关系画法"
+        }
+      }
     },
-    {
-        "name": "朱子鸣",
-        "score": "217",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 9,
-                    "comment": "订单类缺少车辆id"
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 0,
-                    "comment": "属性的类型完全没有给出"
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 7,
-                    "comment": "车辆类缺少充电返航，调度中心类缺少异常状态处理"
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 8,
-                    "comment": "车辆类应依赖调度中心"
-                },
-                "CC4.2": {
-                    "score": 7,
-                    "comment": "关系没有标注汉字"
-                },
-                "CC4.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.4": {
-                    "score": 6,
-                    "comment": "调度中心与车辆，调度中心与订单类的多重都未标出"
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/B/class/黄韬喆.mdj"
+  },
+  {
+    "name": "朱子鸣",
+    "score": "217",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 9,
+          "comment": "订单类缺少车辆id"
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 0,
+          "comment": "属性的类型完全没有给出"
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 7,
+          "comment": "车辆类缺少充电返航，调度中心类缺少异常状态处理"
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 8,
+          "comment": "车辆类应依赖调度中心"
+        },
+        "CC4.2": {
+          "score": 7,
+          "comment": "关系没有标注汉字"
+        },
+        "CC4.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.4": {
+          "score": 6,
+          "comment": "调度中心与车辆，调度中心与订单类的多重都未标出"
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "代宇扬",
-        "score": "235",
-        "total": "240",
-        "metric": {
-            "CC1": {
-                "CC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC1.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC2": {
-                "CC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC2.5": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC2.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC3": {
-                "CC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC3.4": {
-                    "score": null,
-                    "comment": null
-                },
-                "CC3.5": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC4": {
-                "CC4.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.4": {
-                    "score": 5,
-                    "comment": "多处多重度数字不符合规范"
-                },
-                "CC4.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC4.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC5": {
-                "CC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "CC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "CC6": {
-                "CC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/B/class/朱子鸣.mdj"
+  },
+  {
+    "name": "代宇扬",
+    "score": "235",
+    "total": "240",
+    "metric": {
+      "CC1": {
+        "CC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC1.5": {
+          "score": 10,
+          "comment": null
         }
-    }
+      },
+      "CC2": {
+        "CC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "CC2.5": {
+          "score": null,
+          "comment": null
+        },
+        "CC2.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC3": {
+        "CC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC3.4": {
+          "score": null,
+          "comment": null
+        },
+        "CC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC4": {
+        "CC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.3": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.4": {
+          "score": 5,
+          "comment": "多处多重度数字不符合规范"
+        },
+        "CC4.5": {
+          "score": 10,
+          "comment": null
+        },
+        "CC4.6": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC5": {
+        "CC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "CC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "CC6": {
+        "CC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/B/class/代宇扬.mdj"
+  }
 ]

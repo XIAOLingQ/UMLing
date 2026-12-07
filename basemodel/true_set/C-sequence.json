@@ -1,557 +1,562 @@
 [
-    {
-        "name": "刘思雨",
-        "score": "161",
-        "total": "170",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 7,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": "缺失「订单创建」显式消息、缺失行程确\n认回执、缺少支付结果回执闭环"
-                },
-                "SC2.3": {
-                    "score": 8,
-                    "comment": null
-                },
-                "SC2.4": {
-                    "score": 10,
-                    "comment": "消息7、14的返回箭头指向逻辑瑕疵\n，跨对象消息收发权责轻微错位"
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 6,
-                    "comment": "遗漏车辆到达确认、用户确认\n上车校验等必要闭合步骤"
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+  {
+    "name": "刘思雨",
+    "score": "161",
+    "total": "170",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 7,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": "缺失「订单创建」显式消息、缺失行程确\n认回执、缺少支付结果回执闭环"
+        },
+        "SC2.3": {
+          "score": 8,
+          "comment": null
+        },
+        "SC2.4": {
+          "score": 10,
+          "comment": "消息7、14的返回箭头指向逻辑瑕疵\n，跨对象消息收发权责轻微错位"
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 6,
+          "comment": "遗漏车辆到达确认、用户确认\n上车校验等必要闭合步骤"
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "袁瑛凯",
-        "score": "173",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 8,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": "命名使用简写u/v，表意不够直观，和类图正式名称对应度弱"
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.4": {
-                    "score": 5,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": "未区分同步调用、异步消息、返回消息的箭\n头样式"
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/sequence/刘思雨.mdj"
+  },
+  {
+    "name": "袁瑛凯",
+    "score": "173",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 8,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": "命名使用简写u/v，表意不够直观，和类图正式名称对应度弱"
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.4": {
+          "score": 5,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": "未区分同步调用、异步消息、返回消息的箭\n头样式"
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "熊宇辉",
-        "score": "173",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.4": {
-                    "score": 5,
-                    "comment": "未严格区分同步调用、异步通知、返回应\n答三种箭头样式"
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 8,
-                    "comment": "1. 对象激活条（执行框）使用不够完整规\n范2. 部分长箭头排版、对齐不够工整"
-                }
-            }
+    "path": "./uml/C/sequence/袁瑛凯.mdj"
+  },
+  {
+    "name": "熊宇辉",
+    "score": "173",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.4": {
+          "score": 5,
+          "comment": "未严格区分同步调用、异步通知、返回应\n答三种箭头样式"
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 8,
+          "comment": "1. 对象激活条（执行框）使用不够完整规\n范2. 部分长箭头排版、对齐不够工整"
+        }
+      }
     },
-    {
-        "name": "冯梦雅",
-        "score": "166",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 7,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": "缺失订单创建、行程确认、支付回执等关\n键中间消息"
-                },
-                "SC2.3": {
-                    "score": 7,
-                    "comment": "步骤11支付成功消息发送主体不明确，流\n向权责模糊"
-                },
-                "SC2.4": {
-                    "score": 5,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": "未区分同步调用、异步、返回消息的标准箭头样式"
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 7,
-                    "comment": "缺少用户确认上车、行程完成确认校验"
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 10,
-                    "comment": null
-                }
-            }
+    "path": "./uml/C/sequence/熊宇辉.mdj"
+  },
+  {
+    "name": "冯梦雅",
+    "score": "166",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 7,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": "缺失订单创建、行程确认、支付回执等关\n键中间消息"
+        },
+        "SC2.3": {
+          "score": 7,
+          "comment": "步骤11支付成功消息发送主体不明确，流\n向权责模糊"
+        },
+        "SC2.4": {
+          "score": 5,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": "未区分同步调用、异步、返回消息的标准箭头样式"
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 7,
+          "comment": "缺少用户确认上车、行程完成确认校验"
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
     },
-    {
-        "name": "谭艺丰",
-        "score": "174",
-        "total": "180",
-        "metric": {
-            "SC1": {
-                "SC1.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.4": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.5": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC1.6": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC2": {
-                "SC2.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC2.4": {
-                    "score": 8,
-                    "comment": null
-                },
-                "SC2.5": {
-                    "score": null,
-                    "comment": "未区分同步调用、异步回调、返回消息的UML\n标准箭头样式"
-                }
-            },
-            "SC3": {
-                "SC3.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.3": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC3.4": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC4": {
-                "SC4.1": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.2": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.3": {
-                    "score": null,
-                    "comment": null
-                },
-                "SC4.4": {
-                    "score": null,
-                    "comment": null
-                }
-            },
-            "SC5": {
-                "SC5.1": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.2": {
-                    "score": 10,
-                    "comment": null
-                },
-                "SC5.3": {
-                    "score": 10,
-                    "comment": null
-                }
-            },
-            "SC6": {
-                "SC6.1": {
-                    "score": 6,
-                    "comment": "1. 对象激活条（执行状态框）使用不够完整规范\n2. 消息编号排版不够工整\n3. 部分箭头对齐、线条整洁度不足"
-                }
-            }
+    "path": "./uml/C/sequence/冯梦雅.mdj"
+  },
+  {
+    "name": "谭艺丰",
+    "score": "174",
+    "total": "180",
+    "metric": {
+      "SC1": {
+        "SC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.5": {
+          "score": 10,
+          "comment": null
+        },
+        "SC1.6": {
+          "score": 10,
+          "comment": null
         }
-    }
+      },
+      "SC2": {
+        "SC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC2.4": {
+          "score": 8,
+          "comment": null
+        },
+        "SC2.5": {
+          "score": null,
+          "comment": "未区分同步调用、异步回调、返回消息的UML\n标准箭头样式"
+        }
+      },
+      "SC3": {
+        "SC3.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.3": {
+          "score": 10,
+          "comment": null
+        },
+        "SC3.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC4": {
+        "SC4.1": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.2": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.3": {
+          "score": null,
+          "comment": null
+        },
+        "SC4.4": {
+          "score": null,
+          "comment": null
+        }
+      },
+      "SC5": {
+        "SC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "SC5.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "SC6": {
+        "SC6.1": {
+          "score": 6,
+          "comment": "1. 对象激活条（执行状态框）使用不够完整规范\n2. 消息编号排版不够工整\n3. 部分箭头对齐、线条整洁度不足"
+        }
+      }
+    },
+    "path": "./uml/C/sequence/谭艺丰.mdj"
+  }
 ]
