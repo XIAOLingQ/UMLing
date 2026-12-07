@@ -3,8 +3,13 @@
     "diagram_type": "use_case",
     "diagram_name": "UseCaseDiagram1",
     "elements": [
-      { "id": "C1", "type": "system_boundary", "name": "萝卜快跑校园服务" },
-      { "id": "C2", "type": "use_case", "name": "用户认证", "in": "C1" },
+      {
+        "id": "C1",
+        "type": "system_boundary",
+        "name": "萝卜快跑校园服务",
+        "members": ["C2"]
+      },
+      { "id": "C2", "type": "use_case", "name": "用户认证" },
       { "id": "C3", "type": "actor", "name": "师生用户" }
     ],
     "relations": [

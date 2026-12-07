@@ -396,7 +396,9 @@ def _parse_sequence_diagram(
     containers: list[UmlContainer] = []
     scope = _scope_or_none(diag_node)
 
-    views_by_model = _views_by_model(diag_node, ("UMLMessageView",))
+    views_by_model = _views_by_model(
+        diag_node, ("UMLMessageView", "UMLSeqMessageView")
+    )
 
     def _classify_message(n: dict) -> str:
         sort = (n.get("messageSort") or "synchCall").lower()
@@ -459,16 +461,32 @@ def _parse_sequence_diagram(
         elif t == "UMLMessage":
             _emit_message(n)
         elif t == "UMLCombinedFragment":
-            # 控制结构（alt/opt/loop/par）作为容器收纳
+            ops_raw: list[dict[str, Any]] = []
+            for oi, op in enumerate(n.get("operands") or [], start=1):
+                if not isinstance(op, dict):
+                    continue
+                ops_raw.append(
+                    {
+                        "index": oi,
+                        "id": op.get("_id", ""),
+                        "guard": (op.get("guard") or "") or "",
+                    }
+                )
             containers.append(
                 UmlContainer(
                     id=nid, type="frame",
                     name=n.get("name", "") or "",
-                    raw={"_type": t, "interactionOperator": n.get("interactionOperator")},
+                    raw={
+                        "_type": t,
+                        "interactionOperator": n.get("interactionOperator"),
+                        "operands": ops_raw,
+                    },
                 )
             )
 
-    # 给消息按出现顺序排序号
+    _attach_sequence_message_fragments(diag_node, idx, relations, containers)
+    _order_sequence_relations_by_geometry(diag_node, relations)
+
     for i, r in enumerate(relations, start=1):
         r.sequence_number = i
 
@@ -827,6 +845,157 @@ def _view_center(view: dict | None) -> tuple[float, float] | None:
         return None
 
 
+def _view_rect(view: dict) -> tuple[float, float, float, float] | None:
+    """left, top, width, height。"""
+    L, T, W, H = view.get("left"), view.get("top"), view.get("width"), view.get("height")
+    if any(x is None for x in (L, T, W, H)):
+        return None
+    try:
+        return float(L), float(T), float(W), float(H)
+    except (TypeError, ValueError):
+        return None
+
+
+def _point_in_rect(x: float, y: float, rect: tuple[float, float, float, float]) -> bool:
+    L, T, W, H = rect
+    return L <= x <= L + W and T <= y <= T + H
+
+
+def _message_view_xy(view: dict) -> tuple[float, float] | None:
+    """消息线在画布上的代表点，用于落入 combined fragment / operand。"""
+    pts = _parse_points(view.get("points"))
+    if pts:
+        return (
+            sum(p[0] for p in pts) / len(pts),
+            sum(p[1] for p in pts) / len(pts),
+        )
+    for sv in view.get("subViews") or []:
+        if not isinstance(sv, dict):
+            continue
+        if sv.get("_type") == "EdgeLabelView" and sv.get("visible") is not False:
+            c = _view_center(sv)
+            if c:
+                return c
+    return _view_center(view)
+
+
+def _collect_sequence_fragment_geometry(
+    diag_node: dict, idx: dict[str, dict]
+) -> list[dict[str, Any]]:
+    """从 UMLCombinedFragmentView 收集 fragment 与 operand 的矩形（模型 id + 几何）。"""
+    frames: list[dict[str, Any]] = []
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") != "UMLCombinedFragmentView":
+            continue
+        frag_id = _ref(v.get("model"))
+        frect = _view_rect(v)
+        if not frag_id or not frect:
+            continue
+        operands: list[dict[str, Any]] = []
+        for sv in _walk(v.get("subViews") or []):
+            if sv.get("_type") != "UMLInteractionOperandView":
+                continue
+            op_id = _ref(sv.get("model"))
+            orect = _view_rect(sv)
+            if not op_id or not orect:
+                continue
+            op_model = idx.get(op_id, {})
+            guard = (op_model.get("guard") or "") or ""
+            operands.append(
+                {
+                    "operand_id": op_id,
+                    "guard": guard,
+                    "rect": orect,
+                }
+            )
+        operands.sort(key=lambda o: o["rect"][1])
+        for i, op in enumerate(operands, start=1):
+            op["index"] = i
+        frames.append({"fragment_id": frag_id, "rect": frect, "operands": operands})
+    return frames
+
+
+def _attach_sequence_message_fragments(
+    diag_node: dict,
+    idx: dict[str, dict],
+    relations: list[UmlRelation],
+    containers: list[UmlContainer],
+) -> None:
+    """按视图几何把每条消息归入 combined fragment（及 alt/opt 的 operand）。"""
+    frames = _collect_sequence_fragment_geometry(diag_node, idx)
+    if not frames:
+        return
+
+    view_xy: dict[str, tuple[float, float]] = {}
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") not in ("UMLMessageView", "UMLSeqMessageView"):
+            continue
+        vid = v.get("_id")
+        if not isinstance(vid, str):
+            continue
+        xy = _message_view_xy(v)
+        if xy:
+            view_xy[vid] = xy
+        mid = _ref(v.get("model"))
+        if mid and mid not in view_xy and xy:
+            view_xy[mid] = xy
+
+    member_map: dict[str, list[str]] = {}
+
+    for r in relations:
+        view_id = r.raw.get("view_id") or r.id
+        xy = view_xy.get(view_id) or view_xy.get(r.id)
+        if not xy:
+            continue
+        x, y = xy
+        hits = [f for f in frames if _point_in_rect(x, y, f["rect"])]
+        if not hits:
+            continue
+        # 取面积最小的 fragment（支持嵌套时取内层）
+        chosen = min(hits, key=lambda f: f["rect"][2] * f["rect"][3])
+        r.fragment = chosen["fragment_id"]
+        member_map.setdefault(chosen["fragment_id"], []).append(r.id)
+
+        ops = chosen["operands"]
+        if not ops:
+            continue
+        op_hit = [o for o in ops if _point_in_rect(x, y, o["rect"])]
+        if op_hit:
+            r.operand_index = min(op_hit, key=lambda o: o["rect"][2] * o["rect"][3])["index"]
+        elif len(ops) == 1:
+            r.operand_index = ops[0]["index"]
+
+    for c in containers:
+        if c.type != "frame":
+            continue
+        mids = member_map.get(c.id, [])
+        if mids:
+            c.members = mids
+
+
+def _order_sequence_relations_by_geometry(
+    diag_node: dict, relations: list[UmlRelation]
+) -> None:
+    """按消息在图上的纵向位置排序，使 sequence 序号符合视觉顺序。"""
+    view_xy: dict[str, tuple[float, float]] = {}
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") not in ("UMLMessageView", "UMLSeqMessageView"):
+            continue
+        vid = v.get("_id")
+        if not isinstance(vid, str):
+            continue
+        xy = _message_view_xy(v)
+        if xy:
+            view_xy[vid] = xy
+
+    def _key(r: UmlRelation) -> tuple[float, str]:
+        vid = r.raw.get("view_id") or r.id
+        y = view_xy.get(vid, (0.0, float("inf")))[1]
+        return (y, r.id)
+
+    relations.sort(key=_key)
+
+
 def _parse_points(s: str | None) -> list[tuple[float, float]]:
     """解析 'x1:y1;x2:y2;...' 折线字符串。"""
     if not isinstance(s, str) or not s:
@@ -1047,18 +1216,57 @@ def _attach_subject_membership(
     diag_node: dict, idx: dict[str, dict],
     elements: list[UmlElement], containers: list[UmlContainer],
 ) -> None:
-    """用例图中：根据 SubjectView 的 containedViews 推断哪些用例属于该 subject。
+    """用例图：用例 ↔ 系统边界（UMLUseCaseSubject）归属。
 
-    复杂度高时退化为：把所有 use_case 元素都挂到唯一 subject 下（best-effort）。
+  StarUML 模型层通常不把用例列为 subject 子节点，归属体现在
+  UMLUseCaseSubjectView 矩形与 UMLUseCaseView 的几何包含关系。
+  仅当图上无任何 subject view 且恰好只有一个边界时，才退化为「全放入该边界」。
     """
-    if len(containers) == 1 and elements:
-        sole = containers[0]
-        sole_members = []
+    subjects: list[dict[str, Any]] = []
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") != "UMLUseCaseSubjectView":
+            continue
+        sid = _ref(v.get("model"))
+        rect = _view_rect(v)
+        if sid and rect:
+            subjects.append({"subject_id": sid, "rect": rect})
+
+    use_views: list[tuple[str, float, float]] = []
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") != "UMLUseCaseView":
+            continue
+        uid = _ref(v.get("model"))
+        center = _view_center(v)
+        if uid and center:
+            use_views.append((uid, center[0], center[1]))
+
+    member_map: dict[str, list[str]] = {c.id: [] for c in containers}
+    uc_by_id = {e.id: e for e in elements if e.type == "use_case"}
+
+    if subjects and use_views:
+        for uid, x, y in use_views:
+            hits = [
+                s for s in subjects
+                if _point_in_rect(x, y, s["rect"])
+            ]
+            if not hits:
+                continue
+            chosen = min(hits, key=lambda s: s["rect"][2] * s["rect"][3])
+            sid = chosen["subject_id"]
+            el = uc_by_id.get(uid)
+            if el is not None:
+                el.container = sid
+            member_map.setdefault(sid, []).append(uid)
+    elif len(containers) == 1:
+        sole_id = containers[0].id
         for e in elements:
             if e.type == "use_case":
-                e.container = sole.id
-                sole_members.append(e.id)
-        sole.members = sole_members
+                e.container = sole_id
+                member_map[sole_id].append(e.id)
+
+    for c in containers:
+        if c.type == "system_boundary":
+            c.members = member_map.get(c.id, [])
 
 
 def _dedup_relations(rels: list[UmlRelation]) -> list[UmlRelation]:

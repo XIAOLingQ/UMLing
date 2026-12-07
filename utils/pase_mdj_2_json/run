@@ -1,1 +1,1 @@
-python util_parsemdj_main.py E:\UMLing\dataset\预实验_all\C组-冯亚梦\C组-冯亚梦\C组-冯亚梦-类图\C组-冯亚梦-类图.mdj -o 2.json
+python util_parsemdj_main.py E:\UMLing\basemodel\uml_set\C\usecase\冯亚梦.mdj -o 2.json

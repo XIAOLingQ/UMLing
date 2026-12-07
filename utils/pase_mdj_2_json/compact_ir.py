@@ -4,10 +4,24 @@ from __future__ import annotations
 
 from typing import Any
 
-from ir import UmlDiagram
+from ir import UmlContainer, UmlDiagram
 
 # 交给 LLM 评分的图类型
 LLM_DIAGRAM_TYPES = frozenset({"use_case", "class", "sequence"})
+
+
+def _operand_guard(
+    containers: list[UmlContainer], fragment_id: str | None, operand_index: int | None
+) -> str:
+    if not fragment_id or not operand_index:
+        return ""
+    for c in containers:
+        if c.id != fragment_id:
+            continue
+        for op in c.raw.get("operands") or []:
+            if op.get("index") == operand_index:
+                return (op.get("guard") or "") or ""
+    return ""
 
 
 def _short_id_for(
@@ -67,8 +81,19 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
         op = cont.raw.get("interactionOperator")
         if isinstance(op, str) and op.strip():
             el_cont["operator"] = op.strip()
+        if cont.type == "frame":
+            raw_ops = cont.raw.get("operands") or []
+            if raw_ops:
+                el_cont["operands"] = [
+                    {"index": o["index"], "guard": o.get("guard") or ""}
+                    for o in raw_ops
+                    if isinstance(o, dict) and "index" in o
+                ]
         elements_out.append(el_cont)
 
+    boundary_model_ids = {
+        c.id for c in d.containers if c.type == "system_boundary"
+    }
     for e in d.elements:
         short = _alloc(e.id, e.name, element_type=e.type)
         el: dict[str, Any] = {"id": short, "type": e.type, "name": e.name or ""}
@@ -76,9 +101,14 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
             el["attributes"] = list(e.attributes)
         if e.operations:
             el["operations"] = list(e.operations)
+        # 用例 ↔ 系统边界：只在边界元素的 members 表达，不用 in / B* 关系
         if e.container:
             mapped = id_map.get(e.container)
-            if mapped:
+            if mapped and not (
+                d.diagram_type == "use_case"
+                and e.type == "use_case"
+                and e.container in boundary_model_ids
+            ):
                 el["in"] = mapped
         if e.order_index is not None:
             el["order_index"] = e.order_index
@@ -96,13 +126,15 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
                 )
 
     relations_out: list[dict[str, Any]] = []
+    frame_members: dict[str, list[str]] = {}
     for i, rel in enumerate(d.relations, start=1):
         src = id_map.get(rel.source)
         tgt = id_map.get(rel.target)
         if not src or not tgt:
             continue
+        rid = f"R{i}"
         item: dict[str, Any] = {
-            "id": f"R{i}",
+            "id": rid,
             "type": rel.type,
             "source": src,
             "target": tgt,
@@ -121,7 +153,40 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
             item["role_target"] = rel.role_target
         if rel.sequence_number is not None:
             item["sequence"] = rel.sequence_number
+        if rel.fragment:
+            fin = id_map.get(rel.fragment)
+            if fin:
+                item["in"] = fin
+                frame_members.setdefault(fin, []).append(rid)
+        if rel.operand_index is not None:
+            item["operand"] = rel.operand_index
+            guard = _operand_guard(d.containers, rel.fragment, rel.operand_index)
+            if guard:
+                item["guard"] = guard
         relations_out.append(item)
+
+    for el in elements_out:
+        if el.get("type") == "frame":
+            mids = frame_members.get(el["id"], [])
+            if mids:
+                el["members"] = mids
+
+    if d.diagram_type == "use_case":
+        boundary_member_ids: dict[str, list[str]] = {}
+        for e in d.elements:
+            if e.type != "use_case" or not e.container:
+                continue
+            if e.container not in boundary_model_ids:
+                continue
+            uc_short = id_map.get(e.id)
+            bd_short = id_map.get(e.container)
+            if uc_short and bd_short:
+                boundary_member_ids.setdefault(bd_short, []).append(uc_short)
+        for el in elements_out:
+            if el.get("type") == "system_boundary":
+                mids = boundary_member_ids.get(el["id"], [])
+                if mids:
+                    el["members"] = mids
 
     return {
         "diagram_type": d.diagram_type,

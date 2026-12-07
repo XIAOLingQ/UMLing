@@ -80,6 +80,9 @@ class UmlRelation(BaseModel):
     arrow_style: dict[str, Any] = Field(default_factory=dict)
     # 时序图：消息序号
     sequence_number: int | None = None
+    # 时序图：所属组合片段（UMLCombinedFragment model id）与 operand 序号（1-based）
+    fragment: str | None = None
+    operand_index: int | None = None
     raw: dict[str, Any] = Field(default_factory=dict)
     extra: dict[str, Any] = Field(default_factory=dict)
 
