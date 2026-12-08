@@ -1,0 +1,114 @@
+{
+  "name": null,
+  "score": null,
+  "total": null,
+  "MAE": null,
+  "MSE": null,
+  "Kappa": null,
+  "metric": {
+    "SC1": {
+      "SC1.1": {
+        "score": null,
+        "comment": null
+      },
+      "SC1.2": {
+        "score": null,
+        "comment": null
+      },
+      "SC1.3": {
+        "score": null,
+        "comment": null
+      },
+      "SC1.4": {
+        "score": null,
+        "comment": null
+      },
+      "SC1.5": {
+        "score": null,
+        "comment": null
+      },
+      "SC1.6": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "SC2": {
+      "SC2.1": {
+        "score": null,
+        "comment": null
+      },
+      "SC2.2": {
+        "score": null,
+        "comment": null
+      },
+      "SC2.3": {
+        "score": null,
+        "comment": null
+      },
+      "SC2.4": {
+        "score": null,
+        "comment": null
+      },
+      "SC2.5": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "SC3": {
+      "SC3.1": {
+        "score": null,
+        "comment": null
+      },
+      "SC3.2": {
+        "score": null,
+        "comment": null
+      },
+      "SC3.3": {
+        "score": null,
+        "comment": null
+      },
+      "SC3.4": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "SC4": {
+      "SC4.1": {
+        "score": null,
+        "comment": null
+      },
+      "SC4.2": {
+        "score": null,
+        "comment": null
+      },
+      "SC4.3": {
+        "score": null,
+        "comment": null
+      },
+      "SC4.4": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "SC5": {
+      "SC5.1": {
+        "score": null,
+        "comment": null
+      },
+      "SC5.2": {
+        "score": null,
+        "comment": null
+      },
+      "SC5.3": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "SC6": {
+      "SC6.1": {
+        "score": null,
+        "comment": null
+      }
+    }
+  }
+}

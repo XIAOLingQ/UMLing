@@ -1,4 +1,5 @@
 {
+    "diagramtype": "sequence",
     "SC1": {
         "name": "正确识别对象（Objects / Lifelines）",
         "SC1.1": {

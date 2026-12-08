@@ -22,6 +22,135 @@
         "id": "L4",
         "type": "lifeline",
         "name": "认证和支付系统"
+      },
+      {
+        "id": "A1",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L1",
+        "order_index": 124,
+        "covers_sequences": [
+          1
+        ]
+      },
+      {
+        "id": "A2",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L1",
+        "parent": "A1",
+        "order_index": 152,
+        "covers_sequences": [
+          2
+        ]
+      },
+      {
+        "id": "A3",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L1",
+        "parent": "A1",
+        "order_index": 328,
+        "covers_sequences": [
+          6
+        ]
+      },
+      {
+        "id": "A4",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L1",
+        "parent": "A1",
+        "order_index": 424,
+        "covers_sequences": [
+          7
+        ]
+      },
+      {
+        "id": "A5",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L1",
+        "order_index": 688,
+        "covers_sequences": [
+          10
+        ]
+      },
+      {
+        "id": "A6",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L1",
+        "order_index": 784,
+        "covers_sequences": [
+          11
+        ]
+      },
+      {
+        "id": "A7",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L2",
+        "order_index": 220,
+        "covers_sequences": [
+          3,
+          4
+        ]
+      },
+      {
+        "id": "A8",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L2",
+        "order_index": 304,
+        "covers_sequences": [
+          5,
+          6
+        ]
+      },
+      {
+        "id": "A9",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L2",
+        "order_index": 496,
+        "covers_sequences": [
+          8
+        ]
+      },
+      {
+        "id": "A10",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L2",
+        "order_index": 880,
+        "covers_sequences": [
+          12
+        ]
+      },
+      {
+        "id": "A11",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L3",
+        "order_index": 264,
+        "covers_sequences": [
+          4,
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "id": "A12",
+        "type": "activation",
+        "name": "",
+        "lifeline": "L3",
+        "order_index": 556,
+        "covers_sequences": [
+          9,
+          10
+        ]
       }
     ],
     "relations": [
@@ -33,7 +162,8 @@
         "source_name": "师生用户",
         "target_name": "师生用户",
         "label": "发起登录身份认证",
-        "sequence": 1
+        "sequence": 1,
+        "target_activation": "A1"
       },
       {
         "id": "R2",
@@ -43,7 +173,8 @@
         "source_name": "认证和支付系统",
         "target_name": "师生用户",
         "label": "认证结果",
-        "sequence": 2
+        "sequence": 2,
+        "target_activation": "A2"
       },
       {
         "id": "R3",
@@ -53,7 +184,8 @@
         "source_name": "调度中心",
         "target_name": "调度中心",
         "label": "查询可用车辆",
-        "sequence": 3
+        "sequence": 3,
+        "target_activation": "A7"
       },
       {
         "id": "R4",
@@ -63,7 +195,9 @@
         "source_name": "调度中心",
         "target_name": "自动驾驶车辆",
         "label": "发送调度指令",
-        "sequence": 4
+        "sequence": 4,
+        "from_activation": "A7",
+        "target_activation": "A11"
       },
       {
         "id": "R5",
@@ -73,7 +207,9 @@
         "source_name": "自动驾驶车辆",
         "target_name": "调度中心",
         "label": "确认接收指令",
-        "sequence": 5
+        "sequence": 5,
+        "from_activation": "A11",
+        "target_activation": "A8"
       },
       {
         "id": "R6",
@@ -83,7 +219,9 @@
         "source_name": "调度中心",
         "target_name": "师生用户",
         "label": "预约成功",
-        "sequence": 6
+        "sequence": 6,
+        "from_activation": "A8",
+        "target_activation": "A3"
       },
       {
         "id": "R7",
@@ -93,7 +231,9 @@
         "source_name": "自动驾驶车辆",
         "target_name": "师生用户",
         "label": "到达通知（请上车）",
-        "sequence": 7
+        "sequence": 7,
+        "from_activation": "A11",
+        "target_activation": "A4"
       },
       {
         "id": "R8",
@@ -103,7 +243,9 @@
         "source_name": "自动驾驶车辆",
         "target_name": "调度中心",
         "label": "上报状态：已接到乘客",
-        "sequence": 8
+        "sequence": 8,
+        "from_activation": "A11",
+        "target_activation": "A9"
       },
       {
         "id": "R9",
@@ -113,7 +255,8 @@
         "source_name": "自动驾驶车辆",
         "target_name": "自动驾驶车辆",
         "label": "执行送客",
-        "sequence": 9
+        "sequence": 9,
+        "target_activation": "A12"
       },
       {
         "id": "R10",
@@ -123,7 +266,9 @@
         "source_name": "自动驾驶车辆",
         "target_name": "师生用户",
         "label": "到达终点通知",
-        "sequence": 10
+        "sequence": 10,
+        "from_activation": "A12",
+        "target_activation": "A5"
       },
       {
         "id": "R11",
@@ -133,7 +278,8 @@
         "source_name": "认证和支付系统",
         "target_name": "师生用户",
         "label": "支付成功",
-        "sequence": 11
+        "sequence": 11,
+        "target_activation": "A6"
       },
       {
         "id": "R12",
@@ -143,7 +289,8 @@
         "source_name": "自动驾驶车辆",
         "target_name": "调度中心",
         "label": "上报状态：空闲或待命",
-        "sequence": 12
+        "sequence": 12,
+        "target_activation": "A10"
       }
     ]
   }

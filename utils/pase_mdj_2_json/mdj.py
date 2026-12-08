@@ -486,6 +486,9 @@ def _parse_sequence_diagram(
 
     _attach_sequence_message_fragments(diag_node, idx, relations, containers)
     _order_sequence_relations_by_geometry(diag_node, relations)
+    elements.extend(
+        _attach_sequence_activations(diag_node, relations)
+    )
 
     for i, r in enumerate(relations, start=1):
         r.sequence_number = i

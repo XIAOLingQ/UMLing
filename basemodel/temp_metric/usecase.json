@@ -1,4 +1,5 @@
 {
+    "diagramtype": "usecase",
     "UC1": {
         "name": "识别参与者 (Actors)",
         "UC1.1": {

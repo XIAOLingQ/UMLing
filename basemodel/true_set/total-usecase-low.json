@@ -1,0 +1,2558 @@
+[
+  {
+    "name": "黄彬菊",
+    "score": "230",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 0,
+          "comment": "管理人员与网络用户之间没有泛化关系"
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/A/usecase/黄彬菊.mdj"
+  },
+  {
+    "name": "江羽萱",
+    "score": "221",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 6,
+          "comment": "缺少支付了和路线规划"
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 5,
+          "comment": "验证身份不应作为主用例，匹配车辆与路线应该分开"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 0,
+          "comment": "注册不应该是登录的扩展用例，登录后的主用例的关系未标出"
+        },
+        "UC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/A/usecase/江羽萱.mdj"
+  },
+  {
+    "name": "唐雨恬",
+    "score": "202",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 19,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 6,
+          "comment": "无支付，规划路线等用例"
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 7,
+          "comment": "监控状态太过泛化，需具体"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 0,
+          "comment": "图中无任何关系"
+        },
+        "UC5.2": {
+          "score": 0,
+          "comment": "图中无任何关系"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 0,
+          "comment": "无系统边界"
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 0,
+          "comment": "无系统名称"
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/A/usecase/唐雨恬.mdj"
+  },
+  {
+    "name": "王天力",
+    "score": "202",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 7,
+          "comment": "缺少规划路线，匹配车辆等核心信息"
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 5,
+          "comment": "车辆派单调度派单太过广泛"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 0,
+          "comment": "乘车出行服务，车辆状态监控不应被两个参与者相连，具体需拆分"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 0,
+          "comment": "图中无任何关系"
+        },
+        "UC5.2": {
+          "score": 0,
+          "comment": "图中无任何关系"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/A/usecase/王天力.mdj"
+  },
+  {
+    "name": "郑伟",
+    "score": "231",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 6,
+          "comment": "缺少支付用例"
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 8,
+          "comment": "规划路线不应作为独立的主用力"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 7,
+          "comment": "app认证可作为主用例"
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/A/usecase/郑伟.mdj"
+  },
+  {
+    "name": "王俊晧",
+    "score": "230",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.2": {
+          "score": 0,
+          "comment": "extend方向错误"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/B/usecase/王俊晧.mdj"
+  },
+  {
+    "name": "唐亮婕",
+    "score": "228",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 6,
+          "comment": "gps定位系统，支付系统等没有体现"
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 9,
+          "comment": "少部分用例未严格遵循“动词+名词”的命名规范"
+        },
+        "UC2.4": {
+          "score": 8,
+          "comment": "充电与返航是过细用例"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 7,
+          "comment": "图中缺少include或extend关系"
+        },
+        "UC5.2": {
+          "score": 8,
+          "comment": "include/extend箭头方向或语义使用存在偏差"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/B/usecase/唐亮婕.mdj"
+  },
+  {
+    "name": "朱子鸣",
+    "score": "203",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 8,
+          "comment": "缺少支付用例"
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 7,
+          "comment": "匹配车辆与路线应分为两个用例"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "系统自动结算不应与车辆相连"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 0,
+          "comment": "图中没有任何关系"
+        },
+        "UC5.2": {
+          "score": 0,
+          "comment": "图中没有任何关系"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 0,
+          "comment": "参与者放在了系统边界里面"
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/B/usecase/朱子鸣.mdj"
+  },
+  {
+    "name": "刘思雨",
+    "score": "193",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 9,
+          "comment": "遗漏车辆运维、管理员类可选角色"
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 8,
+          "comment": "缺少支付等必要流程"
+        },
+        "UC2.2": {
+          "score": 9,
+          "comment": "自动驾驶车辆的执行接送、返航、充电等，是系统内部行为，不是外部参与者业务目标"
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 7,
+          "comment": "车辆底层运维用例拆分过细，\n和用户业务用例粒度不统一"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 6,
+          "comment": "自动驾驶车辆绑定内部专属用例，属于\nActor本身定义错误带来的连锁关联错误"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 7,
+          "comment": "include使用场景正确，但箭头方向完全颠倒"
+        },
+        "UC5.2": {
+          "score": 7,
+          "comment": "被包含用例指向主用例，和UML\n标准箭头依赖方向完全相反"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 0,
+          "comment": "完全没有绘制系统边界框，未界定系统范围"
+        },
+        "UC6.2": {
+          "score": 0,
+          "comment": "完全没有绘制系统边界框，未界定系统范围"
+        },
+        "UC6.3": {
+          "score": 0,
+          "comment": "无边界，无系统名称标注"
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/C/usecase/刘思雨.mdj"
+  },
+  {
+    "name": "袁瑛凯",
+    "score": "234",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 9,
+          "comment": "车辆充电、返航、上报状态等底层技\n术动作，不属于外部用户的业务目标"
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 9,
+          "comment": "小瑕疵：车辆底层运维类用例可以做精简\n优化"
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 8,
+          "comment": "评分反馈包含匹配路线逻辑不合理；\n上报状态多层include嵌套冗余"
+        },
+        "UC5.2": {
+          "score": 8,
+          "comment": "多处箭头方向颠倒，违反UML标准："
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/C/usecase/袁瑛凯.mdj"
+  },
+  {
+    "name": "熊宇辉",
+    "score": "232",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 8,
+          "comment": "仅存在参与者泛化"
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "系统自动结算不应与车辆相连"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 8,
+          "comment": "评分反馈包含匹配路线逻辑不合理；"
+        },
+        "UC5.2": {
+          "score": 8,
+          "comment": "多处箭头方向颠倒"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/C/usecase/熊宇辉.mdj"
+  },
+  {
+    "name": "冯梦雅",
+    "score": "228",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 6,
+          "comment": "自动驾驶车辆错连大量内部用例"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 6,
+          "comment": "场景误用、标记多余"
+        },
+        "UC5.2": {
+          "score": 6,
+          "comment": "多处箭头完全反向，语法硬伤"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/C/usecase/冯梦雅.mdj"
+  },
+  {
+    "name": "谭艺丰",
+    "score": "226",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 8,
+          "comment": "派单相关用例可以小幅精简"
+        },
+        "UC2.5": {
+          "score": 8,
+          "comment": "少量车辆底层自控逻辑略超出出行服务业务边界"
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "自动驾驶车辆错误绑定大量内部专属用例"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 6,
+          "comment": "两处include箭头逻辑场景、依赖关系设计不合理"
+        },
+        "UC5.2": {
+          "score": 6,
+          "comment": "UML语法硬伤，箭头方向颠倒"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/C/usecase/谭艺丰.mdj"
+  },
+  {
+    "name": "黄汪洋",
+    "score": "182",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 6,
+          "comment": "“自动结算”和“匹配路线”属后台自动化逻辑，不应作为独立用户用例。"
+        },
+        "UC2.3": {
+          "score": 8,
+          "comment": "名称中违规硬编码了“核心：”、“管理：”等前缀。"
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 0,
+          "comment": "管理人员与网络用户之间没有泛化关系"
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "师生用户不应直接关联“匹配车辆”与“自动结算”，属于业务连线错位。"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 0,
+          "comment": "图中所有的用例之间都是完全孤立的，没有 «include»（包含）或 «extend»（扩展）关系。"
+        },
+        "UC5.2": {
+          "score": 0,
+          "comment": "图中没有任何关系"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 0,
+          "comment": "缺失了系统边界框"
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 0,
+          "comment": "未标注系统名称"
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/D/usecase/黄汪洋.mdj"
+  },
+  {
+    "name": "刘玉玲",
+    "score": "226",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "师生用户 遗漏了与 支付行程费用 的连线（目前该用例仅连接了外部支付系统，导致付钱的主体缺失）。"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 8,
+          "comment": "查看反馈汇总 与 评价与反馈 之间建立了 «extend» 关系，这属于跨不同角色的独立业务交互，语义不正确。"
+        },
+        "UC5.2": {
+          "score": 0,
+          "comment": "部分包含逻辑较为牵强，例如 查看行程状态 去包含 计时，在业务上通常应由 执行接客 去包含 计时 更合理。"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/D/usecase/刘玉玲.mdj"
+  },
+  {
+    "name": "史永康",
+    "score": "186",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 8,
+          "comment": "“自动结算”属于系统后台自动执行逻辑，不应作为人类用户的独立交互用例。"
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "系统自动结算不应与车辆相连"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 0,
+          "comment": "用例之间完全孤立，缺失必要的 «include» 或 «extend» 逻辑关系。"
+        },
+        "UC5.2": {
+          "score": 0,
+          "comment": "图中没有任何关系"
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 0,
+          "comment": "完全缺失系统边界矩形框"
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 0,
+          "comment": "未标注系统名称"
+        },
+        "UC6.4": {
+          "score": 0,
+          "comment": "矩形边界框的顶部完全缺失了系统名称"
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/D/usecase/史永康.mdj"
+  },
+  {
+    "name": "李昕妍",
+    "score": "226",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 6,
+          "comment": "“声音管理器”、“自动报警装置”、“显示器”属于系统内部模块或输出外设，被严重误画为了外部参与者 (Actor)。"
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 0,
+          "comment": "矩形边界框的顶部完全缺失了系统名称"
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/D/usecase/李昕妍.mdj"
+  },
+  {
+    "name": "卫欣",
+    "score": "238",
+    "total": "240",
+    "metric": {
+      "UC1": {
+        "UC1.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC1.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC2": {
+        "UC2.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC2.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC3": {
+        "UC3.1": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.2": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC3.4": {
+          "score": 10,
+          "comment": null
+        },
+        "UC3.5": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC4": {
+        "UC4.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC4.2": {
+          "score": 8,
+          "comment": "师生用户 直接连向了后台自动化逻辑 自动结算，属于业务连线错位。"
+        },
+        "UC4.3": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC5": {
+        "UC5.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.3": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.4": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.5": {
+          "score": null,
+          "comment": null
+        },
+        "UC5.6": {
+          "score": 10,
+          "comment": null
+        },
+        "UC5.7": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC6": {
+        "UC6.1": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.2": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.3": {
+          "score": 10,
+          "comment": null
+        },
+        "UC6.4": {
+          "score": 10,
+          "comment": null
+        }
+      },
+      "UC7": {
+        "UC7.1": {
+          "score": 10,
+          "comment": null
+        }
+      }
+    },
+    "path": "./uml/D/usecase/卫欣.mdj"
+  }
+]
