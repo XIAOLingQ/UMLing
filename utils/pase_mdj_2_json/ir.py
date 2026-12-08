@@ -24,7 +24,7 @@ ElementType = Literal[
     # 类图
     "class", "interface", "enumeration", "package",
     # 时序图
-    "lifeline", "object", "boundary", "control", "entity",
+    "lifeline", "activation", "object", "boundary", "control", "entity",
     # 泳道图
     "swimlane", "activity", "initial", "final",
     "decision", "merge", "fork", "join",

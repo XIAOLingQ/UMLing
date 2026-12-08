@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from ir import UmlContainer, UmlDiagram
+from ir import UmlContainer, UmlDiagram, UmlRelation
 
 # 交给 LLM 评分的图类型
 LLM_DIAGRAM_TYPES = frozenset({"use_case", "class", "sequence"})
@@ -36,6 +36,9 @@ def _short_id_for(
         if element_type == "lifeline":
             counters["l"] += 1
             return f"L{counters['l']}"
+        if element_type == "activation":
+            counters["a"] += 1
+            return f"A{counters['a']}"
         if container_type == "frame" or element_type == "frame":
             counters["f"] += 1
             return f"F{counters['f']}"
@@ -48,7 +51,8 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
     id_map: dict[str, str] = {}
     name_by_id: dict[str, str] = {}
     elements_out: list[dict[str, Any]] = []
-    counters = {"c": 0, "l": 0, "f": 0}
+    counters = {"c": 0, "l": 0, "f": 0, "a": 0}
+    activation_geom: dict[str, dict[str, Any]] = {}
 
     def _alloc(
         orig_id: str,
@@ -97,12 +101,24 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
     for e in d.elements:
         short = _alloc(e.id, e.name, element_type=e.type)
         el: dict[str, Any] = {"id": short, "type": e.type, "name": e.name or ""}
+        if e.type == "activation":
+            ll_short = id_map.get(e.container or "")
+            if ll_short:
+                el["lifeline"] = ll_short
+            parent_vid = e.extra.get("parent")
+            if parent_vid and parent_vid in id_map:
+                el["parent"] = id_map[parent_vid]
+            activation_geom[short] = {
+                "lifeline": ll_short,
+                "top": e.extra.get("top"),
+                "bottom": e.extra.get("bottom"),
+            }
         if e.attributes:
             el["attributes"] = list(e.attributes)
         if e.operations:
             el["operations"] = list(e.operations)
         # 用例 ↔ 系统边界：只在边界元素的 members 表达，不用 in / B* 关系
-        if e.container:
+        if e.container and e.type != "activation":
             mapped = id_map.get(e.container)
             if mapped and not (
                 d.diagram_type == "use_case"
@@ -110,8 +126,6 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
                 and e.container in boundary_model_ids
             ):
                 el["in"] = mapped
-        if e.order_index is not None:
-            el["order_index"] = e.order_index
         elements_out.append(el)
 
     # 补齐仅出现在关系端点、未列入 elements 的 id（罕见）
@@ -164,6 +178,57 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
             if guard:
                 item["guard"] = guard
         relations_out.append(item)
+
+    if d.diagram_type == "sequence" and activation_geom:
+        rel_model_to_rid: list[tuple[UmlRelation, str]] = []
+        for i, rel in enumerate(d.relations, start=1):
+            src = id_map.get(rel.source)
+            tgt = id_map.get(rel.target)
+            if src and tgt:
+                rel_model_to_rid.append((rel, f"R{i}"))
+
+        messages_on_act: dict[str, list[str]] = {aid: [] for aid in activation_geom}
+
+        def _activations_covering(ll_short: str, y: float) -> list[str]:
+            """该纵坐标下、该生命线上所有垂直范围覆盖到的激活条（含嵌套外条）。"""
+            hits: list[str] = []
+            for aid, geom in activation_geom.items():
+                if geom.get("lifeline") != ll_short:
+                    continue
+                top, bottom = geom.get("top"), geom.get("bottom")
+                if top is None or bottom is None:
+                    continue
+                if float(top) <= y <= float(bottom):
+                    hits.append(aid)
+            return hits
+
+        for rel, rid in rel_model_to_rid:
+            y = rel.extra.get("message_y")
+            if y is None:
+                continue
+            try:
+                y_f = float(y)
+            except (TypeError, ValueError):
+                continue
+            seen_ll: set[str] = set()
+            for ll_short in (id_map.get(rel.source), id_map.get(rel.target)):
+                if not ll_short or ll_short in seen_ll:
+                    continue
+                seen_ll.add(ll_short)
+                for act_id in _activations_covering(ll_short, y_f):
+                    if rid not in messages_on_act[act_id]:
+                        messages_on_act[act_id].append(rid)
+
+        seq_of: dict[str, int] = {
+            item["id"]: int(item["sequence"])
+            for item in relations_out
+            if "sequence" in item
+        }
+        for el in elements_out:
+            if el.get("type") != "activation":
+                continue
+            mids = messages_on_act.get(el["id"], [])
+            el["messages"] = sorted(mids, key=lambda m: seq_of.get(m, 0))
 
     for el in elements_out:
         if el.get("type") == "frame":

@@ -882,6 +882,135 @@ def _message_view_xy(view: dict) -> tuple[float, float] | None:
     return _view_center(view)
 
 
+def _lifeline_x_centers_from_diagram(diag_node: dict) -> dict[str, float]:
+    """生命线 model id → 纵向虚线中心 x。"""
+    centers: dict[str, float] = {}
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") not in ("UMLSeqLifelineView", "UMLLifelineView"):
+            continue
+        lid = _ref(v.get("model"))
+        if not lid:
+            continue
+        cx: float | None = None
+        for sv in v.get("subViews") or []:
+            if isinstance(sv, dict) and sv.get("_type") == "UMLLinePartView":
+                rect = _view_rect(sv)
+                if rect:
+                    cx = rect[0] + rect[2] / 2.0
+                    break
+        if cx is None:
+            rect = _view_rect(v)
+            if rect:
+                cx = rect[0] + rect[2] / 2.0
+        if cx is not None:
+            centers[lid] = cx
+    return centers
+
+
+def _nearest_lifeline_id(cx: float, centers: dict[str, float]) -> str | None:
+    if not centers:
+        return None
+    return min(centers.keys(), key=lambda lid: abs(centers[lid] - cx))
+
+
+def _collect_activation_view_records(diag_node: dict) -> list[dict[str, Any]]:
+    out: list[dict[str, Any]] = []
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") != "UMLActivationView":
+            continue
+        vid = v.get("_id")
+        rect = _view_rect(v)
+        if not isinstance(vid, str) or not rect:
+            continue
+        left, top, width, height = rect
+        out.append(
+            {
+                "view_id": vid,
+                "left": left,
+                "top": top,
+                "width": width,
+                "height": height,
+                "bottom": top + height,
+                "center_x": left + width / 2.0,
+            }
+        )
+    return out
+
+
+def _infer_activation_parents(group: list[dict[str, Any]]) -> None:
+    """同生命线上的嵌套：外条垂直包住内条，取面积最小的父条。"""
+    for child in group:
+        parent_id: str | None = None
+        best_area = float("inf")
+        for cand in group:
+            if cand["view_id"] == child["view_id"]:
+                continue
+            if cand["top"] > child["top"] or cand["bottom"] < child["bottom"]:
+                continue
+            if cand["height"] < child["height"]:
+                continue
+            area = cand["height"] * cand["width"]
+            if area < best_area:
+                best_area = area
+                parent_id = cand["view_id"]
+        child["parent_view_id"] = parent_id
+
+
+def _attach_sequence_activations(
+    diag_node: dict, relations: list[UmlRelation]
+) -> list[UmlElement]:
+    """激活条归属生命线；为每条消息记录纵坐标，供压缩时归入对应激活条。"""
+    msg_view_y: dict[str, float] = {}
+    for v in _walk(diag_node.get("ownedViews") or []):
+        if v.get("_type") not in ("UMLMessageView", "UMLSeqMessageView"):
+            continue
+        vid = v.get("_id")
+        if not isinstance(vid, str):
+            continue
+        xy = _message_view_xy(v)
+        if xy:
+            msg_view_y[vid] = xy[1]
+
+    for r in relations:
+        view_id = r.raw.get("view_id")
+        if isinstance(view_id, str) and view_id in msg_view_y:
+            r.extra["message_y"] = msg_view_y[view_id]
+
+    centers = _lifeline_x_centers_from_diagram(diag_node)
+    acts = _collect_activation_view_records(diag_node)
+    if not acts:
+        return []
+
+    by_lifeline: dict[str, list[dict[str, Any]]] = {}
+    for a in acts:
+        lid = _nearest_lifeline_id(a["center_x"], centers)
+        if not lid:
+            continue
+        a["lifeline_id"] = lid
+        by_lifeline.setdefault(lid, []).append(a)
+    for group in by_lifeline.values():
+        _infer_activation_parents(group)
+
+    return [
+        UmlElement(
+            id=a["view_id"],
+            type="activation",
+            name="",
+            container=a["lifeline_id"],
+            raw={"_type": "UMLActivationView"},
+            extra={
+                "top": a["top"],
+                "bottom": a["bottom"],
+                "parent": a.get("parent_view_id"),
+            },
+        )
+        for a in sorted(
+            (x for x in acts if x.get("lifeline_id")),
+            key=lambda x: (x["lifeline_id"], x["top"], x["left"]),
+        )
+    ]
+
+
 def _collect_sequence_fragment_geometry(
     diag_node: dict, idx: dict[str, dict]
 ) -> list[dict[str, Any]]:
