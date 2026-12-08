@@ -160,6 +160,52 @@ def build_user_prompt(
 """
 
 
+def _empty_token_usage() -> dict[str, int]:
+    return {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "api_calls": 0,
+    }
+
+
+def _usage_from_response(resp: Any) -> dict[str, int]:
+    usage = _empty_token_usage()
+    usage["api_calls"] = 1
+    raw = getattr(resp, "usage", None)
+    if raw is None:
+        return usage
+    usage["prompt_tokens"] = int(getattr(raw, "prompt_tokens", 0) or 0)
+    usage["completion_tokens"] = int(getattr(raw, "completion_tokens", 0) or 0)
+    usage["total_tokens"] = int(getattr(raw, "total_tokens", 0) or 0)
+    if usage["total_tokens"] == 0:
+        usage["total_tokens"] = usage["prompt_tokens"] + usage["completion_tokens"]
+    return usage
+
+
+def _merge_token_usage(acc: dict[str, int], delta: dict[str, int]) -> None:
+    for key in ("prompt_tokens", "completion_tokens", "total_tokens", "api_calls"):
+        acc[key] = acc.get(key, 0) + int(delta.get(key, 0) or 0)
+
+
+def _sum_records_token_usage(records: list[dict[str, Any]]) -> dict[str, int]:
+    total = _empty_token_usage()
+    for rec in records:
+        tu = rec.get("token_usage")
+        if isinstance(tu, dict):
+            _merge_token_usage(total, tu)
+    return total
+
+
+def _fmt_token_usage(usage: dict[str, int]) -> str:
+    return (
+        f"prompt={usage.get('prompt_tokens', 0)}  "
+        f"completion={usage.get('completion_tokens', 0)}  "
+        f"total={usage.get('total_tokens', 0)}  "
+        f"calls={usage.get('api_calls', 0)}"
+    )
+
+
 def extract_json_object(text: str) -> dict[str, Any]:
     text = (text or "").strip()
     if text.startswith("```"):
@@ -179,16 +225,18 @@ def call_level_scores(
     system_prompt: str,
     user_content: str,
     conversation: list[dict[str, str]] | None = None,
-) -> tuple[dict[str, Any], list[dict[str, str]]]:
+) -> tuple[dict[str, Any], list[dict[str, str]], dict[str, int]]:
     messages: list[dict[str, str]] = [{"role": "system", "content": system_prompt}]
     if conversation:
         messages.extend(conversation)
     messages.append({"role": "user", "content": user_content})
     content = ""
     parsed: dict[str, Any] = {}
+    usage = _empty_token_usage()
     last_err: Exception | None = None
     for attempt in range(3):
         resp = start_one_session(messages)
+        _merge_token_usage(usage, _usage_from_response(resp))
         content = resp.choices[0].message.content or ""
         try:
             parsed = extract_json_object(content)
@@ -205,7 +253,7 @@ def call_level_scores(
     if last_err is not None:
         raise RuntimeError(f"模型未返回合法 JSON: {content[:500]!r}") from last_err
     messages.append({"role": "assistant", "content": content})
-    return parsed, messages
+    return parsed, messages, usage
 
 
 def apply_level_result(
@@ -364,6 +412,7 @@ def score_one_item(
     result["path"] = item["path"]
 
     conversation: list[dict[str, str]] | None = None
+    token_usage = _empty_token_usage()
     for level_key in iter_first_level_keys(template["metric"]):
         level_rubric = rubric_for_level(full_rubric, level_key)
         user_prompt = build_user_prompt(
@@ -373,11 +422,12 @@ def score_one_item(
             level_rubric=level_rubric,
             uml_json=uml_json,
         )
-        level_payload, conversation = call_level_scores(
+        level_payload, conversation, call_usage = call_level_scores(
             system_prompt=cfg.system_prompt,
             user_content=user_prompt,
             conversation=conversation,
         )
+        _merge_token_usage(token_usage, call_usage)
         apply_level_result(
             result["metric"],
             level_key,
@@ -388,6 +438,7 @@ def score_one_item(
     s, t = sum_metric_scores(result["metric"])
     result["score"] = str(s)
     result["total"] = str(t)
+    result["token_usage"] = token_usage
     return result
 
 
@@ -432,6 +483,7 @@ def _write_experiment_json(
         "MAE": summary["MAE"],
         "MSE": summary["MSE"],
         "Kappa": summary["Kappa"],
+        "token_usage": _sum_records_token_usage(results),
         "records": results,
     }
     snapshot_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -465,6 +517,12 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
 
         done_names = {x["name"] for x in existing if x.get("name")}
         results = list(existing)
+        if done_names:
+            print(
+                f"[{cfg.name}] 从 output_path 续跑: {cfg.output_path.resolve()}  "
+                f"已完成 {len(done_names)} 条（未指定 resume_snapshot_path 时也会读此文件）",
+                flush=True,
+            )
 
     full_rubric = load_json(cfg.metric_path)
     template = load_output_template(cfg, full_rubric)
@@ -504,16 +562,19 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
         persist_results()
         done_names.add(item["name"])
         y_item_t, _ = collect_leaf_pairs_for_item(scored, true_by_name[item["name"]], rubric_leaves)
+        item_tokens = scored.get("token_usage") if isinstance(scored.get("token_usage"), dict) else {}
         print(
             f"  {item['name']}  n叶子={len(y_item_t)}  "
             f"MAE={_fmt_metric(scored.get('MAE'))}  "
             f"MSE={_fmt_metric(scored.get('MSE'))}  "
-            f"Kappa={_fmt_metric(scored.get('Kappa'))}",
+            f"Kappa={_fmt_metric(scored.get('Kappa'))}  "
+            f"tokens({_fmt_token_usage(item_tokens)})",
             flush=True,
         )
 
     metrics = persist_results()
     n_pairs = len(collect_leaf_pairs(results, true_list, rubric_leaves)[0])
+    total_tokens = _sum_records_token_usage(results)
     print(
         f"[{cfg.name}] 对齐叶子分数 n={n_pairs}  "
         f"MAE={_fmt_metric(metrics['MAE'])}  "
@@ -521,6 +582,7 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
         f"Kappa={_fmt_metric(metrics['Kappa'])}",
         flush=True,
     )
+    print(f"[{cfg.name}] 累计 token: {_fmt_token_usage(total_tokens)}", flush=True)
     print(f"[{cfg.name}] 已写入 {cfg.output_path}", flush=True)
     print(f"[{cfg.name}] 实验结果 {snapshot_path}", flush=True)
     return metrics

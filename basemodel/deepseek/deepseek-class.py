@@ -1,4 +1,3 @@
-from ast import Nonlocal
 from pathlib import Path
 
 from score_runner import ScoreJobConfig, run_job
@@ -8,9 +7,9 @@ output_format_path = Path(r"E:\UMLing\basemodel\output\class.json")
 input_uml_path = Path(r"E:\UMLing\basemodel\true_set\total-class-low.json")
 calculate_path = Path(r"E:\UMLing\basemodel\true_set\total-class-low.json")
 output_path = Path(r"E:\UMLing\basemodel\deepseek\output\class.json")
-# 续跑：指向已有实验快照；新开实验设为 None
+# 续跑实验快照；None = 不读快照，但仍会从 output_path（class.json）断点续跑
 resume_snapshot_path = None
-# resume_snapshot_path = None
+# 要从黄彬菊重新开跑：删掉或改名 class.json，并设 resume_snapshot_path = None
 
 requirement = """题目背景：“萝卜快跑”面向高校师生推出校园智慧出行服务，覆盖校园及周边商圈。
 用户端：师生通过APP认证，可预约车辆、实时查看行程、自动结算，并可评分反馈。
