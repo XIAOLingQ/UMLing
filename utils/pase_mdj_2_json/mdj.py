@@ -937,25 +937,6 @@ def _collect_activation_view_records(diag_node: dict) -> list[dict[str, Any]]:
     return out
 
 
-def _infer_activation_parents(group: list[dict[str, Any]]) -> None:
-    """同生命线上的嵌套：外条垂直包住内条，取面积最小的父条。"""
-    for child in group:
-        parent_id: str | None = None
-        best_area = float("inf")
-        for cand in group:
-            if cand["view_id"] == child["view_id"]:
-                continue
-            if cand["top"] > child["top"] or cand["bottom"] < child["bottom"]:
-                continue
-            if cand["height"] < child["height"]:
-                continue
-            area = cand["height"] * cand["width"]
-            if area < best_area:
-                best_area = area
-                parent_id = cand["view_id"]
-        child["parent_view_id"] = parent_id
-
-
 def _attach_sequence_activations(
     diag_node: dict, relations: list[UmlRelation]
 ) -> list[UmlElement]:
@@ -988,8 +969,6 @@ def _attach_sequence_activations(
             continue
         a["lifeline_id"] = lid
         by_lifeline.setdefault(lid, []).append(a)
-    for group in by_lifeline.values():
-        _infer_activation_parents(group)
 
     return [
         UmlElement(
@@ -1001,7 +980,6 @@ def _attach_sequence_activations(
             extra={
                 "top": a["top"],
                 "bottom": a["bottom"],
-                "parent": a.get("parent_view_id"),
             },
         )
         for a in sorted(

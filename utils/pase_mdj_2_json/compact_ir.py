@@ -105,9 +105,6 @@ def compact_diagram(d: UmlDiagram) -> dict[str, Any]:
             ll_short = id_map.get(e.container or "")
             if ll_short:
                 el["lifeline"] = ll_short
-            parent_vid = e.extra.get("parent")
-            if parent_vid and parent_vid in id_map:
-                el["parent"] = id_map[parent_vid]
             activation_geom[short] = {
                 "lifeline": ll_short,
                 "top": e.extra.get("top"),
