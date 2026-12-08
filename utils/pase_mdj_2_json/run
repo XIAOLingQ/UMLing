@@ -1,1 +1,1 @@
-python util_parsemdj_main.py E:\UMLing\basemodel\uml_set\C\usecase\冯亚梦.mdj -o 2.json
+python util_parsemdj_main.py E:\UMLing\basemodel\uml_set\C\sequence\冯亚梦.mdj -o 2.json

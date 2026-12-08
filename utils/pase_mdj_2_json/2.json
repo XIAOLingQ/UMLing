@@ -1,185 +1,149 @@
 [
   {
-    "diagram_type": "use_case",
-    "diagram_name": "UseCaseDiagram1",
+    "diagram_type": "sequence",
+    "diagram_name": "SequenceDiagram1",
     "elements": [
       {
-        "id": "C1",
-        "type": "system_boundary",
-        "name": "萝卜快跑校园服务",
-        "members": [
-          "C2",
-          "C3",
-          "C4",
-          "C5",
-          "C6",
-          "C7",
-          "C8",
-          "C9",
-          "C10",
-          "C11",
-          "C12"
-        ]
-      },
-      {
-        "id": "C2",
-        "type": "use_case",
-        "name": "评分反馈"
-      },
-      {
-        "id": "C3",
-        "type": "use_case",
-        "name": "用户认证"
-      },
-      {
-        "id": "C4",
-        "type": "use_case",
-        "name": "自动结算"
-      },
-      {
-        "id": "C5",
-        "type": "use_case",
-        "name": "实时查看行程"
-      },
-      {
-        "id": "C6",
-        "type": "use_case",
-        "name": "预约车辆"
-      },
-      {
-        "id": "C7",
-        "type": "use_case",
-        "name": "车辆调度"
-      },
-      {
-        "id": "C8",
-        "type": "use_case",
-        "name": "处理异常"
-      },
-      {
-        "id": "C9",
-        "type": "use_case",
-        "name": "监控状态"
-      },
-      {
-        "id": "C10",
-        "type": "use_case",
-        "name": "状态上报"
-      },
-      {
-        "id": "C11",
-        "type": "use_case",
-        "name": "返航与充电"
-      },
-      {
-        "id": "C12",
-        "type": "use_case",
-        "name": "执行接送"
-      },
-      {
-        "id": "C13",
-        "type": "actor",
+        "id": "L1",
+        "type": "lifeline",
         "name": "师生用户"
       },
       {
-        "id": "C14",
-        "type": "actor",
-        "name": "调度人员"
+        "id": "L2",
+        "type": "lifeline",
+        "name": "调度中心"
       },
       {
-        "id": "C15",
-        "type": "actor",
+        "id": "L3",
+        "type": "lifeline",
         "name": "自动驾驶车辆"
+      },
+      {
+        "id": "L4",
+        "type": "lifeline",
+        "name": "认证和支付系统"
       }
     ],
     "relations": [
       {
         "id": "R1",
-        "type": "association",
-        "source": "C13",
-        "target": "C3",
+        "type": "message_sync",
+        "source": "L1",
+        "target": "L1",
         "source_name": "师生用户",
-        "target_name": "用户认证"
+        "target_name": "师生用户",
+        "label": "发起登录身份认证",
+        "sequence": 1
       },
       {
         "id": "R2",
-        "type": "association",
-        "source": "C13",
-        "target": "C2",
-        "source_name": "师生用户",
-        "target_name": "评分反馈"
+        "type": "message_return",
+        "source": "L4",
+        "target": "L1",
+        "source_name": "认证和支付系统",
+        "target_name": "师生用户",
+        "label": "认证结果",
+        "sequence": 2
       },
       {
         "id": "R3",
-        "type": "association",
-        "source": "C13",
-        "target": "C4",
-        "source_name": "师生用户",
-        "target_name": "自动结算"
+        "type": "message_sync",
+        "source": "L2",
+        "target": "L2",
+        "source_name": "调度中心",
+        "target_name": "调度中心",
+        "label": "查询可用车辆",
+        "sequence": 3
       },
       {
         "id": "R4",
-        "type": "association",
-        "source": "C13",
-        "target": "C5",
-        "source_name": "师生用户",
-        "target_name": "实时查看行程"
+        "type": "message_sync",
+        "source": "L2",
+        "target": "L3",
+        "source_name": "调度中心",
+        "target_name": "自动驾驶车辆",
+        "label": "发送调度指令",
+        "sequence": 4
       },
       {
         "id": "R5",
-        "type": "association",
-        "source": "C13",
-        "target": "C6",
-        "source_name": "师生用户",
-        "target_name": "预约车辆"
+        "type": "message_return",
+        "source": "L3",
+        "target": "L2",
+        "source_name": "自动驾驶车辆",
+        "target_name": "调度中心",
+        "label": "确认接收指令",
+        "sequence": 5
       },
       {
         "id": "R6",
-        "type": "association",
-        "source": "C14",
-        "target": "C7",
-        "source_name": "调度人员",
-        "target_name": "车辆调度"
+        "type": "message_return",
+        "source": "L2",
+        "target": "L1",
+        "source_name": "调度中心",
+        "target_name": "师生用户",
+        "label": "预约成功",
+        "sequence": 6
       },
       {
         "id": "R7",
-        "type": "association",
-        "source": "C14",
-        "target": "C8",
-        "source_name": "调度人员",
-        "target_name": "处理异常"
+        "type": "message_sync",
+        "source": "L3",
+        "target": "L1",
+        "source_name": "自动驾驶车辆",
+        "target_name": "师生用户",
+        "label": "到达通知（请上车）",
+        "sequence": 7
       },
       {
         "id": "R8",
-        "type": "association",
-        "source": "C14",
-        "target": "C9",
-        "source_name": "调度人员",
-        "target_name": "监控状态"
+        "type": "message_async",
+        "source": "L3",
+        "target": "L2",
+        "source_name": "自动驾驶车辆",
+        "target_name": "调度中心",
+        "label": "上报状态：已接到乘客",
+        "sequence": 8
       },
       {
         "id": "R9",
-        "type": "association",
-        "source": "C15",
-        "target": "C10",
+        "type": "message_sync",
+        "source": "L3",
+        "target": "L3",
         "source_name": "自动驾驶车辆",
-        "target_name": "状态上报"
+        "target_name": "自动驾驶车辆",
+        "label": "执行送客",
+        "sequence": 9
       },
       {
         "id": "R10",
-        "type": "association",
-        "source": "C15",
-        "target": "C11",
+        "type": "message_async",
+        "source": "L3",
+        "target": "L1",
         "source_name": "自动驾驶车辆",
-        "target_name": "返航与充电"
+        "target_name": "师生用户",
+        "label": "到达终点通知",
+        "sequence": 10
       },
       {
         "id": "R11",
-        "type": "association",
-        "source": "C15",
-        "target": "C12",
+        "type": "message_return",
+        "source": "L4",
+        "target": "L1",
+        "source_name": "认证和支付系统",
+        "target_name": "师生用户",
+        "label": "支付成功",
+        "sequence": 11
+      },
+      {
+        "id": "R12",
+        "type": "message_async",
+        "source": "L3",
+        "target": "L2",
         "source_name": "自动驾驶车辆",
-        "target_name": "执行接送"
+        "target_name": "调度中心",
+        "label": "上报状态：空闲或待命",
+        "sequence": 12
       }
     ]
   }
