@@ -1,4 +1,4 @@
-"""DeepSeek 按一级指标分批评分，并与真集对比计算 MAE / MSE / Kappa（仅 temp_metric 中的叶子指标）。"""
+"""DeepSeek 按一级指标分批评分，并与真集对比计算 MAE / MSE / Kappa（temp_metric 全部叶子；null 按满分对齐）。"""
 
 from __future__ import annotations
 
@@ -7,6 +7,7 @@ import json
 import re
 import sys
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
@@ -25,6 +26,7 @@ _OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 
 _LEAF_KEY = re.compile(r"^(?:CC|UC|SC)\d+\.\d+$")
 _LEVEL_KEY = re.compile(r"^(?:CC|UC|SC)\d+$")
+_FULL_MARK_SCORE = 10.0
 
 
 @dataclass
@@ -38,6 +40,8 @@ class ScoreJobConfig:
     output_path: Path
     system_prompt: str
     requirement: str = ""
+    # 指定既有实验快照（含 records）时，从中续跑并继续写入同一文件
+    resume_snapshot_path: Path | None = None
 
 
 def resolve_mdj_path(rel: str) -> Path:
@@ -257,6 +261,53 @@ def _flatten_leaves(metric_tree: dict[str, Any]) -> dict[str, dict[str, Any]]:
     return out
 
 
+def _raw_leaf_score(leaves: dict[str, dict[str, Any]], leaf: str) -> Any:
+    node = leaves.get(leaf)
+    if not isinstance(node, dict):
+        return None
+    return node.get("score")
+
+
+def _score_for_metric(raw: Any, *, full_mark: float = _FULL_MARK_SCORE) -> float:
+    """评分指标对齐：缺失或 null 视为满分（人工未评 / 不适用）。"""
+    if raw is None:
+        return full_mark
+    return float(raw)
+
+
+def collect_leaf_pairs_for_item(
+    pred: dict[str, Any],
+    true_item: dict[str, Any],
+    rubric_leaf_keys: set[str],
+) -> tuple[list[float], list[float]]:
+    y_pred: list[float] = []
+    y_true: list[float] = []
+    true_leaves = _flatten_leaves(true_item["metric"])
+    pred_leaves = _flatten_leaves(pred["metric"])
+    for leaf in sorted(rubric_leaf_keys):
+        y_true.append(_score_for_metric(_raw_leaf_score(true_leaves, leaf)))
+        y_pred.append(_score_for_metric(_raw_leaf_score(pred_leaves, leaf)))
+    return y_true, y_pred
+
+
+def attach_item_metrics(
+    pred: dict[str, Any],
+    true_by_name: dict[str, dict[str, Any]],
+    rubric_leaf_keys: set[str],
+) -> None:
+    name = pred.get("name")
+    if not name or name not in true_by_name:
+        pred["MAE"] = None
+        pred["MSE"] = None
+        pred["Kappa"] = None
+        return
+    y_true, y_pred = collect_leaf_pairs_for_item(pred, true_by_name[name], rubric_leaf_keys)
+    metrics = compute_mae_mse_kappa(y_true, y_pred)
+    pred["MAE"] = metrics["MAE"]
+    pred["MSE"] = metrics["MSE"]
+    pred["Kappa"] = metrics["Kappa"]
+
+
 def collect_leaf_pairs(
     pred_list: list[dict[str, Any]],
     true_list: list[dict[str, Any]],
@@ -271,15 +322,9 @@ def collect_leaf_pairs(
             continue
         true_leaves = _flatten_leaves(true_by_name[name]["metric"])
         pred_leaves = _flatten_leaves(pred["metric"])
-        for leaf in rubric_leaf_keys:
-            if leaf not in true_leaves or leaf not in pred_leaves:
-                continue
-            ts = true_leaves[leaf].get("score")
-            ps = pred_leaves[leaf].get("score")
-            if ts is None or ps is None:
-                continue
-            y_true.append(float(ts))
-            y_pred.append(float(ps))
+        for leaf in sorted(rubric_leaf_keys):
+            y_true.append(_score_for_metric(_raw_leaf_score(true_leaves, leaf)))
+            y_pred.append(_score_for_metric(_raw_leaf_score(pred_leaves, leaf)))
     return y_true, y_pred
 
 
@@ -350,47 +395,132 @@ def _fmt_metric(v: float | None) -> str:
     return f"{v:.4f}" if v is not None else "N/A"
 
 
+def load_resume_snapshot(
+    path: Path,
+    *,
+    expected_name: str,
+) -> tuple[list[dict[str, Any]], str]:
+    if not path.is_file():
+        raise FileNotFoundError(f"续跑快照不存在: {path}")
+    raw = load_json(path)
+    if isinstance(raw, dict) and isinstance(raw.get("records"), list):
+        snap_name = raw.get("name")
+        if snap_name and snap_name != expected_name:
+            raise ValueError(
+                f"快照图类型为 {snap_name!r}，与当前任务 {expected_name!r} 不一致: {path}"
+            )
+        experiment_time = raw.get("experiment_time")
+        if not isinstance(experiment_time, str) or not experiment_time.strip():
+            experiment_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        return list(raw["records"]), experiment_time
+    if isinstance(raw, list):
+        return list(raw), datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    raise ValueError(f"无法从快照解析 records: {path}")
+
+
+def _write_experiment_json(
+    *,
+    snapshot_path: Path,
+    cfg: ScoreJobConfig,
+    experiment_time: str,
+    results: list[dict[str, Any]],
+    summary: dict[str, float | None],
+) -> None:
+    payload = {
+        "name": cfg.name,
+        "experiment_time": experiment_time,
+        "MAE": summary["MAE"],
+        "MSE": summary["MSE"],
+        "Kappa": summary["Kappa"],
+        "records": results,
+    }
+    snapshot_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, float | None]:
     _OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    if cfg.resume_snapshot_path is not None:
+        snapshot_path = cfg.resume_snapshot_path.resolve()
+        results, experiment_time = load_resume_snapshot(
+            snapshot_path,
+            expected_name=cfg.name,
+        )
+        done_names = {x["name"] for x in results if x.get("name")}
+        print(
+            f"[{cfg.name}] 从快照续跑: {snapshot_path}  "
+            f"已完成 {len(done_names)} 条  experiment_time={experiment_time}",
+            flush=True,
+        )
+    else:
+        started = datetime.now()
+        experiment_time = started.strftime("%Y-%m-%d %H:%M:%S")
+        snapshot_path = _OUTPUT_DIR / f"{cfg.name}_{started.strftime('%Y%m%d_%H%M%S')}.json"
+
+        existing: list[dict[str, Any]] = []
+        if cfg.output_path.is_file():
+            existing = load_json(cfg.output_path)
+            if not isinstance(existing, list):
+                existing = []
+
+        done_names = {x["name"] for x in existing if x.get("name")}
+        results = list(existing)
 
     full_rubric = load_json(cfg.metric_path)
     template = load_output_template(cfg, full_rubric)
     true_list = load_json(cfg.calculate_path)
+    true_by_name = {item["name"]: item for item in true_list}
     rubric_leaves = set(iter_leaf_metric_keys(full_rubric))
-
-    existing: list[dict[str, Any]] = []
-    if cfg.output_path.is_file():
-        existing = load_json(cfg.output_path)
-        if not isinstance(existing, list):
-            existing = []
-
-    done_names = {x["name"] for x in existing if x.get("name")}
-    results = list(existing)
 
     items = load_json(cfg.input_uml_path)
     if max_items is not None:
         items = items[:max_items]
+
+    def persist_results() -> dict[str, float | None]:
+        for rec in results:
+            attach_item_metrics(rec, true_by_name, rubric_leaves)
+        y_true, y_pred = collect_leaf_pairs(results, true_list, rubric_leaves)
+        summary = compute_mae_mse_kappa(y_true, y_pred)
+        cfg.output_path.write_text(
+            json.dumps(results, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        _write_experiment_json(
+            snapshot_path=snapshot_path,
+            cfg=cfg,
+            experiment_time=experiment_time,
+            results=results,
+            summary=summary,
+        )
+        return summary
 
     for item in items:
         if item["name"] in done_names:
             continue
         print(f"[{cfg.name}] 评分: {item['name']} …", flush=True)
         scored = score_one_item(item, cfg, full_rubric, template)
+        attach_item_metrics(scored, true_by_name, rubric_leaves)
         results.append(scored)
-        cfg.output_path.write_text(
-            json.dumps(results, ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
+        persist_results()
         done_names.add(item["name"])
+        y_item_t, _ = collect_leaf_pairs_for_item(scored, true_by_name[item["name"]], rubric_leaves)
+        print(
+            f"  {item['name']}  n叶子={len(y_item_t)}  "
+            f"MAE={_fmt_metric(scored.get('MAE'))}  "
+            f"MSE={_fmt_metric(scored.get('MSE'))}  "
+            f"Kappa={_fmt_metric(scored.get('Kappa'))}",
+            flush=True,
+        )
 
-    y_true, y_pred = collect_leaf_pairs(results, true_list, rubric_leaves)
-    metrics = compute_mae_mse_kappa(y_true, y_pred)
+    metrics = persist_results()
+    n_pairs = len(collect_leaf_pairs(results, true_list, rubric_leaves)[0])
     print(
-        f"[{cfg.name}] 对齐叶子分数 n={len(y_true)}  "
+        f"[{cfg.name}] 对齐叶子分数 n={n_pairs}  "
         f"MAE={_fmt_metric(metrics['MAE'])}  "
         f"MSE={_fmt_metric(metrics['MSE'])}  "
         f"Kappa={_fmt_metric(metrics['Kappa'])}",
         flush=True,
     )
     print(f"[{cfg.name}] 已写入 {cfg.output_path}", flush=True)
+    print(f"[{cfg.name}] 实验结果 {snapshot_path}", flush=True)
     return metrics

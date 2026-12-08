@@ -7,6 +7,8 @@ output_format_path = Path(r"E:\UMLing\basemodel\output\usecase.json")
 input_uml_path = Path(r"E:\UMLing\basemodel\true_set\total-usecase-low.json")
 calculate_path = Path(r"E:\UMLing\basemodel\true_set\total-usecase-low.json")
 output_path = Path(r"E:\UMLing\basemodel\deepseek\output\usecase.json")
+# 续跑：指向已有实验快照；新开实验设为 None
+resume_snapshot_path = None
 
 requirement = """题目背景：“萝卜快跑”面向高校师生推出校园智慧出行服务，覆盖校园及周边商圈。
 用户端：师生通过APP认证，可预约车辆、实时查看行程、自动结算，并可评分反馈。
@@ -32,6 +34,7 @@ def main() -> None:
         output_path=output_path,
         system_prompt=prompt[0]["content"],
         requirement=requirement,
+        resume_snapshot_path=resume_snapshot_path,
     )
     run_job(cfg)
 

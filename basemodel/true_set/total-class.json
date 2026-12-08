@@ -1,8 +1,8 @@
 [
   {
     "name": "黄彬菊",
-    "score": "237",
-    "total": "240",
+    "score": "227",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -113,20 +113,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/A/class/黄彬菊.mdj"
   },
   {
     "name": "江羽萱",
-    "score": "219",
-    "total": "240",
+    "score": "209",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -237,20 +231,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/A/class/江羽萱.mdj"
   },
   {
     "name": "唐雨恬",
-    "score": "213",
-    "total": "240",
+    "score": "203",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -361,20 +349,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/A/class/唐雨恬.mdj"
   },
   {
     "name": "王天力",
-    "score": "222",
-    "total": "240",
+    "score": "202",
+    "total": "220",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -442,7 +424,7 @@
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
+          "score": null,
           "comment": null
         }
       },
@@ -485,20 +467,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/A/class/王天力.mdj"
   },
   {
     "name": "郑伟",
-    "score": "238",
-    "total": "240",
+    "score": "218",
+    "total": "220",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -566,7 +542,7 @@
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
+          "score": null,
           "comment": null
         }
       },
@@ -609,20 +585,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/A/class/郑伟.mdj"
   },
   {
     "name": "王俊晧",
-    "score": "223",
-    "total": "240",
+    "score": "213",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -733,20 +703,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/B/class/王俊晧.mdj"
   },
   {
     "name": "唐亮婕",
-    "score": "226",
-    "total": "240",
+    "score": "216",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -857,20 +821,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/B/class/唐亮婕.mdj"
   },
   {
     "name": "黄韬喆",
-    "score": "198",
-    "total": "240",
+    "score": "193",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -981,20 +939,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 5,
-          "comment": "缺关系画法"
-        }
       }
     },
     "path": "./uml/B/class/黄韬喆.mdj"
   },
   {
     "name": "朱子鸣",
-    "score": "217",
-    "total": "240",
+    "score": "207",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1105,20 +1057,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/B/class/朱子鸣.mdj"
   },
   {
     "name": "代宇扬",
-    "score": "235",
-    "total": "240",
+    "score": "225",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1229,20 +1175,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/B/class/代宇扬.mdj"
   },
   {
     "name": "刘思雨",
-    "score": "233",
-    "total": "240",
+    "score": "223",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1353,20 +1293,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/C/class/刘思雨.mdj"
   },
   {
     "name": "袁瑛凯",
-    "score": "227",
-    "total": "240",
+    "score": "217",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1477,20 +1411,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/C/class/袁瑛凯.mdj"
   },
   {
     "name": "熊宇辉",
-    "score": "228",
-    "total": "240",
+    "score": "218",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1601,20 +1529,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/C/class/熊宇辉.mdj"
   },
   {
     "name": "冯梦雅",
-    "score": "224",
-    "total": "230",
+    "score": "214",
+    "total": "220",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1725,20 +1647,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/C/class/冯梦雅.mdj"
   },
   {
     "name": "谭艺丰",
-    "score": "234",
-    "total": "240",
+    "score": "224",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1849,20 +1765,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/C/class/谭艺丰.mdj"
   },
   {
     "name": "黄汪洋",
-    "score": "224",
-    "total": "240",
+    "score": "214",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -1973,20 +1883,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/D/class/黄汪洋.mdj"
   },
   {
     "name": "刘玉玲",
-    "score": "240",
-    "total": "240",
+    "score": "230",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -2097,20 +2001,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/D/class/刘玉玲.mdj"
   },
   {
     "name": "史永康",
-    "score": "232",
-    "total": "240",
+    "score": "222",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -2221,20 +2119,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/D/class/史永康.mdj"
   },
   {
     "name": "李昕妍",
-    "score": "238",
-    "total": "240",
+    "score": "228",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -2345,20 +2237,14 @@
           "score": 10,
           "comment": null
         }
-      },
-      "CC6": {
-        "CC6.1": {
-          "score": 10,
-          "comment": null
-        }
       }
     },
     "path": "./uml/D/class/李昕妍.mdj"
   },
   {
     "name": "卫欣",
-    "score": "235",
-    "total": "240",
+    "score": "225",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
@@ -2466,12 +2352,6 @@
           "comment": null
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
-        }
-      },
-      "CC6": {
-        "CC6.1": {
           "score": 10,
           "comment": null
         }
