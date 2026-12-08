@@ -1,0 +1,123 @@
+{
+  "name": null,
+  "score": null,
+  "total": null,
+  "metric": {
+    "CC1": {
+      "CC1.1": {
+        "score": null,
+        "comment": null
+      },
+      "CC1.2": {
+        "score": null,
+        "comment": null
+      },
+      "CC1.3": {
+        "score": null,
+        "comment": null
+      },
+      "CC1.4": {
+        "score": null,
+        "comment": null
+      },
+      "CC1.5": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "CC2": {
+      "CC2.1": {
+        "score": null,
+        "comment": null
+      },
+      "CC2.2": {
+        "score": null,
+        "comment": null
+      },
+      "CC2.3": {
+        "score": null,
+        "comment": null
+      },
+      "CC2.4": {
+        "score": null,
+        "comment": null
+      },
+      "CC2.5": {
+        "score": null,
+        "comment": null
+      },
+      "CC2.6": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "CC3": {
+      "CC3.1": {
+        "score": null,
+        "comment": null
+      },
+      "CC3.2": {
+        "score": null,
+        "comment": null
+      },
+      "CC3.3": {
+        "score": null,
+        "comment": null
+      },
+      "CC3.4": {
+        "score": null,
+        "comment": null
+      },
+      "CC3.5": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "CC4": {
+      "CC4.1": {
+        "score": null,
+        "comment": null
+      },
+      "CC4.2": {
+        "score": null,
+        "comment": null
+      },
+      "CC4.3": {
+        "score": null,
+        "comment": null
+      },
+      "CC4.4": {
+        "score": null,
+        "comment": null
+      },
+      "CC4.5": {
+        "score": null,
+        "comment": null
+      },
+      "CC4.6": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "CC5": {
+      "CC5.1": {
+        "score": null,
+        "comment": null
+      },
+      "CC5.2": {
+        "score": null,
+        "comment": null
+      },
+      "CC5.3": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "CC6": {
+      "CC6.1": {
+        "score": null,
+        "comment": null
+      }
+    }
+  }
+}

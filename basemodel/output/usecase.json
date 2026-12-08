@@ -1,0 +1,141 @@
+{
+  "name": null,
+  "score": null,
+  "total": null,
+  "metric": {
+    "UC1": {
+      "UC1.1": {
+        "score": null,
+        "comment": null
+      },
+      "UC1.2": {
+        "score": null,
+        "comment": null
+      },
+      "UC1.3": {
+        "score": null,
+        "comment": null
+      },
+      "UC1.4": {
+        "score": null,
+        "comment": null
+      },
+      "UC1.5": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "UC2": {
+      "UC2.1": {
+        "score": null,
+        "comment": null
+      },
+      "UC2.2": {
+        "score": null,
+        "comment": null
+      },
+      "UC2.3": {
+        "score": null,
+        "comment": null
+      },
+      "UC2.4": {
+        "score": null,
+        "comment": null
+      },
+      "UC2.5": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "UC3": {
+      "UC3.1": {
+        "score": null,
+        "comment": null
+      },
+      "UC3.2": {
+        "score": null,
+        "comment": null
+      },
+      "UC3.3": {
+        "score": null,
+        "comment": null
+      },
+      "UC3.4": {
+        "score": null,
+        "comment": null
+      },
+      "UC3.5": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "UC4": {
+      "UC4.1": {
+        "score": null,
+        "comment": null
+      },
+      "UC4.2": {
+        "score": null,
+        "comment": null
+      },
+      "UC4.3": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "UC5": {
+      "UC5.1": {
+        "score": null,
+        "comment": null
+      },
+      "UC5.2": {
+        "score": null,
+        "comment": null
+      },
+      "UC5.3": {
+        "score": null,
+        "comment": null
+      },
+      "UC5.4": {
+        "score": null,
+        "comment": null
+      },
+      "UC5.5": {
+        "score": null,
+        "comment": null
+      },
+      "UC5.6": {
+        "score": null,
+        "comment": null
+      },
+      "UC5.7": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "UC6": {
+      "UC6.1": {
+        "score": null,
+        "comment": null
+      },
+      "UC6.2": {
+        "score": null,
+        "comment": null
+      },
+      "UC6.3": {
+        "score": null,
+        "comment": null
+      },
+      "UC6.4": {
+        "score": null,
+        "comment": null
+      }
+    },
+    "UC7": {
+      "UC7.1": {
+        "score": null,
+        "comment": null
+      }
+    }
+  }
+}

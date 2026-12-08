@@ -6,13 +6,12 @@ client = OpenAI(
 )
 
 
-def start_one_session(prompt: str):
+def start_one_session(messages: list[dict[str, str]]):
     response = client.chat.completions.create(
         model="deepseek-v4-pro",
-        messages=prompt,
-        logprobs=True,
-        top_logprobs=5,
-        max_tokens=2048
+        messages=messages,
+        max_tokens=4096,
+        temperature=0.3,
     )
     return response
 
