@@ -1,3 +1,4 @@
+"""DeepSeek 按一级指标分批评分，并与真集对比计算 MAE / MSE / Kappa（temp_metric 全部叶子；null 按满分对齐）。"""
 
 from __future__ import annotations
 
@@ -5,6 +6,7 @@ import copy
 import json
 import re
 import sys
+import time
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
@@ -159,6 +161,84 @@ def build_user_prompt(
 """
 
 
+def _empty_token_usage() -> dict[str, int]:
+    return {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "api_calls": 0,
+    }
+
+
+def _usage_from_response(resp: Any) -> dict[str, int]:
+    usage = _empty_token_usage()
+    usage["api_calls"] = 1
+    raw = getattr(resp, "usage", None)
+    if raw is None:
+        return usage
+    usage["prompt_tokens"] = int(getattr(raw, "prompt_tokens", 0) or 0)
+    usage["completion_tokens"] = int(getattr(raw, "completion_tokens", 0) or 0)
+    usage["total_tokens"] = int(getattr(raw, "total_tokens", 0) or 0)
+    if usage["total_tokens"] == 0:
+        usage["total_tokens"] = usage["prompt_tokens"] + usage["completion_tokens"]
+    return usage
+
+
+def _merge_token_usage(acc: dict[str, int], delta: dict[str, int]) -> None:
+    for key in ("prompt_tokens", "completion_tokens", "total_tokens", "api_calls"):
+        acc[key] = acc.get(key, 0) + int(delta.get(key, 0) or 0)
+
+
+def _sum_records_token_usage(records: list[dict[str, Any]]) -> dict[str, int]:
+    total = _empty_token_usage()
+    for rec in records:
+        tu = rec.get("token_usage")
+        if isinstance(tu, dict):
+            _merge_token_usage(total, tu)
+    return total
+
+
+def _fmt_token_usage(usage: dict[str, int]) -> str:
+    return (
+        f"prompt={usage.get('prompt_tokens', 0)}  "
+        f"completion={usage.get('completion_tokens', 0)}  "
+        f"total={usage.get('total_tokens', 0)}  "
+        f"calls={usage.get('api_calls', 0)}"
+    )
+
+
+def _summarize_inference_timing(
+    records: list[dict[str, Any]],
+    *,
+    run_wall_seconds: float | None = None,
+) -> dict[str, float | int | None]:
+    secs: list[float] = []
+    for rec in records:
+        raw = rec.get("inference_seconds")
+        if isinstance(raw, (int, float)) and raw >= 0:
+            secs.append(float(raw))
+    total = sum(secs)
+    n = len(secs)
+    out: dict[str, float | int | None] = {
+        "total_inference_seconds": round(total, 3),
+        "average_inference_seconds_per_sample": round(total / n, 3) if n else None,
+        "scored_sample_count": n,
+    }
+    if run_wall_seconds is not None:
+        out["run_wall_seconds"] = round(run_wall_seconds, 3)
+    return out
+
+
+def _fmt_timing(timing: dict[str, float | int | None]) -> str:
+    avg = timing.get("average_inference_seconds_per_sample")
+    avg_s = f"{avg:.3f}s" if isinstance(avg, (int, float)) else "N/A"
+    total = timing.get("total_inference_seconds")
+    total_s = f"{total:.3f}s" if isinstance(total, (int, float)) else "N/A"
+    wall = timing.get("run_wall_seconds")
+    wall_s = f"{wall:.3f}s" if isinstance(wall, (int, float)) else "N/A"
+    return f"avg/sample={avg_s}  total_infer={total_s}  run_wall={wall_s}"
+
+
 def extract_json_object(text: str) -> dict[str, Any]:
     text = (text or "").strip()
     if text.startswith("```"):
@@ -178,16 +258,18 @@ def call_level_scores(
     system_prompt: str,
     user_content: str,
     conversation: list[dict[str, str]] | None = None,
-) -> tuple[dict[str, Any], list[dict[str, str]]]:
+) -> tuple[dict[str, Any], list[dict[str, str]], dict[str, int]]:
     messages: list[dict[str, str]] = [{"role": "system", "content": system_prompt}]
     if conversation:
         messages.extend(conversation)
     messages.append({"role": "user", "content": user_content})
     content = ""
     parsed: dict[str, Any] = {}
+    usage = _empty_token_usage()
     last_err: Exception | None = None
     for attempt in range(3):
         resp = start_one_session(messages)
+        _merge_token_usage(usage, _usage_from_response(resp))
         content = resp.choices[0].message.content or ""
         try:
             parsed = extract_json_object(content)
@@ -204,7 +286,7 @@ def call_level_scores(
     if last_err is not None:
         raise RuntimeError(f"模型未返回合法 JSON: {content[:500]!r}") from last_err
     messages.append({"role": "assistant", "content": content})
-    return parsed, messages
+    return parsed, messages, usage
 
 
 def apply_level_result(
@@ -363,6 +445,7 @@ def score_one_item(
     result["path"] = item["path"]
 
     conversation: list[dict[str, str]] | None = None
+    token_usage = _empty_token_usage()
     for level_key in iter_first_level_keys(template["metric"]):
         level_rubric = rubric_for_level(full_rubric, level_key)
         user_prompt = build_user_prompt(
@@ -372,11 +455,12 @@ def score_one_item(
             level_rubric=level_rubric,
             uml_json=uml_json,
         )
-        level_payload, conversation = call_level_scores(
+        level_payload, conversation, call_usage = call_level_scores(
             system_prompt=cfg.system_prompt,
             user_content=user_prompt,
             conversation=conversation,
         )
+        _merge_token_usage(token_usage, call_usage)
         apply_level_result(
             result["metric"],
             level_key,
@@ -387,6 +471,7 @@ def score_one_item(
     s, t = sum_metric_scores(result["metric"])
     result["score"] = str(s)
     result["total"] = str(t)
+    result["token_usage"] = token_usage
     return result
 
 
@@ -424,6 +509,7 @@ def _write_experiment_json(
     experiment_time: str,
     results: list[dict[str, Any]],
     summary: dict[str, float | None],
+    run_wall_seconds: float | None = None,
 ) -> None:
     payload = {
         "name": cfg.name,
@@ -431,6 +517,8 @@ def _write_experiment_json(
         "MAE": summary["MAE"],
         "MSE": summary["MSE"],
         "Kappa": summary["Kappa"],
+        "token_usage": _sum_records_token_usage(results),
+        "timing": _summarize_inference_timing(results, run_wall_seconds=run_wall_seconds),
         "records": results,
     }
     snapshot_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -481,6 +569,8 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
     if max_items is not None:
         items = items[:max_items]
 
+    job_start = time.perf_counter()
+
     def persist_results() -> dict[str, float | None]:
         for rec in results:
             attach_item_metrics(rec, true_by_name, rubric_leaves)
@@ -496,6 +586,7 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
             experiment_time=experiment_time,
             results=results,
             summary=summary,
+            run_wall_seconds=time.perf_counter() - job_start,
         )
         return summary
 
@@ -503,22 +594,29 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
         if item["name"] in done_names:
             continue
         print(f"[{cfg.name}] 评分: {item['name']} …", flush=True)
+        infer_start = time.perf_counter()
         scored = score_one_item(item, cfg, full_rubric, template)
+        scored["inference_seconds"] = round(time.perf_counter() - infer_start, 3)
         attach_item_metrics(scored, true_by_name, rubric_leaves)
         results.append(scored)
         persist_results()
         done_names.add(item["name"])
         y_item_t, _ = collect_leaf_pairs_for_item(scored, true_by_name[item["name"]], rubric_leaves)
+        item_tokens = scored.get("token_usage") if isinstance(scored.get("token_usage"), dict) else {}
         print(
             f"  {item['name']}  n叶子={len(y_item_t)}  "
             f"MAE={_fmt_metric(scored.get('MAE'))}  "
             f"MSE={_fmt_metric(scored.get('MSE'))}  "
-            f"Kappa={_fmt_metric(scored.get('Kappa'))}",
+            f"Kappa={_fmt_metric(scored.get('Kappa'))}  "
+            f"tokens({_fmt_token_usage(item_tokens)})  "
+            f"time={scored.get('inference_seconds')}s",
             flush=True,
         )
 
     metrics = persist_results()
     n_pairs = len(collect_leaf_pairs(results, true_list, rubric_leaves)[0])
+    total_tokens = _sum_records_token_usage(results)
+    timing = _summarize_inference_timing(results, run_wall_seconds=time.perf_counter() - job_start)
     print(
         f"[{cfg.name}] 对齐叶子分数 n={n_pairs}  "
         f"MAE={_fmt_metric(metrics['MAE'])}  "
@@ -526,6 +624,8 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
         f"Kappa={_fmt_metric(metrics['Kappa'])}",
         flush=True,
     )
+    print(f"[{cfg.name}] 累计 token: {_fmt_token_usage(total_tokens)}", flush=True)
+    print(f"[{cfg.name}] 推理耗时: {_fmt_timing(timing)}", flush=True)
     print(f"[{cfg.name}] 已写入 {cfg.output_path}", flush=True)
     print(f"[{cfg.name}] 实验结果 {snapshot_path}", flush=True)
     return metrics

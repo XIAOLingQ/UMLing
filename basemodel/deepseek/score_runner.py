@@ -6,6 +6,7 @@ import copy
 import json
 import re
 import sys
+import time
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
@@ -206,6 +207,38 @@ def _fmt_token_usage(usage: dict[str, int]) -> str:
     )
 
 
+def _summarize_inference_timing(
+    records: list[dict[str, Any]],
+    *,
+    run_wall_seconds: float | None = None,
+) -> dict[str, float | int | None]:
+    secs: list[float] = []
+    for rec in records:
+        raw = rec.get("inference_seconds")
+        if isinstance(raw, (int, float)) and raw >= 0:
+            secs.append(float(raw))
+    total = sum(secs)
+    n = len(secs)
+    out: dict[str, float | int | None] = {
+        "total_inference_seconds": round(total, 3),
+        "average_inference_seconds_per_sample": round(total / n, 3) if n else None,
+        "scored_sample_count": n,
+    }
+    if run_wall_seconds is not None:
+        out["run_wall_seconds"] = round(run_wall_seconds, 3)
+    return out
+
+
+def _fmt_timing(timing: dict[str, float | int | None]) -> str:
+    avg = timing.get("average_inference_seconds_per_sample")
+    avg_s = f"{avg:.3f}s" if isinstance(avg, (int, float)) else "N/A"
+    total = timing.get("total_inference_seconds")
+    total_s = f"{total:.3f}s" if isinstance(total, (int, float)) else "N/A"
+    wall = timing.get("run_wall_seconds")
+    wall_s = f"{wall:.3f}s" if isinstance(wall, (int, float)) else "N/A"
+    return f"avg/sample={avg_s}  total_infer={total_s}  run_wall={wall_s}"
+
+
 def extract_json_object(text: str) -> dict[str, Any]:
     text = (text or "").strip()
     if text.startswith("```"):
@@ -235,6 +268,7 @@ def call_level_scores(
     usage = _empty_token_usage()
     last_err: Exception | None = None
     for attempt in range(3):
+        # print(messages)
         resp = start_one_session(messages)
         _merge_token_usage(usage, _usage_from_response(resp))
         content = resp.choices[0].message.content or ""
@@ -476,6 +510,7 @@ def _write_experiment_json(
     experiment_time: str,
     results: list[dict[str, Any]],
     summary: dict[str, float | None],
+    run_wall_seconds: float | None = None,
 ) -> None:
     payload = {
         "name": cfg.name,
@@ -484,6 +519,7 @@ def _write_experiment_json(
         "MSE": summary["MSE"],
         "Kappa": summary["Kappa"],
         "token_usage": _sum_records_token_usage(results),
+        "timing": _summarize_inference_timing(results, run_wall_seconds=run_wall_seconds),
         "records": results,
     }
     snapshot_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -534,6 +570,8 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
     if max_items is not None:
         items = items[:max_items]
 
+    job_start = time.perf_counter()
+
     def persist_results() -> dict[str, float | None]:
         for rec in results:
             attach_item_metrics(rec, true_by_name, rubric_leaves)
@@ -549,6 +587,7 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
             experiment_time=experiment_time,
             results=results,
             summary=summary,
+            run_wall_seconds=time.perf_counter() - job_start,
         )
         return summary
 
@@ -556,7 +595,9 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
         if item["name"] in done_names:
             continue
         print(f"[{cfg.name}] 评分: {item['name']} …", flush=True)
+        infer_start = time.perf_counter()
         scored = score_one_item(item, cfg, full_rubric, template)
+        scored["inference_seconds"] = round(time.perf_counter() - infer_start, 3)
         attach_item_metrics(scored, true_by_name, rubric_leaves)
         results.append(scored)
         persist_results()
@@ -568,13 +609,15 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
             f"MAE={_fmt_metric(scored.get('MAE'))}  "
             f"MSE={_fmt_metric(scored.get('MSE'))}  "
             f"Kappa={_fmt_metric(scored.get('Kappa'))}  "
-            f"tokens({_fmt_token_usage(item_tokens)})",
+            f"tokens({_fmt_token_usage(item_tokens)})  "
+            f"time={scored.get('inference_seconds')}s",
             flush=True,
         )
 
     metrics = persist_results()
     n_pairs = len(collect_leaf_pairs(results, true_list, rubric_leaves)[0])
     total_tokens = _sum_records_token_usage(results)
+    timing = _summarize_inference_timing(results, run_wall_seconds=time.perf_counter() - job_start)
     print(
         f"[{cfg.name}] 对齐叶子分数 n={n_pairs}  "
         f"MAE={_fmt_metric(metrics['MAE'])}  "
@@ -583,6 +626,7 @@ def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None) -> dict[str, f
         flush=True,
     )
     print(f"[{cfg.name}] 累计 token: {_fmt_token_usage(total_tokens)}", flush=True)
+    print(f"[{cfg.name}] 推理耗时: {_fmt_timing(timing)}", flush=True)
     print(f"[{cfg.name}] 已写入 {cfg.output_path}", flush=True)
     print(f"[{cfg.name}] 实验结果 {snapshot_path}", flush=True)
     return metrics
