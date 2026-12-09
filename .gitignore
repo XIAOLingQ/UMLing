@@ -26,4 +26,4 @@ client/pnpm-debug.log*
 *.zip
 
 
-__pycache__
+__pycache__/
