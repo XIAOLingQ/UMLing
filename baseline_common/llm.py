@@ -1,29 +1,27 @@
-"""统一 LLM 调用：默认使用 basemodel/deepseek/util.py。"""
+"""JSON 对话封装；实际模型由 `configure_llm` / 各 baseline 的 util.py 注入。"""
 
 from __future__ import annotations
 
-import importlib.util
 import json
 import re
-import sys
-from pathlib import Path
+from collections.abc import Callable
 from typing import Any
 
-_ROOT = Path(__file__).resolve().parents[1]
-_DEEPSEEK_UTIL = _ROOT / "basemodel" / "deepseek" / "util.py"
+_start_one_session: Callable[[list[dict[str, str]]], Any] | None = None
 
 
-def _load_start_one_session():
-    spec = importlib.util.spec_from_file_location("deepseek_util", _DEEPSEEK_UTIL)
-    if spec is None or spec.loader is None:
-        raise ImportError(f"无法加载 {_DEEPSEEK_UTIL}")
-    mod = importlib.util.module_from_spec(spec)
-    sys.modules["deepseek_util_baseline"] = mod
-    spec.loader.exec_module(mod)
-    return mod.start_one_session
+def configure_llm(start_one_session: Callable[[list[dict[str, str]]], Any]) -> None:
+    """由 baselineN/runner.py 在 import pipeline 之前调用。"""
+    global _start_one_session
+    _start_one_session = start_one_session
 
 
-start_one_session = _load_start_one_session()
+def _session(messages: list[dict[str, str]]):
+    if _start_one_session is None:
+        raise RuntimeError(
+            "尚未绑定 LLM：请在对应 baseline 目录的 runner.py 中调用 configure_llm(util.start_one_session)"
+        )
+    return _start_one_session(messages)
 
 
 def extract_json_object(text: str) -> dict[str, Any]:
@@ -55,7 +53,7 @@ def call_json(
     content = ""
     last_err: Exception | None = None
     for _ in range(max_attempts):
-        resp = start_one_session(messages)
+        resp = _session(messages)
         usage["api_calls"] += 1
         raw_usage = getattr(resp, "usage", None)
         if raw_usage:
@@ -68,12 +66,7 @@ def call_json(
             return parsed, usage
         except (json.JSONDecodeError, ValueError) as e:
             last_err = e
-            messages.append(
-                {
-                    "role": "assistant",
-                    "content": content,
-                }
-            )
+            messages.append({"role": "assistant", "content": content})
             messages.append(
                 {
                     "role": "user",

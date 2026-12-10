@@ -9,15 +9,16 @@ from typing import Any
 
 _DIR = Path(__file__).resolve().parent
 _ROOT = _DIR.parent
-sys.path.insert(0, str(_ROOT))
 sys.path.insert(0, str(_ROOT / "baseline_common"))
+
+from bind_util import bind_baseline_util  # noqa: E402
+
+bind_baseline_util(_DIR)
 
 from exp_loop import run_experiment_batch  # noqa: E402
 
 from config import COLLABORATION_MODE  # noqa: E402
 from pipeline import score_item  # noqa: E402
-
-_ACTIVE_CFG: Any = None
 
 
 @dataclass
@@ -35,9 +36,6 @@ class ScoreJobConfig:
 
 
 def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None):
-    global _ACTIVE_CFG
-    _ACTIVE_CFG = cfg
-
     def _score(item: dict[str, Any], full_rubric: dict[str, Any], template: dict[str, Any]):
         return score_item(item, cfg, full_rubric, template)
 

@@ -12,6 +12,9 @@ def start_one_session(messages: list[dict[str, str]]):
         messages=messages,
         max_tokens=131072,
         temperature=0.3,
+        extra_body={
+            "enable_thinking": False
+        }
     )
     return response
 
@@ -22,4 +25,12 @@ if __name__ == "__main__":
         {"role": "user", "content": "我上句话说了什么"}
 
     ]
-    print(start_one_session(prompt).choices[0].message.content)
+    # print(start_one_session(prompt).choices[0].message.content)
+
+    response = start_one_session(prompt)
+
+    msg = response.choices[0].message
+
+    print("思考内容：", getattr(msg, "reasoning_content", None))
+    print("最终回答：", msg.content)
+    print("Token用量：", response.usage)

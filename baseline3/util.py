@@ -1,0 +1,18 @@
+"""Baseline 3 专用模型配置。"""
+
+from openai import OpenAI
+
+client = OpenAI(
+    api_key="sk-df1ff3a7585e41479e9862440972d29b",
+    base_url="https://api.deepseek.com",
+)
+
+
+def start_one_session(messages: list[dict[str, str]]):
+    return client.chat.completions.create(
+        model="deepseek-v4-pro",
+        messages=messages,
+        max_tokens=4096,
+        temperature=0.3,
+        extra_body={"thinking": {"type": "disabled"}},
+    )

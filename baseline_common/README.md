@@ -6,7 +6,8 @@
 
 此处提供：
 
-- `llm.py` — 调用 DeepSeek API
+- `llm.py` — JSON 调用（由各地 baseline 的 `util.py` 注入）
+- `bind_util.py` — `runner.py` 启动时绑定本目录 `util.start_one_session`
 - `metric_utils.py` — 叶子分数/ issues 工具函数
 - `metric_apply.py` — 将模型 JSON 写入 metric 树
 - `prompts.py` — 角色与系统提示文案

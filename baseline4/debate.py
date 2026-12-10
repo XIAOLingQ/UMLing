@@ -14,7 +14,7 @@ _DS = _ROOT / "basemodel" / "deepseek"
 sys.path.insert(0, str(_DS))
 
 from llm import call_json
-from metric_apply import apply_metric_tree
+from metric_apply import count_scored_leaves, merge_llm_metric_onto
 from prompts import AGENT_ROLES, DEBATE_SYSTEM, JUDGE_SYSTEM
 import score_runner as sr
 
@@ -54,19 +54,16 @@ def revise_after_debate_round(
 ## 其他 Agent
 {json.dumps(peers, ensure_ascii=False, indent=2)}
 
-## 评分标准
-{json.dumps(full_rubric, ensure_ascii=False, indent=2)}
-
-只输出 metric JSON（一级指标为键，叶子含 score、comment、issues）。
+## 输出要求
+只输出一个 JSON 对象，顶层键必须是 {", ".join(sr.iter_first_level_keys(template["metric"]))}。
+每个一级指标下叶子键名如 CC1.1，值为 {{"score": 整数或 null, "comment": 字符串, "issues": []}}。
+不要外包一层 "metric"。
 """
     parsed, usage = call_json(system_prompt=sys, user_content=user)
-    out = copy.deepcopy(template)
+    out = merge_llm_metric_onto(self_metric, template, parsed)
     out["name"] = self_metric.get("name")
     out["path"] = self_metric.get("path")
-    apply_metric_tree(out["metric"], template["metric"], parsed)
-    s, t = sr.sum_metric_scores(out["metric"])
-    out["score"] = str(s)
-    out["total"] = str(t)
+    out["agent_index"] = agent_index
     return out, usage
 
 
@@ -81,22 +78,26 @@ def judge_final(
 ) -> tuple[dict[str, Any], dict[str, int]]:
     user = f"""无条件辩论结束，请输出最终唯一 metric。
 
-## 需求 {requirement[:500]}
+## 需求
+{requirement[:800]}
+
 ## 图类型 {diagram_type}
-## UML
-{json.dumps(uml_json, ensure_ascii=False, indent=2)}
+
 ## 辩论轮数 {debate_rounds}
+
 ## 三 Agent 终稿
 {json.dumps([m.get("metric") for m in agent_metrics], ensure_ascii=False, indent=2)}
 
-只输出 metric 对象（CC1/UC1… 为键）。
+## 输出要求
+只输出一个 JSON，顶层键为 {", ".join(sr.iter_first_level_keys(template["metric"]))}，结构同上。
+不要 markdown，不要 "metric" 外包。
 """
     parsed, usage = call_json(system_prompt=JUDGE_SYSTEM, user_content=user)
-    out = copy.deepcopy(template)
+    base = copy.deepcopy(agent_metrics[0])
+    for cand in agent_metrics:
+        if count_scored_leaves(cand.get("metric") or {}) > count_scored_leaves(base.get("metric") or {}):
+            base = copy.deepcopy(cand)
+    out = merge_llm_metric_onto(base, template, parsed)
     out["name"] = agent_metrics[0].get("name")
     out["path"] = agent_metrics[0].get("path")
-    apply_metric_tree(out["metric"], template["metric"], parsed)
-    s, t = sr.sum_metric_scores(out["metric"])
-    out["score"] = str(s)
-    out["total"] = str(t)
     return out, usage

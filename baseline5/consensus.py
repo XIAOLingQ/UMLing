@@ -14,7 +14,7 @@ _DS = _ROOT / "basemodel" / "deepseek"
 sys.path.insert(0, str(_DS))
 
 from llm import call_json
-from metric_apply import apply_metric_tree
+from metric_apply import merge_llm_metric_onto
 from prompts import AGENT_ROLES, CONSENSUS_SYSTEM
 import score_runner as sr
 
@@ -48,16 +48,12 @@ def revise_consensus_round(
 ## 评分标准
 {json.dumps(full_rubric, ensure_ascii=False, indent=2)}
 
-只输出完整 metric JSON。
+只输出完整 metric JSON；顶层键为一级指标，不要外包 "metric"。
 """
     parsed, usage = call_json(system_prompt=sys, user_content=user)
     base = all_metrics[agent_index]
-    out = copy.deepcopy(template)
+    out = merge_llm_metric_onto(base, template, parsed)
     out["name"] = base.get("name")
     out["path"] = base.get("path")
     out["agent_index"] = agent_index
-    apply_metric_tree(out["metric"], template["metric"], parsed)
-    s, t = sr.sum_metric_scores(out["metric"])
-    out["score"] = str(s)
-    out["total"] = str(t)
     return out, usage

@@ -12,6 +12,7 @@ def start_one_session(messages: list[dict[str, str]]):
         messages=messages,
         max_tokens=131072,
         temperature=0.3,
+        reasoning_effort="none"
     )
     return response
 
@@ -22,4 +23,4 @@ if __name__ == "__main__":
         {"role": "user", "content": "我上句话说了什么"}
 
     ]
-    print(start_one_session(prompt).choices[0].message.content)
+    print(start_one_session(prompt))

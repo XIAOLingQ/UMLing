@@ -8,6 +8,7 @@
 | `pipeline.py` | 独立评价 → 均值 → issues 并集 → 汇总 Agent |
 | `summary_agent.py` | 汇总 Agent 提示与调用 |
 | `runner.py` | `ScoreJobConfig` + `run_job` |
+| `util.py` | **本 baseline 专用** API / 模型 / temperature |
 | `deepseek-*.py` | 入口（对齐 `basemodel/deepseek/deepseek-class.py`） |
 
 ```bash

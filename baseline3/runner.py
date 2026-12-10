@@ -5,11 +5,14 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-_ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(_ROOT / "baseline_common"))
+_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(_DIR.parent / "baseline_common"))
+
+from bind_util import bind_baseline_util
+
+bind_baseline_util(_DIR)
 
 from exp_loop import run_experiment_batch
-
 from config import COLLABORATION_MODE
 from pipeline import score_item
 
@@ -29,12 +32,9 @@ class ScoreJobConfig:
 
 
 def run_job(cfg: ScoreJobConfig, *, max_items: int | None = None):
-    def _score(item, full_rubric, template):
-        return score_item(item, cfg, full_rubric, template)
-
     return run_experiment_batch(
         cfg,
         collaboration_mode=COLLABORATION_MODE,
-        score_one=_score,
+        score_one=lambda item, rub, tpl: score_item(item, cfg, rub, tpl),
         max_items=max_items,
     )
