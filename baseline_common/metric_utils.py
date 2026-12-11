@@ -50,11 +50,12 @@ def median_score(values: list[int | None]) -> int | None:
     return int(round(statistics.median(nums)))
 
 
-def average_score(values: list[int | None]) -> int | None:
-    nums = [int(v) for v in values if v is not None]
+def average_score(values: list[int | None]) -> float | None:
+    """Baseline2 聚合：三 Agent 均值，保留两位小数。"""
+    nums = [float(v) for v in values if v is not None]
     if not nums:
         return None
-    return int(round(sum(nums) / len(nums)))
+    return round(sum(nums) / len(nums), 2)
 
 
 def union_issues(agent_leaves: list[dict[str, Any]]) -> list[str]:

@@ -2,9 +2,8 @@
 
 | 文件 | 作用 |
 |------|------|
-| `debate.py` | 多轮辩论修订 + Judge |
-| `pipeline.py` | 3 Agent 初评 → 无条件辩论 → Judge 终裁 |
+| `debate.py` | **按一级指标块**多轮辩论 + **块级 Judge** |
+| `pipeline.py` | 三 Agent 按块初评（共用）→ 逐块辩论/Judge → **合并**完整 metric |
 | `runner.py` / `deepseek-*.py` | 实验入口 |
 
-
-固定轮次辩论 + 法官裁决，无共识早停。
+流程：对每个 `CC1`、`CC2`… 分别完成辩论与裁决，全部块结束后写入一份最终 JSON（非一次整图辩论）。

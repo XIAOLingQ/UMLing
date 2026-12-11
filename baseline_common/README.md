@@ -13,3 +13,4 @@
 - `prompts.py` — 角色与系统提示文案
 - `agent_independent.py` — 单 Agent 独立按块打分（3 路共用）
 - `exp_loop.py` — 断点续跑、写快照（各 baseline 的 `runner.py` 调用）
+- `level_blocks.py` — 一级块一致判定、B2/B3 块内聚合、B4/B5 块级辩论/协商与合并

@@ -1,15 +1,13 @@
 # Baseline 2
 
-业务代码在本目录：
-
 | 文件 | 作用 |
 |------|------|
-| `config.py` | 常量、题目、输出路径 |
-| `pipeline.py` | 独立评价 → 均值 → issues 并集 → 汇总 Agent |
-| `summary_agent.py` | 汇总 Agent 提示与调用 |
-| `runner.py` | `ScoreJobConfig` + `run_job` |
 | `util.py` | **本 baseline 专用** API / 模型 / temperature |
-| `deepseek-*.py` | 入口（对齐 `basemodel/deepseek/deepseek-class.py`） |
+| `pipeline.py` | 独立初评 → **逐一级块**均值+issues 并集 → 块级汇总 Agent → **合并** |
+| `summary_agent.py` | 汇总 Agent |
+| `runner.py` / `deepseek-*.py` | 实验入口 |
+
+所有一级指标（CC1、CC2…）处理完毕后拼成一份最终 `metric`。
 
 ```bash
 cd e:\UMLing\baseline2

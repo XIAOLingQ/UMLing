@@ -310,8 +310,8 @@ def apply_level_result(
             bucket[sub_key] = copy.deepcopy(tpl)
 
 
-def sum_metric_scores(metric_tree: dict[str, Any], max_per_leaf: int = 10) -> tuple[int, int]:
-    score_sum = 0
+def sum_metric_scores(metric_tree: dict[str, Any], max_per_leaf: int = 10) -> tuple[float, int]:
+    score_sum = 0.0
     total_sum = 0
 
     def walk(node: dict[str, Any]) -> None:
@@ -320,13 +320,13 @@ def sum_metric_scores(metric_tree: dict[str, Any], max_per_leaf: int = 10) -> tu
             if isinstance(v, dict) and _LEAF_KEY.match(k):
                 s = v.get("score")
                 if s is not None:
-                    score_sum += int(s)
+                    score_sum += float(s)
                     total_sum += max_per_leaf
             elif isinstance(v, dict):
                 walk(v)
 
     walk(metric_tree)
-    return score_sum, total_sum
+    return round(score_sum, 2), total_sum
 
 
 def _flatten_leaves(metric_tree: dict[str, Any]) -> dict[str, dict[str, Any]]:

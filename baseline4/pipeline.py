@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import copy
 import sys
 import time
 from pathlib import Path
@@ -18,7 +19,7 @@ from util_parsemdj_main import parse_mdj
 import score_runner as sr
 
 from config import COLLABORATION_MODE, DEBATE_ROUNDS, NUM_AGENTS
-from debate import judge_final, revise_after_debate_round
+from debate import run_debate_and_judge_for_level
 
 
 def _merge_usage(acc: dict[str, int], delta: dict[str, int]) -> None:
@@ -38,6 +39,8 @@ def score_item(
         "num_agents": NUM_AGENTS,
         "debate_rounds": DEBATE_ROUNDS,
         "judge_used": True,
+        "debate_granularity": "first_level_block",
+        "merge_granularity": "first_level_block",
     }
     usage = {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0, "api_calls": 0}
 
@@ -49,36 +52,30 @@ def score_item(
     mdj = sr.resolve_mdj_path(item["path"])
     uml_json = parse_mdj(mdj, cfg.diagram_type)[0]
 
-    for r in range(1, DEBATE_ROUNDS + 1):
-        nxt = []
-        for i in range(NUM_AGENTS):
-            revised, u = revise_after_debate_round(
-                agent_index=i,
-                system_prompt=cfg.system_prompt,
-                requirement=cfg.requirement,
-                diagram_type=cfg.diagram_type,
-                uml_json=uml_json,
-                full_rubric=full_rubric,
-                template=template,
-                self_metric=states[i],
-                all_agent_metrics=states,
-                round_index=r,
-            )
-            _merge_usage(usage, u)
-            nxt.append(revised)
-        states = nxt
+    final_metric = copy.deepcopy(template["metric"])
 
-    final, uj = judge_final(
-        requirement=cfg.requirement,
-        diagram_type=cfg.diagram_type,
-        uml_json=uml_json,
-        template=template,
-        agent_metrics=states,
-        debate_rounds=DEBATE_ROUNDS,
-    )
-    _merge_usage(usage, uj)
+    for level_key in sr.iter_first_level_keys(template["metric"]):
+        level_rubric = sr.rubric_for_level(full_rubric, level_key)
+        template_level = template["metric"][level_key]
+        block, u_block = run_debate_and_judge_for_level(
+            states=states,
+            level_key=level_key,
+            level_rubric=level_rubric,
+            template_level=template_level,
+            cfg=cfg,
+            uml_json=uml_json,
+            debate_rounds=DEBATE_ROUNDS,
+        )
+        _merge_usage(usage, u_block)
+        final_metric[level_key] = copy.deepcopy(block)
+
+    final = copy.deepcopy(template)
     final["name"] = item["name"]
     final["path"] = item["path"]
+    final["metric"] = final_metric
+    s, tot = sr.sum_metric_scores(final_metric)
+    final["score"] = str(s)
+    final["total"] = str(tot)
     final["token_usage"] = usage
     final["inference_seconds"] = round(time.perf_counter() - t0, 3)
     return final, meta

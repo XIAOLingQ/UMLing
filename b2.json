@@ -2,9 +2,9 @@
   "name": "class",
   "experiment_time": "2026-12-09 22:45:03",
   "collaboration_mode": "baseline2_independent_merge",
-  "MAE": 2.831111111111111,
-  "MSE": 10.32,
-  "Kappa": 0.057777777777777775,
+  "MAE": 1.0866666666666667,
+  "MSE": 2.1977777777777776,
+  "Kappa": 0.28888888888888886,
   "token_usage": {
     "prompt_tokens": 2274575,
     "completion_tokens": 179902,
@@ -336,9 +336,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.16,
-      "MSE": 11.56,
-      "Kappa": 0.04
+      "MAE": 1.12,
+      "MSE": 2.32,
+      "Kappa": 0.24
     },
     {
       "name": "江羽萱",
@@ -586,9 +586,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 1.92,
-      "MSE": 5.04,
-      "Kappa": 0.08
+      "MAE": 1.24,
+      "MSE": 2.76,
+      "Kappa": 0.24
     },
     {
       "name": "唐雨恬",
@@ -879,9 +879,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 2.4,
-      "MSE": 8.48,
-      "Kappa": 0.04
+      "MAE": 1.32,
+      "MSE": 2.68,
+      "Kappa": 0.16
     },
     {
       "name": "王天力",
@@ -1221,9 +1221,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.52,
-      "MSE": 15.12,
-      "Kappa": 0.04
+      "MAE": 1.0,
+      "MSE": 1.8,
+      "Kappa": 0.28
     },
     {
       "name": "郑伟",
@@ -1537,9 +1537,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.0,
-      "MSE": 10.52,
-      "Kappa": 0.08
+      "MAE": 1.12,
+      "MSE": 2.08,
+      "Kappa": 0.32
     },
     {
       "name": "王俊晧",
@@ -1870,9 +1870,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.04,
-      "MSE": 11.04,
-      "Kappa": 0.04
+      "MAE": 1.08,
+      "MSE": 2.6,
+      "Kappa": 0.36
     },
     {
       "name": "唐亮婕",
@@ -2145,9 +2145,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 2.04,
-      "MSE": 5.48,
-      "Kappa": 0.08
+      "MAE": 0.8,
+      "MSE": 1.28,
+      "Kappa": 0.4
     },
     {
       "name": "朱子鸣",
@@ -2485,9 +2485,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.44,
-      "MSE": 13.44,
-      "Kappa": 0.0
+      "MAE": 1.96,
+      "MSE": 5.8,
+      "Kappa": 0.08
     },
     {
       "name": "刘思雨",
@@ -2751,9 +2751,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 2.52,
-      "MSE": 8.92,
-      "Kappa": 0.04
+      "MAE": 1.04,
+      "MSE": 1.52,
+      "Kappa": 0.16
     },
     {
       "name": "袁瑛凯",
@@ -3081,9 +3081,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.36,
-      "MSE": 13.76,
-      "Kappa": 0.08
+      "MAE": 0.88,
+      "MSE": 1.52,
+      "Kappa": 0.4
     },
     {
       "name": "熊宇辉",
@@ -3412,9 +3412,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 2.72,
-      "MSE": 9.04,
-      "Kappa": 0.08
+      "MAE": 0.6,
+      "MSE": 1.16,
+      "Kappa": 0.56
     },
     {
       "name": "冯亚梦",
@@ -3760,9 +3760,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.96,
-      "MSE": 18.28,
-      "Kappa": 0.08
+      "MAE": 1.16,
+      "MSE": 1.88,
+      "Kappa": 0.16
     },
     {
       "name": "谭艺丰",
@@ -4095,9 +4095,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 2.36,
-      "MSE": 7.0,
-      "Kappa": 0.04
+      "MAE": 1.4,
+      "MSE": 2.52,
+      "Kappa": 0.12
     },
     {
       "name": "黄汪洋",
@@ -4329,9 +4329,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 1.8,
-      "MSE": 5.72,
-      "Kappa": 0.24
+      "MAE": 0.92,
+      "MSE": 2.04,
+      "Kappa": 0.4
     },
     {
       "name": "刘玉玲",
@@ -4704,9 +4704,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 3.32,
-      "MSE": 12.2,
-      "Kappa": 0.04
+      "MAE": 0.92,
+      "MSE": 1.64,
+      "Kappa": 0.32
     },
     {
       "name": "史永康",
@@ -5011,9 +5011,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 2.28,
-      "MSE": 6.68,
-      "Kappa": 0.04
+      "MAE": 0.88,
+      "MSE": 1.44,
+      "Kappa": 0.36
     },
     {
       "name": "李昕妍",
@@ -5379,9 +5379,9 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 4.04,
-      "MSE": 18.36,
-      "Kappa": 0.0
+      "MAE": 1.24,
+      "MSE": 3.16,
+      "Kappa": 0.32
     },
     {
       "name": "卫欣",
@@ -5658,9 +5658,14 @@
         "num_agents": 3,
         "summary_agent": true
       },
-      "MAE": 2.08,
-      "MSE": 5.12,
-      "Kappa": 0.0
+      "MAE": 0.88,
+      "MSE": 1.36,
+      "Kappa": 0.32
     }
-  ]
+  ],
+  "metrics_recalculated_from": {
+    "true": "E:\\UMLing\\basemodel\\true_set\\total-class-low.json",
+    "rubric": "E:\\UMLing\\basemodel\\temp_metric\\class.json",
+    "pred_source": "E:\\UMLing\\baseline2\\output\\class_20261209_224503.json"
+  }
 }

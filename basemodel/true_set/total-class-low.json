@@ -1,29 +1,29 @@
 [
   {
     "name": "黄彬菊",
-    "score": "227",
+    "score": "171",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少独立的评价反馈类，支付仅停留在服务层"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "定时器属于技术实现机制，不应作为业务领域类"
         },
         "CC1.3": {
           "score": 10,
           "comment": null
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "定时器、地图系统等技术或外部系统类与业务类混在同一层次"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "定时器属于多余的技术实现类"
         }
       },
       "CC2": {
@@ -32,86 +32,86 @@
           "comment": "订单类缺少订单id，时间，车辆id等信息"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心直接存所有订单和车辆状态，应改为关联；用户反馈应独立成类"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单完成情况、地图信息等属性命名略笼统"
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单时间用了time未体现日期，车辆状态用string偏简单"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心把本应关联的订单、车辆集合写成了普通属性"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "车辆缺接送、返航、充电方法，订单缺创建和取消操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "支付费用放用户类、刷卡收款放车辆类不太合适"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "捕捉周围环境等操作偏底层，提醒用户付款少冒号分隔符"
         },
         "CC3.4": {
           "score": null,
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "捕捉周围环境、做出驾驶决策和定时器提醒偏向底层实现细节"
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "缺少行程订单与车辆、订单与支付服务之间的直接关联"
         },
         "CC4.2": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "多处关联误用依赖线；订单与用户用聚合、调度人员与中心用组合均不恰当"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "行程订单聚合指向用户方向反了，调度人员组合指向中心也不合理"
         },
         "CC4.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "部分关联多重性方向别扭，依赖关系未标多重性"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "关联连线均未标注两端角色名"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "与定时器之间的依赖关系没有必要"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心职责过多，行程订单只有一个更新方法显得单薄"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "多个类都连到定时器，增加了不必要依赖"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "主要业务对象都有，但定时器混入和聚合组合误用影响了清晰度"
         }
       }
     },
@@ -119,21 +119,21 @@
   },
   {
     "name": "江羽萱",
-    "score": "209",
+    "score": "182",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "只画了四个基础类，缺少调度人员、支付结算和评价反馈类"
         },
         "CC1.2": {
           "score": 10,
           "comment": null
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "类名统一带“类”字略显冗余"
         },
         "CC1.4": {
           "score": 10,
@@ -146,12 +146,12 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 9,
-          "comment": "订单类缺少车辆id"
+          "score": 6,
+          "comment": "订单缺少车辆id和时间，用户和车辆缺少认证、充电等关键状态"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心的在线车辆总数更像统计派生值"
         },
         "CC2.3": {
           "score": 10,
@@ -172,8 +172,8 @@
       },
       "CC3": {
         "CC3.1": {
-          "score": 7,
-          "comment": "车辆类缺少充电返航，调度中心类缺少异常状态处理"
+          "score": 6,
+          "comment": "车辆缺充电返航，调度中心缺异常处理，缺支付和查看行程操作"
         },
         "CC3.2": {
           "score": 10,
@@ -194,24 +194,24 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 8,
-          "comment": "车辆类应依赖调度中心"
+          "score": 6,
+          "comment": "缺少调度中心与用户的交互关系，也缺评价与支付类对应关联"
         },
         "CC4.2": {
           "score": 7,
-          "comment": "图中的关系没有表明汉字"
+          "comment": "调度中心连订单和车辆用了依赖虚线，用普通关联更合适；缺少泛化关系"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心到车辆只有单向依赖，未体现车辆上报状态方向"
         },
         "CC4.4": {
-          "score": 8,
-          "comment": "调度中心与车辆的多重度未标出"
+          "score": 7,
+          "comment": "调度中心与车辆、订单的多重度未标出"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "连线两端均未标出角色名或关系说明"
         },
         "CC4.6": {
           "score": 10,
@@ -220,16 +220,16 @@
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心属性太少，职责支撑略显单薄"
         },
         "CC5.2": {
           "score": 10,
           "comment": null
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "只有四个核心类，支付、评价和异常流程支撑不足"
         }
       }
     },
@@ -237,35 +237,35 @@
   },
   {
     "name": "唐雨恬",
-    "score": "203",
+    "score": "188",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少独立的支付结算和评价反馈类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "用户类与师生用户类语义高度重合"
         },
         "CC1.3": {
           "score": 10,
           "comment": null
         },
         "CC1.4": {
-          "score": 0,
-          "comment": "师生用户类用用户类抽象层次不同"
+          "score": 7,
+          "comment": "用户类与师生用户类同时存在，抽象层次略有重叠"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "用户父类没有其他关联或子类，与师生用户存在冗余"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 8,
-          "comment": "订单缺少时间"
+          "score": 7,
+          "comment": "订单缺少终点和时间信息，调度中心只有中心编号一个属性"
         },
         "CC2.2": {
           "score": 10,
@@ -276,8 +276,8 @@
           "comment": null
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "订单状态用String不如枚举严谨"
         },
         "CC2.5": {
           "score": null,
@@ -290,12 +290,12 @@
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少用户取消订单、车辆确认接单等操作"
         },
         "CC3.2": {
           "score": 8,
-          "comment": "自动结算订单应在订单类中"
+          "comment": "自动结算放在智能调度中心里不太合适，应归到订单或支付类"
         },
         "CC3.3": {
           "score": 10,
@@ -313,23 +313,23 @@
       "CC4": {
         "CC4.1": {
           "score": 7,
-          "comment": "订单类，车辆类，调度中心类的关系错误"
+          "comment": "师生用户与调度中心缺联系，车辆与订单的对应关系不够清晰"
         },
         "CC4.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "车辆与调度中心用了聚合不合适，调度中心与订单用依赖也不够准确"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "车辆聚合指向调度中心的箭头方向反了，订单与车辆方向也别扭"
         },
         "CC4.4": {
           "score": 0,
           "comment": "图中没有任何的多重度"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "部分连线写了标签，但“处理”语义偏模糊，缺少端点角色名"
         },
         "CC4.6": {
           "score": 10,
@@ -338,16 +338,16 @@
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "师生用户类没有操作略显空壳，调度中心职责偏集中"
         },
         "CC5.2": {
           "score": 10,
           "comment": null
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "主要结构基本完整，但部分连线方向和关系类型有误"
         }
       }
     },
@@ -355,117 +355,117 @@
   },
   {
     "name": "王天力",
-    "score": "202",
-    "total": "220",
+    "score": "147",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少独立的支付结算和认证信息类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度人员继承自师生用户，业务语义不对"
         },
         "CC1.3": {
           "score": 10,
           "comment": null
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "把属性和方法全写到了连线标签里，类框本身是空的"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度人员与师生用户的继承关系没有依据"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 9,
-          "comment": "订单缺少车辆id"
+          "score": 6,
+          "comment": "订单缺少支付状态，用户缺姓名和认证状态，且属性未放进类框"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 4,
+          "comment": "属性散落在关联和泛化连线标签上，没有归属到对应类内部"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "部分属性类型和返回值直接写成了“空”"
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "类型标注不统一，列表和集合未说明元素类型"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "空闲车辆列表、待处理订单队列和关联订单号直接写成普通属性，与连线重复"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "缺少用户查看行程、车辆接送、返航和充电等操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 4,
+          "comment": "操作全部写在关系连线标签上，没有放在各自对应的类内部"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "部分操作返回类型直接写成了“空”"
         },
         "CC3.4": {
           "score": null,
           "comment": null
         },
         "CC3.5": {
-          "score": null,
+          "score": 10,
           "comment": null
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 8,
-          "comment": "用户类与车辆类的关系没标出"
+          "score": 7,
+          "comment": "缺少用户与车辆、调度中心与订单之间的明确关联"
         },
         "CC4.2": {
-          "score": 0,
-          "comment": "图中没区分出合理的关系"
+          "score": 3,
+          "comment": "调度人员继承师生用户关系类型错误，连线上还混写了属性和“依赖”字样"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "调度中心与车辆之间画了两条相反连线，部分方向不清晰"
         },
         "CC4.4": {
-          "score": 7,
-          "comment": "一个自动行驶车辆可有多个订单"
+          "score": 6,
+          "comment": "中心与车辆标成1:1不符合多辆车实际，部分连线缺多重性"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 4,
+          "comment": "连线标签里混入大量属性和方法，角色语义被淹没"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "中心与车辆两条相反关联重复，继承线与关联线语义冲突"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "类框内部完全空着，各类的职责边界无法看清"
         },
         "CC5.2": {
-          "score": 8,
-          "comment": "用户类与调度中心类不应有关系"
+          "score": 7,
+          "comment": "中心与车辆拆成两条双向关联，连接略乱"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "属性和方法全错位在连线上，整体图面可读性差"
         }
       }
     },
@@ -473,21 +473,21 @@
   },
   {
     "name": "郑伟",
-    "score": "218",
-    "total": "220",
+    "score": "179",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "只画了四个基础类，缺少调度人员、支付结算和评价反馈类"
         },
         "CC1.2": {
           "score": 10,
           "comment": null
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "类名带“类”字略冗余，订单类里还留了一个未命名的Attribute8"
         },
         "CC1.4": {
           "score": 10,
@@ -500,38 +500,38 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "订单类缺少费用和状态，车辆缺电量，用户缺联系方式和认证状态"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单里的用户id、车辆id与连线重复，中心列表属性也与连线重叠"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "订单类留有占位符Attribute8，调度中心“订单列表List”少冒号"
         },
         "CC2.4": {
-          "score": 8,
-          "comment": "类图中id用字符串比较好"
+          "score": 7,
+          "comment": "id全用int偏数据库字段，两处把string拼写成了sting，Attribute8没写类型"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "订单类保留了用户id、车辆id外键属性，与关联线重复表达"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "缺少支付结算、路线规划和异常处理具体操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "创建订单放在订单类自身里略显别扭"
         },
         "CC3.3": {
           "score": 10,
@@ -542,48 +542,48 @@
           "comment": null
         },
         "CC3.5": {
-          "score": null,
+          "score": 10,
           "comment": null
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "缺少调度中心与车辆的直接关联，缺少评价与支付类的对应关系"
         },
         "CC4.2": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "用户与中心、车辆与中心用了依赖虚线，用普通关联更合适；缺泛化关系"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "车辆依赖调度中心的方向略别扭，未体现中心主动调度"
         },
         "CC4.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "在依赖虚线上标注了多重性，不太符合UML规范"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "连线只写了“关联”“依赖”，未标明角色名"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单外键属性和调度中心列表属性与连线语义重复"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心职责略集中，订单类偏向数据结构"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "中心与用户、车辆均使用依赖线，耦合表达不够准确"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "整体偏简化，缺少支付、评价和调度人员类支撑"
         }
       }
     },
@@ -591,25 +591,25 @@
   },
   {
     "name": "王俊晧",
-    "score": "213",
+    "score": "162",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少支付结算和认证信息相关类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "评价类和路线类对订单用了组合关系，生命周期绑定过强"
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "类名统一带“类”字略冗余"
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "时间、状态、评价内容等属性全用float/double，偏底层实现"
         },
         "CC1.5": {
           "score": 10,
@@ -618,90 +618,90 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "车辆缺位置、电量和载客状态，调度中心只有一个订单编号属性"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "订单编号放在调度中心类不合适；订单路径属性和路线类重复"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "评价类的“内容”命名过简，订单类属性全带“订单”前缀"
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 4,
+          "comment": "多处类型明显不对：时间用double，路径、状态和评价内容全用了float"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心的订单编号和订单路径本应直接用连线表达"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少车辆接单确认、调度中心异常处理等操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "结算订单放用户类、增删改查放订单类、提交评价放评价类，职责归属不太合理"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "接送、返航等命名略简略，删除/修改/查找订单偏数据库CRUD命名"
         },
         "CC3.4": {
           "score": null,
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "创建、删除、修改、查找订单偏向底层增删改查细节"
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心缺少与订单、车辆的直接关联，车辆与订单也缺关联"
         },
         "CC4.2": {
-          "score": 7,
-          "comment": "关系没有标注汉字"
+          "score": 6,
+          "comment": "订单与评价、路线用组合过强；车辆与中心、中心与用户误用了依赖虚线"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心依赖用户的方向反了，应由用户发起请求"
         },
         "CC4.4": {
           "score": 0,
           "comment": "图中没有任何的多重度"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "所有连线均未标出角色名或关系标签"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户直连车辆与通过订单连车辆语义重复"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类塞了五个操作偏重，调度中心只有一个属性太单薄"
         },
         "CC5.2": {
-          "score": 6,
-          "comment": "用户类与调度中心类并无关系，车辆类与调度中心类缺少关系"
+          "score": 7,
+          "comment": "用户直连车辆、中心直接依赖用户都不太必要"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "类覆盖较全，但属性类型错误和组合/依赖误用影响了准确性"
         }
       }
     },
@@ -709,17 +709,17 @@
   },
   {
     "name": "唐亮婕",
-    "score": "216",
+    "score": "183",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "缺少路线、支付结算和评价反馈相关类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "调度中心与调度员职责边界略有一点交叉"
         },
         "CC1.3": {
           "score": 10,
@@ -736,16 +736,16 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 8,
-          "comment": "缺少核心属性"
+          "score": 7,
+          "comment": "订单缺少时间信息，车辆缺位置信息，用户缺认证状态"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单里的用户ID、车辆ID和中心列表属性与连线重复"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "“状态”命名略泛，部分id大小写不统一"
         },
         "CC2.4": {
           "score": 2,
@@ -756,18 +756,18 @@
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "订单中的用户ID、车辆ID应通过连线表达，不用写成普通属性"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 8,
-          "comment": "缺少核心方法"
+          "score": 7,
+          "comment": "缺少支付结算、评价反馈、车辆充电与返航操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度员手动派单和调度中心匹配车辆职责有交叉"
         },
         "CC3.3": {
           "score": 10,
@@ -784,24 +784,24 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "调度中心与订单之间缺少直接关联，缺评价与支付类关联"
         },
         "CC4.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "全部用了普通关联，未区分泛化、聚合等关系类型"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "调度员与订单关联方向语义不够明确"
         },
         "CC4.4": {
-          "score": 8,
-          "comment": "类之间的关联多重度不准确"
+          "score": 7,
+          "comment": "订单与车辆标*对0..1、调度员与中心标1:1，多重性不够准确"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "所有连线均未标明角色名或关系含义"
         },
         "CC4.6": {
           "score": 10,
@@ -810,16 +810,16 @@
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心和调度员分工可以再清晰一些"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度员同时连中心和订单，却漏了中心到订单的直接连接"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "五个核心类结构清楚，但缺支付、评价类和属性类型"
         }
       }
     },
@@ -827,43 +827,43 @@
   },
   {
     "name": "朱子鸣",
-    "score": "207",
+    "score": "166",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "只画了四个基础类，缺少调度人员、支付结算和评价反馈类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类和订单类留有占位符，调度中心“匹配车辆与总线”语义不对"
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "留有Attribute5、Attribute6和Operation1占位符，把“路线”误写成了“总线”"
         },
         "CC1.4": {
           "score": 10,
           "comment": null
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "存在未清理的默认占位属性与操作"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 9,
-          "comment": "订单类缺少车辆id"
+          "score": 6,
+          "comment": "订单缺少车辆id和时间，用户和车辆缺少认证、车牌、充电等状态"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "用户类含占位属性，调度中心“在线车辆总数”偏统计派生项"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "用户类留有Attribute5、Attribute6无意义占位属性"
         },
         "CC2.4": {
           "score": 0,
@@ -880,16 +880,16 @@
       },
       "CC3": {
         "CC3.1": {
-          "score": 7,
-          "comment": "车辆类缺少充电返航，调度中心类缺少异常状态处理"
+          "score": 6,
+          "comment": "车辆类缺少充电返航，调度中心类缺少异常状态处理，缺支付和查看行程"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "身份验证操作更适合由认证模块承担"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "留有Operation1占位操作，把匹配路线误写成了“匹配车辆与总线”"
         },
         "CC3.4": {
           "score": null,
@@ -902,24 +902,24 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 8,
-          "comment": "车辆类应依赖调度中心"
+          "score": 6,
+          "comment": "缺少调度中心与用户的交互关系，也缺评价与支付类的对应关联"
         },
         "CC4.2": {
           "score": 7,
-          "comment": "关系没有标注汉字"
+          "comment": "调度中心连订单和车辆用了依赖虚线，用普通关联更合适；缺泛化关系"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "依赖方向未体现车辆上报状态的反馈方向"
         },
         "CC4.4": {
           "score": 6,
-          "comment": "调度中心与车辆，调度中心与订单类的多重都未标出"
+          "comment": "调度中心与车辆，调度中心与订单类的多重度未标出"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "连线两端均未标注角色名或关系标签"
         },
         "CC4.6": {
           "score": 10,
@@ -928,16 +928,16 @@
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心属性太单薄，用户类职责偏杂"
         },
         "CC5.2": {
           "score": 10,
           "comment": null
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "只有四个核心类且留有占位符，对支付、评价等流程支撑不足"
         }
       }
     },
@@ -945,13 +945,13 @@
   },
   {
     "name": "刘思雨",
-    "score": "223",
+    "score": "178",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "只画了四个基础类，缺少调度人员、支付结算、评价反馈和路线类"
         },
         "CC1.2": {
           "score": 10,
@@ -972,8 +972,8 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 9,
-          "comment": "少量可拓展业务属性缺失（如用户手机号、订单时间）"
+          "score": 6,
+          "comment": "属性偏少，Order缺费用、时间和车辆关联，Vehicle缺运行状态，User缺联系方式"
         },
         "CC2.2": {
           "score": 10,
@@ -984,8 +984,8 @@
           "comment": null
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "location和status全用String，可以进一步细化"
         },
         "CC2.5": {
           "score": null,
@@ -998,8 +998,8 @@
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 4,
+          "comment": "四个类的操作都偏少，缺查看行程、支付、评价、充电返航和异常处理"
         },
         "CC3.2": {
           "score": 10,
@@ -1020,42 +1020,42 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "缺少Order与Vehicle之间的关键关联，也缺少调度中心与用户的关系"
         },
         "CC4.2": {
-          "score": 7,
-          "comment": "DispatchCenter→Vehicle 虚线箭头语义模糊，本应为普通关联，误用依赖；\nOrder与DispatchCenter的泛化关系错误"
+          "score": 6,
+          "comment": "Vehicle与DispatchCenter混用了关联和依赖；中心对订单用了依赖而不是关联"
         },
         "CC4.3": {
-          "score": 7,
-          "comment": "部分虚线箭头导航方向不符合业务实际"
+          "score": 6,
+          "comment": "Vehicle(1)指向DispatchCenter(*)方向反了，应由中心管理多辆车"
         },
         "CC4.4": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "Vehicle与DispatchCenter多重性标反了，两条依赖线也未标多重性"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "所有连线均未标注角色名或关系说明"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "Vehicle与DispatchCenter之间同时画了关联和依赖两条线，属于冗余冲突"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "DispatchCenter只有一个属性和一个方法，过于单薄"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "Vehicle与DispatchCenter之间重复连了两条线"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "类图过于简化，缺少订单与车辆关键连线及支付、评价流程支撑"
         }
       }
     },
@@ -1063,69 +1063,69 @@
   },
   {
     "name": "袁瑛凯",
-    "score": "217",
+    "score": "155",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "缺少支付结算、评价反馈和路线类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类里混了Attribute1-5和Operation1占位符，影响类的语义完整"
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "存在Attribute1-5、Operation1等默认占位符命名"
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "父类用户属性很多而子类师生用户几乎没属性，层次划分倒置"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类与师生用户类划分略冗余，且用户类含大量占位符"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "订单缺少费用、状态和终点；车辆缺车辆ID、位置和电量等关键属性"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心的车辆列表和订单队列更适合通过关联表达"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "用户类保留了Attribute1到Attribute5五个无意义占位属性"
         },
         "CC2.4": {
-          "score": 8,
-          "comment": "List、自定义类型标注不够严谨"
+          "score": 6,
+          "comment": "Attribute1-5和自动驾驶等级未写类型，DataTime拼写错误，List缺泛型"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心把车辆列表和订单队列直接做成了普通属性"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "车辆缺充电和上报状态操作，缺评价和认证操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "自动支付放师生用户类、监控系统放调度中心类（与调度人员重复）不太合适"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类留了一个Operation1()占位操作"
         },
         "CC3.4": {
           "score": null,
@@ -1138,42 +1138,42 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "缺少师生用户与行程订单、调度中心与行程订单之间的直接关联"
         },
         "CC4.2": {
-          "score": 7,
-          "comment": "大量依赖虚线误用，本应为实线双向关联\n 角色关联、执行关系的类型区分不严谨"
+          "score": 6,
+          "comment": "业务关联大量误用成依赖虚线；调度人员继承自用户也不太合理"
         },
         "CC4.3": {
-          "score": 8,
-          "comment": "虚线箭头导航方向混乱，部分不符合业务实际\n流向"
+          "score": 7,
+          "comment": "中心与车辆用两条相反依赖虚线不如用关联，师生用户到中心还重复画线"
         },
         "CC4.4": {
-          "score": 4,
+          "score": 3,
           "comment": "几乎未标注1、*等多重度，无法体现数量对应关系"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "部分连线写了动作标签，但缺端点角色名"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "师生用户到中心画了两条完全一样的依赖线，车辆与中心也有双向重复依赖"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心承担职责过多，用户类混入占位符"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "重复连线增加了不必要的连接"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "存在占位符、重复依赖和关键关联缺失，结构不够规整"
         }
       }
     },
@@ -1181,117 +1181,117 @@
   },
   {
     "name": "熊宇辉",
-    "score": "218",
+    "score": "165",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少调度人员类和支付结算类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "行程订单里残留了Port1、Attribute1占位符；自动驾驶车辆类内容太单薄"
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单类里留有Port1、Attribute1无意义命名"
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "自动驾驶车辆类仅两个属性一个方法，和车辆类的抽象粒度不够匹配"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "自动驾驶车辆类与车辆类划分略显重叠"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单缺支付状态，自动驾驶车辆类属性过少"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单里的Port1、Attribute1无业务含义；中心列表属性与连线重复"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "行程订单类残留了Port1和Attribute1无意义属性"
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "传感器状态、自动驾驶模式和Port1/Attribute1未写类型，维护记录List缺泛型"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心列表属性以及订单里的用户ID、车辆ID与连线重复表达"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少取消订单操作，调度中心缺少接收状态上报操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单类和计费规则类都有计算费用()，职责重复；远程控制()放车辆类不太合理"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "“分配订单：Boolean()”冒号位置不对，远程控制()命名偏泛"
         },
         "CC3.4": {
           "score": null,
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "远程控制()、更新位置()偏向底层控制实现"
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少用户与反馈评价之间的直接关联，也缺调度人员相关关系"
         },
         "CC4.2": {
           "score": 6,
-          "comment": "部分实线关联、虚线依赖混用不够严谨，\n部分业务关联误用依赖"
+          "comment": "部分实线关联、虚线依赖混用，调度中心对车辆和订单同时连了关联和依赖"
         },
         "CC4.3": {
-          "score": 7,
-          "comment": "部分依赖箭头方向不符合实际业务交互流向"
+          "score": 6,
+          "comment": "用户与订单、中心与车辆/订单同时连了两套线，方向语义混乱"
         },
         "CC4.4": {
-          "score": 5,
-          "comment": "几乎未标注1对多、多对多等多重度，数量\n对应关系缺失"
+          "score": 4,
+          "comment": "几乎未标注1对多、多对多等多重度，数量对应关系缺失"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "连线两端均未标注角色名或关系说明"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "调度中心对车辆和订单各连了关联和依赖两条线，用户对订单也连了两条线"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心职责偏重，自动驾驶车辆类接近空壳"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "多对类之间重复连了两条线，连接过密"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "类覆盖较全，但重复连线和占位符影响了整体规范性"
         }
       }
     },
@@ -1299,117 +1299,117 @@
   },
   {
     "name": "冯亚梦",
-    "score": "214",
-    "total": "220",
+    "score": "152",
+    "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "只画了四个类，缺少调度人员、支付结算和评价反馈类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "TripOrder泛化继承自User明显违背业务语义，User里还混了占位符"
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "调度中心类名错写成“Dispat DispatchCenterch”，TripOrder里把userID写成serID，留有Attribute1和Operation1"
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "User里混入了login等偏系统交互方法"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "存在无依据的TripOrder继承User关系"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "User缺认证状态，TripOrder缺支付和评价状态，中心缺调度规则"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "TripOrder里serID拼写不清且与关联重复，User里有Attribute1"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "存在serID拼写错误和Attribute1占位符"
         },
         "CC2.4": {
-          "score": null,
-          "comment": null
+          "score": 8,
+          "comment": "location直接用String略简单，其余类型标注基本合理"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "TripOrder里的serID/vehicleID和调度中心列表属性与连线重复"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "User缺预约车辆和查看行程操作，缺支付结算操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "createOrder放在TripOrder自身里不太自然"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "TripOrder和User里都留了Operation1()占位符"
         },
         "CC3.4": {
           "score": null,
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "login、authenticate偏系统交互层面"
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "缺少User与TripOrder之间的直接关联"
         },
         "CC4.2": {
-          "score": 7,
-          "comment": "少量依赖/关联区分不够严谨"
+          "score": 4,
+          "comment": "TripOrder向User画了泛化继承箭头，关系类型严重错误"
         },
         "CC4.3": {
-          "score": 9,
-          "comment": "部分双向导航未体现"
+          "score": 6,
+          "comment": "Vehicle指向User的关联方向别扭，缺少User向Order发起关系"
         },
         "CC4.4": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "中心连车辆和订单的连线未标多重性，Vehicle与TripOrder标0..1限制过死"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "所有连线均未标注角色名或关系标签"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "TripOrder继承User的泛化线与Vehicle关联在语义上冲突"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "User和TripOrder均含无关占位操作，调度中心命名错乱"
         },
         "CC5.2": {
-          "score": 8,
-          "comment": "依赖合理，耦合度低"
+          "score": 6,
+          "comment": "错误的继承线加上Vehicle直连User，导致结构连接混乱"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "类名拼写错误、占位符和错误的继承关系影响了整体可读性"
         }
       }
     },
@@ -1417,7 +1417,7 @@
   },
   {
     "name": "谭艺丰",
-    "score": "224",
+    "score": "200",
     "total": "230",
     "metric": {
       "CC1": {
@@ -1426,20 +1426,20 @@
           "comment": null
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "调度人员偏参与者角色，其余领域类语义准确"
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "类名清晰，但用户类和评价类里各留了一个Attribute1"
         },
         "CC1.4": {
           "score": 10,
           "comment": null
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "用户类属性userType重复定义，少数连线画重复了"
         }
       },
       "CC2": {
@@ -1448,24 +1448,24 @@
           "comment": null
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "支付结算里的orderId和评价类里的orderId/userId与连线重复"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类重复写了两个userType，用户类和评价类里留有Attribute1占位符"
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "Attribute1未标类型，其余大部分类型标注合理"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心列表属性以及支付、评价类中的外键id与已有关联线重复"
         }
       },
       "CC3": {
@@ -1474,12 +1474,12 @@
           "comment": null
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "用户pay与支付autoPay、订单calculateFee与支付calculateAmount职责略重叠"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "方法命名清晰，关系标签里有错别字“操做”"
         },
         "CC3.4": {
           "score": null,
@@ -1492,42 +1492,42 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "缺少用户与评价反馈、调度中心与路线之间的直接关联"
         },
         "CC4.2": {
           "score": 8,
-          "comment": "少量关系类型可进一步严谨区分"
+          "comment": "调度人员与中心用了依赖、支付与用户同时用了关联和依赖，不够严谨"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "部分关联方向未明确标注"
         },
         "CC4.4": {
-          "score": 8,
-          "comment": "少数关联可补充完整多重度标注"
+          "score": 7,
+          "comment": "部分连线缺多重性，用户-订单把“1：n”写成了标签，中心-订单n:1反了"
         },
         "CC4.5": {
           "score": 8,
-          "comment": "部分关系两端未补充角色名称，语义辨识度不足"
+          "comment": "部分连线缺角色名，标签有错别字“操做”且把多重度写成了标签"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "多对类重复连线：用户-订单2条、调度员-中心2条、支付-用户3条、支付-订单2条"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "用户类方法偏多，调度人员与调度中心异常处理职责有交叉"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "多对类之间画了重复连线，连接稍显繁杂"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "类划分很完整，主要是重复连线、错别字和占位属性拉低了规范性"
         }
       }
     },
@@ -1535,13 +1535,13 @@
   },
   {
     "name": "黄汪洋",
-    "score": "214",
+    "score": "194",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "核心类与支付、评价、路线类都很齐全，仅缺调度人员类"
         },
         "CC1.2": {
           "score": 10,
@@ -1562,8 +1562,8 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "订单缺少时间信息，车辆缺车牌"
         },
         "CC2.2": {
           "score": 10,
@@ -1574,8 +1574,8 @@
           "comment": null
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 4,
+          "comment": "所有属性均未标注数据类型"
         },
         "CC2.5": {
           "score": null,
@@ -1588,12 +1588,12 @@
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "操作覆盖较全，缺少取消订单操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "订单类放了assignVehicle和calculateFare，部分职责更偏调度中心或支付类"
         },
         "CC3.3": {
           "score": 10,
@@ -1610,28 +1610,28 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少用户与评价之间的直接联系，缺调度人员对应关系"
         },
         "CC4.2": {
-          "score": 4,
-          "comment": "泛化箭头未指向父类；关联连线未区分聚合与组合；图中有断线。"
+          "score": 6,
+          "comment": "泛化箭头未直接指向父类，关联未区分聚合与组合，支付与订单混用关联和依赖"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "部分关联未标方向或可导航性"
         },
         "CC4.4": {
           "score": 0,
           "comment": "全图连线完全缺失 1, * 等多重性标注。"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "所有连线均未标明角色名或关系说明"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "支付结算与行程订单之间同时画了关联和依赖两条线，存在冲突"
         }
       },
       "CC5": {
@@ -1640,12 +1640,12 @@
           "comment": null
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "行程订单连了六个类，中心节点耦合略高"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "整体结构清晰完整，主要问题是未标属性类型和多重性"
         }
       }
     },
@@ -1653,117 +1653,117 @@
   },
   {
     "name": "刘玉玲",
-    "score": "230",
+    "score": "170",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "核心类覆盖较全，缺少路线类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心混合了统计功能和较多系统操作，职责偏杂"
         },
         "CC1.3": {
           "score": 10,
           "comment": null
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "车辆列表、订单列表、反馈列表全写成了string，偏实现且不够规范"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "支付类与订单里的支付状态略有重叠"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单缺少目的地和实际时间，调度人员缺少姓名等基本信息"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心存了车辆、订单、反馈三个列表，订单存了编号，应通过关联表达"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "“行驶里程；double”误用了中文分号，部分命名如“有无载客”略口语"
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "“订单时间”类型错误地写成了bool，列表属性全写成了string"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心的三个列表属性和订单里的编号属性与连线语义重复"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少取消订单操作，调度人员类没有任何方法"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类放了费用预估算，车辆类把“当前位置（GPS坐标）”写成了方法，调度人员类空着"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "车辆类里“当前位置（GPS坐标）”更像属性名，接送/送达客人略口语"
         },
         "CC3.4": {
           "score": null,
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "获取实时GPS定位与当前位置操作重复且偏底层实现"
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "缺少行程订单与车辆、订单与支付、订单与反馈之间的直接关联"
         },
         "CC4.2": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "调度中心与车辆、订单、反馈、调度人员全用了组合关系，生命周期绑定过强"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "“发起预约”箭头从订单指向了用户，方向画反；中心与车辆组合方向也别扭"
         },
         "CC4.4": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "订单与中心、订单与用户缺完整多重性，反馈与中心标成1对1不合理"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "部分标签如“组合（管理）”“组合（分析）”不够清晰，缺端点角色名"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户直连支付与通过订单关联重复，中心组合线与列表属性重叠"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "调度中心塞了七个操作偏万能类，调度人员类没有任何方法接近空壳"
         },
         "CC5.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "所有核心类都用组合强绑在调度中心上，耦合度过高"
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "类较全，但缺少订单与车辆、支付的关键连线，组合关系滥用影响理解"
         }
       }
     },
@@ -1771,13 +1771,13 @@
   },
   {
     "name": "史永康",
-    "score": "222",
+    "score": "187",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "只画了四个基础类，缺少调度人员、支付结算和评价反馈类"
         },
         "CC1.2": {
           "score": 10,
@@ -1788,8 +1788,8 @@
           "comment": null
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "Position、VehicleStatus等自定义状态类型未在图中定义"
         },
         "CC1.5": {
           "score": 10,
@@ -1798,38 +1798,38 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "User缺支付方式，DispatchCenter缺调度规则和人员信息"
         },
         "CC2.2": {
           "score": 7,
-          "comment": "DispatchCenter 类中的 pendingOrders 属性类型错误地写成了其类名自身（DispatchCenter），应为订单列表类型。"
+          "comment": "DispatchCenter中的pendingOrders属性类型错写成了类名自身，userID/vehicleID与连线重复"
         },
         "CC2.3": {
           "score": 10,
           "comment": null
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "Position、VehicleStatus、OrderStatus等自定义类型未在图中定义"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "TripOrder里的userID、vehicleID和调度中心的集合属性与连线重复"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "缺少取消预约、路线规划和独立支付操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "autoSettlePayment、provideRatingFeedback全放在User类里不太合适"
         },
         "CC3.3": {
           "score": 10,
@@ -1846,42 +1846,42 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 8,
-          "comment": "车辆类应依赖调度中心"
+          "score": 6,
+          "comment": "缺少DispatchCenter与User之间的交互关联，缺调度人员与评价类相关关系"
         },
         "CC4.2": {
-          "score": 7,
-          "comment": "关系没有标注汉字"
+          "score": 6,
+          "comment": "DispatchCenter对订单和车辆用了依赖虚线，用普通关联更合适；缺泛化关系"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "车辆与调度中心之间的依赖未体现双向交互"
         },
         "CC4.4": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心的两条依赖关系未标多重性"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "连线两端均未标注角色名或关系说明"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心和订单里的集合/外键属性与连线语义重复"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "User和TripOrder各自承担了部分支付、评价职责"
         },
         "CC5.2": {
           "score": 10,
           "comment": null
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "英文类图整体工整，但只有四个类，缺少支付、评价和调度人员支撑"
         }
       }
     },
@@ -1889,117 +1889,117 @@
   },
   {
     "name": "李昕妍",
-    "score": "228",
+    "score": "156",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少支付结算和路线类"
         },
         "CC1.2": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "调度中心类里误复制了反馈类的所有属性和方法，类语义混乱"
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "用户类留有Attribute1、Port1占位符，手机编号命名略别扭"
         },
         "CC1.4": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "用户类出现Port1实现层属性，多个类残留Attribute1"
         },
         "CC1.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心类直接重复了反馈类的属性与方法"
         }
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心缺中心编号和调度规则等自身属性，用户缺认证状态"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "调度中心错放了反馈编号、评分、内容、创建时间，用户错放Port1"
         },
         "CC2.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "存在Attribute1、Port1占位符，string与String大小写不统一"
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "point非标准基础类型未说明，Attribute1和Port1无类型"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "订单与用户、车辆，反馈与订单画成了依赖，中心错放反馈属性替代了关联"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心缺少匹配车辆、规划路线、监控等核心调度方法，车辆缺接送和返航"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "调度中心错放了提交反馈、分析反馈方法，用户类错放了规划路线()"
         },
         "CC3.3": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "车辆类的“执行操作()”命名太笼统"
         },
         "CC3.4": {
           "score": null,
           "comment": null
         },
         "CC3.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "“执行操作()”偏抽象，看不出具体业务行为"
         }
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "缺少用户与反馈之间的直接关联"
         },
         "CC4.2": {
-          "score": 8,
-          "comment": "继承关系（学生、教职工指向用户）的空心三角箭头未直接指向父类"
+          "score": 6,
+          "comment": "订单连用户/车辆、反馈连订单误用了依赖虚线；继承箭头未精准贴合父类"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "依赖方向由订单指向用户、反馈指向订单，业务方向不够自然"
         },
         "CC4.4": {
-          "score": 10,
-          "comment": null
+          "score": 4,
+          "comment": "全图所有连线均未标注多重性"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "所有连线均未标注角色名或关系说明"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心内置反馈属性和方法与反馈类概念冲突"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 5,
+          "comment": "调度中心职责错位成了反馈类，用户类包含规划路线等过多操作"
         },
         "CC5.2": {
           "score": 10,
           "comment": null
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 6,
+          "comment": "受调度中心误复制反馈类影响较大，核心调度职责缺失"
         }
       }
     },
@@ -2007,21 +2007,21 @@
   },
   {
     "name": "卫欣",
-    "score": "225",
+    "score": "195",
     "total": "230",
     "metric": {
       "CC1": {
         "CC1.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少独立支付结算、评价反馈和路线类"
         },
         "CC1.2": {
           "score": 10,
           "comment": null
         },
         "CC1.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "类名统一带“类”字略冗余"
         },
         "CC1.4": {
           "score": 10,
@@ -2034,38 +2034,38 @@
       },
       "CC2": {
         "CC2.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单缺少预约与完成时间，调度中心缺少调度策略属性"
         },
         "CC2.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单里的评分星级更适合放评价类，用户ID/车辆ID与关联重复"
         },
         "CC2.3": {
           "score": 10,
           "comment": null
         },
         "CC2.4": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "车辆状态、订单状态用String不如枚举严谨"
         },
         "CC2.5": {
           "score": null,
           "comment": null
         },
         "CC2.6": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "订单类保留了用户ID/车辆ID，调度中心保留了已管理车辆列表，与连线重复"
         }
       },
       "CC3": {
         "CC3.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "用户缺支付和取消订单方法，调度中心缺独立路线规划操作"
         },
         "CC3.2": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度人员和调度中心职责略有重复，创建订单放订单类自身不太自然"
         },
         "CC3.3": {
           "score": 10,
@@ -2082,42 +2082,42 @@
       },
       "CC4": {
         "CC4.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "缺少用户与调度中心、调度人员与订单异常之间的交互体现"
         },
         "CC4.2": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "调度中心与订单用了依赖虚线不太妥当，车辆与中心聚合方向也反了"
         },
         "CC4.3": {
-          "score": 10,
-          "comment": null
+          "score": 7,
+          "comment": "车辆聚合指向调度中心的整体-部分方向画反了"
         },
         "CC4.4": {
           "score": 5,
-          "comment": "多重性数字标注不规范，多处出现了孤立的单数字 0（标准通常为 1、* 或 0..* 范围表达）。"
+          "comment": "多重性标注不规范，多处出现孤立单数字0（应为0..*），调度员与中心1:1偏死"
         },
         "CC4.5": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "连线写了动作标签，但缺端点角色名"
         },
         "CC4.6": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "订单ID属性和中心车辆列表属性与对应连线重复"
         }
       },
       "CC5": {
         "CC5.1": {
-          "score": 10,
-          "comment": null
+          "score": 8,
+          "comment": "调度中心职责略重，调度人员只有两个方法略显单薄"
         },
         "CC5.2": {
           "score": 10,
           "comment": null
         },
         "CC5.3": {
-          "score": 10,
-          "comment": null
+          "score": 9,
+          "comment": "主要流程清晰，补充支付评价类和修正聚合方向、多重性后会更完整"
         }
       }
     },
