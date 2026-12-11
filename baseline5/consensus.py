@@ -31,6 +31,7 @@ def revise_block_consensus_round(
     system_prompt: str,
     requirement: str,
     diagram_type: str,
+    uml_json: dict[str, Any],
     level_key: str,
     level_rubric: dict[str, Any],
     template_level: dict[str, Any],
@@ -44,6 +45,9 @@ def revise_block_consensus_round(
 {requirement.strip() or "（未提供）"}
 
 ## 图类型 {diagram_type}
+
+## 学生 UML
+{json.dumps(uml_json, ensure_ascii=False, indent=2)}
 
 ## 全体 Agent 当前该块评价
 {json.dumps(all_blocks, ensure_ascii=False, indent=2)}

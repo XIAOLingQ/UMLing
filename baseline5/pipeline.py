@@ -52,6 +52,9 @@ def score_item(
     )
     _merge_usage(usage, u0)
 
+    mdj = sr.resolve_mdj_path(item["path"])
+    uml_json = parse_mdj(mdj, cfg.diagram_type)[0]
+
     final_metric = copy.deepcopy(template["metric"])
 
     for level_key in sr.iter_first_level_keys(template["metric"]):
@@ -73,6 +76,7 @@ def score_item(
                     system_prompt=cfg.system_prompt,
                     requirement=cfg.requirement,
                     diagram_type=cfg.diagram_type,
+                    uml_json=uml_json,
                     level_key=level_key,
                     level_rubric=level_rubric,
                     template_level=template_level,

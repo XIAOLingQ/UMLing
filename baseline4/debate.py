@@ -79,6 +79,7 @@ def judge_block_final(
     *,
     requirement: str,
     diagram_type: str,
+    uml_json: dict[str, Any],
     level_key: str,
     level_rubric: dict[str, Any],
     template_level: dict[str, Any],
@@ -91,6 +92,9 @@ def judge_block_final(
 {requirement[:600]}
 
 ## 图类型 {diagram_type}
+
+## 学生 UML
+{json.dumps(uml_json, ensure_ascii=False, indent=2)}
 
 ## 一级指标 {level_key}（{level_rubric.get("name", "")}）
 
@@ -155,6 +159,7 @@ def run_debate_and_judge_for_level(
     final_block, uj = judge_block_final(
         requirement=cfg.requirement,
         diagram_type=cfg.diagram_type,
+        uml_json=uml_json,
         level_key=level_key,
         level_rubric=level_rubric,
         template_level=template_level,
