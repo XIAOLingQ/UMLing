@@ -8,7 +8,7 @@ client = OpenAI(
 
 def start_one_session(messages: list[dict[str, str]]):
     response = client.chat.completions.create(
-        model="deepseek-v4-pro",
+        model="deepseek-flash",
         messages=messages,
         max_tokens=393216,
         temperature=0.3,
