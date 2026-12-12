@@ -1,0 +1,7 @@
+python leaf_score_volatility.py `
+  --pred E:\UMLing\baseline4\output\class_20261211_191608.json `
+  --pred E:\UMLing\baseline4\output\class_20261211_203042.json `
+  --pred E:\UMLing\baseline4\output\class_20261211_213232.json `
+  --out volatility_class.json
+
+python leaf_score_volatility.py --pred E:\UMLing\baseline4\output\class_20261211_191608.json --pred E:\UMLing\baseline4\output\class_20261211_203042.json --pred E:\UMLing\baseline4\output\class_20261211_213232.json --out volatility_class.json

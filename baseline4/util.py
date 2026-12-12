@@ -12,7 +12,7 @@ def start_one_session(messages: list[dict[str, str]]):
     return client.chat.completions.create(
         model="deepseek-flash",
         messages=messages,
-        max_tokens=4096,
+        max_tokens=393216,
         temperature=0.3,
         extra_body={"thinking": {"type": "disabled"}},
     )
